@@ -32,6 +32,8 @@ export const AUTORES_DOS_LIVROS: Record<string, string> = {
   'siciliana-brancas': 'Contra a Siciliana',
   italiana: 'Italiana',
   'italiana-pretas': 'Contra a Italiana',
+  'india-do-rei': 'Índia do Rei',
+  'india-do-rei-brancas': 'Contra a Índia do Rei',
 }
 
 /** Explicação curta de cada tema, mostrada antes dos problemas. */
@@ -48,6 +50,10 @@ export const EXPLICACOES: Record<string, string> = {
     'Problemas táticos de partidas reais do Jogo Italiano (1.e4 e5 2.Nf3 Nc6 3.Bc4), incluindo a Defesa dos Dois Cavalos, jogadas no lichess, sempre pelas brancas. As pretas acabam de jogar: ache o melhor lance e siga a combinação até o fim. Estão separados pela fase da partida (abertura, saída da abertura e meio-jogo) e por dificuldade, e cada um mostra a variante e o lance em que aconteceu. Os padrões se repetem: aprenda a reconhecê-los nas suas partidas.',
   'italiana-pretas':
     'Problemas táticos de partidas reais contra o Jogo Italiano (1.e4 e5 2.Nf3 Nc6 3.Bc4), incluindo a Defesa dos Dois Cavalos, jogadas no lichess, sempre pelas pretas. As brancas acabam de jogar: ache o melhor lance e siga a combinação até o fim. Estão separados pela fase da partida (abertura, saída da abertura e meio-jogo) e por dificuldade, e cada um mostra a variante e o lance em que aconteceu.',
+  'india-do-rei':
+    'Problemas táticos de partidas reais da Defesa Índia do Rei (1.d4 Nf6 2.c4 g6) jogadas no lichess, sempre pelas pretas. As brancas acabam de jogar: ache o melhor lance e siga a combinação até o fim. Estão separados pela fase da partida (abertura, saída da abertura e meio-jogo) e por dificuldade, e cada um mostra a variante e o lance em que aconteceu. Na Índia do Rei a luta começa um pouco mais tarde, por isso a abertura vai até o lance 12. Os padrões se repetem: aprenda a reconhecê-los nas suas partidas.',
+  'india-do-rei-brancas':
+    'Problemas táticos de partidas reais contra a Defesa Índia do Rei (1.d4 Nf6 2.c4 g6) jogadas no lichess, sempre pelas brancas. As pretas acabam de jogar: ache o melhor lance e siga a combinação até o fim. Estão separados pela fase da partida (abertura, saída da abertura e meio-jogo) e por dificuldade, e cada um mostra a variante e o lance em que aconteceu. Na Índia do Rei a luta começa um pouco mais tarde, por isso a abertura vai até o lance 12.',
   hangingPiece:
     'Uma peça desprotegida (ou mal protegida) pode ser capturada de graça. Antes de qualquer plano, olhe o que o adversário deixou sem defesa — e o que você deixou.',
   fork: 'Garfo: uma peça ataca duas (ou mais) peças ao mesmo tempo, e o adversário só consegue salvar uma. O cavalo é o rei dos garfos, mas peões, damas e até o rei também garfam.',

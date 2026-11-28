@@ -1,9 +1,9 @@
 // Gera data/taticas/<abertura>-<lado>-*.json: 900 problemas táticos de partidas de uma abertura no
 // lichess, resolvidos pelo lado escolhido, em 3 fases (pelo número do lance) × 3 faixas de dificuldade.
-// Siciliana: pretas = quem a joga, brancas = quem a enfrenta. Italiana: o contrário.
+// Siciliana e Índia do Rei: pretas = quem a joga, brancas = quem a enfrenta. Italiana: o contrário.
 // Fonte: base de problemas do lichess (CC0), https://database.lichess.org/lichess_db_puzzle.csv.zst
 // (o .zst vem no formato pzstd, com vários frames; descompacte com zstd -d ou pzstd -d)
-// Uso: node scripts/taticas/gerar-abertura.mjs <caminho do .csv (descompactado)> <siciliana|italiana> <pretas|brancas>
+// Uso: node scripts/taticas/gerar-abertura.mjs <caminho do .csv (descompactado)> <siciliana|italiana|india-do-rei> <pretas|brancas>
 //
 // O lichess só marca a abertura (coluna OpeningTags) em problemas do começo da partida, por isso
 // as fases vão do lance 2 até o meio-jogo. A escolha é aleatória com semente fixa.
@@ -18,10 +18,11 @@ const LADO = process.argv[4]
 if (!['pretas', 'brancas'].includes(LADO)) throw new Error('Lado: pretas ou brancas')
 const PRETAS = LADO === 'pretas'
 
-const FASES = [
-  { arquivo: `${ABERTURA}-${LADO}-1-abertura`, nome: 'Abertura (lances 2 a 10)', min: 2, max: 10 },
-  { arquivo: `${ABERTURA}-${LADO}-2-transicao`, nome: 'Saída da abertura (lances 11 a 15)', min: 11, max: 15 },
-  { arquivo: `${ABERTURA}-${LADO}-3-meio-jogo`, nome: 'Meio-jogo (lance 16 em diante)', min: 16, max: 999 },
+/** Fases pelo número do lance; `a` e `b` = últimos lances da abertura e da saída da abertura. */
+const fases = ([a, b]) => [
+  { arquivo: `${ABERTURA}-${LADO}-1-abertura`, nome: `Abertura (lances 2 a ${a})`, min: 2, max: a },
+  { arquivo: `${ABERTURA}-${LADO}-2-transicao`, nome: `Saída da abertura (lances ${a + 1} a ${b})`, min: a + 1, max: b },
+  { arquivo: `${ABERTURA}-${LADO}-3-meio-jogo`, nome: `Meio-jogo (lance ${b + 1} em diante)`, min: b + 1, max: 999 },
 ]
 const FAIXAS = [
   { nome: 'facil', min: 400, max: 1300 },
@@ -29,6 +30,8 @@ const FAIXAS = [
   { nome: 'dificil', min: 1800, max: 3000 },
 ]
 const POR_FAIXA = 100
+/** Abaixo disso a faixa é considerada vazia demais e nada é gravado. */
+const MINIMO_POR_FAIXA = 50
 const RESERVATORIO = 1500
 
 /** Nomes em português das variantes (a 2ª etiqueta do lichess); as outras ficam traduzidas por regra. */
@@ -143,6 +146,32 @@ const VARIANTES_DA_ITALIANA = {
   Italian_Game_Jerome_Gambit: 'Gambito Jerome',
 }
 
+const VARIANTES_DA_INDIA_DO_REI = {
+  Kings_Indian_Defense: 'Índia do Rei',
+  Kings_Indian_Defense_Normal_Variation: 'Variante Normal',
+  Kings_Indian_Defense_Other_variations: 'Índia do Rei (outras)',
+  Kings_Indian_Defense_Orthodox_Variation: 'Ortodoxa (Clássica)',
+  Kings_Indian_Defense_Fianchetto_Variation: 'Fianchetto (g3)',
+  Kings_Indian_Defense_Samisch_Variation: 'Sämisch (f3)',
+  Kings_Indian_Defense_Four_Pawns_Attack: 'Ataque dos Quatro Peões (f4)',
+  Kings_Indian_Defense_Smyslov_Variation: 'Smyslov (Bg5)',
+  Kings_Indian_Defense_Zinnowitz_Variation: 'Zinnowitz',
+  Kings_Indian_Defense_Makogonov_Variation: 'Makogonov (h3)',
+  'Kings_Indian_Defense_Semi-Classical_Variation': 'Semiclássica',
+  Kings_Indian_Defense_Accelerated_Averbakh_Variation: 'Averbakh acelerada',
+  'Kings_Indian_Defense_Semi-Averbakh_System': 'Semi-Averbakh',
+  Kings_Indian_Defense_Larsen_Variation: 'Larsen',
+  Kings_Indian_Defense_Averbakh_Variation: 'Averbakh',
+  Kings_Indian_Defense_Petrosian_Variation: 'Petrosian (d5)',
+  Kings_Indian_Defense_Kramer_Variation: 'Kramer',
+  Kings_Indian_Defense_Exchange_Variation: 'Variante das Trocas',
+  Kings_Indian_Defense_Steiner_Attack: 'Ataque Steiner',
+  Kings_Indian_Defense_Kazakh_Variation: 'Cazaque',
+  Kings_Indian_Defense_Pomar_System: 'Sistema Pomar',
+  Kings_Indian_Defense_Karpov_System: 'Sistema Karpov',
+  Kings_Indian_Defense_Santasiere_Variation: 'Santasiere',
+}
+
 const ABERTURAS = {
   siciliana: {
     etiqueta: 'Sicilian_Defense',
@@ -161,9 +190,20 @@ const ABERTURAS = {
     livro: { brancas: 'Italiana, táticas pelas brancas', pretas: 'Contra a Italiana, táticas pelas pretas' },
   },
 }
+ABERTURAS['india-do-rei'] = {
+  etiqueta: 'Kings_Indian_Defense',
+  nome: 'Índia do Rei',
+  // As táticas da Índia do Rei aparecem mais tarde: com 10/15 a abertura teria só 20 a 60 por faixa.
+  fases: [12, 17],
+  variantes: VARIANTES_DA_INDIA_DO_REI,
+  tema: { pretas: 'india-do-rei', brancas: 'india-do-rei-brancas' },
+  fonte: 'partidas da Defesa Índia do Rei',
+  livro: { pretas: 'Índia do Rei, táticas pelas pretas', brancas: 'Contra a Índia do Rei, táticas pelas brancas' },
+}
 const CONFIG = ABERTURAS[ABERTURA]
 if (!CONFIG) throw new Error(`Abertura: ${Object.keys(ABERTURAS).join(' ou ')}`)
 const VARIANTES = CONFIG.variantes
+const FASES = fases(CONFIG.fases ?? [10, 15])
 
 /** Etiqueta sem tradução: tira o prefixo e os "_" ("Sicilian_Defense_Foo_Variation" → "Foo"). */
 const nomeDaVariante = (etiqueta) =>
@@ -236,7 +276,9 @@ for (const [f, fase] of FASES.entries()) {
       const j = Math.floor(aleatorio() * (k + 1))
       ;[candidatos[k], candidatos[j]] = [candidatos[j], candidatos[k]]
     }
-    if (candidatos.length < POR_FAIXA) throw new Error(`${fase.arquivo}/${faixa.nome}: só ${candidatos.length} candidatos`)
+    // Faixa curta: usa todos os candidatos em vez de afrouxar os filtros de qualidade.
+    if (candidatos.length < MINIMO_POR_FAIXA) throw new Error(`${fase.arquivo}/${faixa.nome}: só ${candidatos.length} candidatos`)
+    if (candidatos.length < POR_FAIXA) console.warn(`${fase.arquivo}/${faixa.nome}: só ${candidatos.length} candidatos, usando todos`)
     const escolhidos = candidatos.slice(0, POR_FAIXA).sort((a, b) => a.rating - b.rating)
     console.log(`${fase.arquivo} ${faixa.nome}: ${reservatorios[f][i].vistos} candidatos`)
     for (const p of escolhidos) {
