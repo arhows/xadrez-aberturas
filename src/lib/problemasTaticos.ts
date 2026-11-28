@@ -34,6 +34,14 @@ export const AUTORES_DOS_LIVROS: Record<string, string> = {
   'italiana-pretas': 'Contra a Italiana',
   'india-do-rei': 'Índia do Rei',
   'india-do-rei-brancas': 'Contra a Índia do Rei',
+  'ruy-lopez': 'Ruy López',
+  'ruy-lopez-pretas': 'Contra a Ruy López',
+  escocesa: 'Escocesa',
+  'escocesa-pretas': 'Contra a Escocesa',
+  'quatro-cavalos': 'Quatro Cavalos',
+  'quatro-cavalos-pretas': 'Contra os Quatro Cavalos',
+  petrov: 'Petrov',
+  'petrov-brancas': 'Contra a Petrov',
 }
 
 /** Explicação curta de cada tema, mostrada antes dos problemas. */
@@ -54,6 +62,22 @@ export const EXPLICACOES: Record<string, string> = {
     'Problemas táticos de partidas reais da Defesa Índia do Rei (1.d4 Nf6 2.c4 g6) jogadas no lichess, sempre pelas pretas. As brancas acabam de jogar: ache o melhor lance e siga a combinação até o fim. Estão separados pela fase da partida (abertura, saída da abertura e meio-jogo) e por dificuldade, e cada um mostra a variante e o lance em que aconteceu. Na Índia do Rei a luta começa um pouco mais tarde, por isso a abertura vai até o lance 12. Os padrões se repetem: aprenda a reconhecê-los nas suas partidas.',
   'india-do-rei-brancas':
     'Problemas táticos de partidas reais contra a Defesa Índia do Rei (1.d4 Nf6 2.c4 g6) jogadas no lichess, sempre pelas brancas. As pretas acabam de jogar: ache o melhor lance e siga a combinação até o fim. Estão separados pela fase da partida (abertura, saída da abertura e meio-jogo) e por dificuldade, e cada um mostra a variante e o lance em que aconteceu. Na Índia do Rei a luta começa um pouco mais tarde, por isso a abertura vai até o lance 12.',
+  'ruy-lopez':
+    'Problemas táticos de partidas reais da Ruy López (1.e4 e5 2.Nf3 Nc6 3.Bb5) jogadas no lichess, sempre pelas brancas. As pretas acabam de jogar: ache o melhor lance e siga a combinação até o fim. Estão separados pela fase da partida (abertura, saída da abertura e meio-jogo) e por dificuldade, e cada um mostra a variante e o lance em que aconteceu. Os padrões se repetem: aprenda a reconhecê-los nas suas partidas.',
+  'ruy-lopez-pretas':
+    'Problemas táticos de partidas reais contra a Ruy López (1.e4 e5 2.Nf3 Nc6 3.Bb5) jogadas no lichess, sempre pelas pretas. As brancas acabam de jogar: ache o melhor lance e siga a combinação até o fim. Estão separados pela fase da partida (abertura, saída da abertura e meio-jogo) e por dificuldade, e cada um mostra a variante e o lance em que aconteceu.',
+  escocesa:
+    'Problemas táticos de partidas reais da Abertura Escocesa (1.e4 e5 2.Nf3 Nc6 3.d4), incluindo o Gambito Escocês e o Göring, jogadas no lichess, sempre pelas brancas. As pretas acabam de jogar: ache o melhor lance e siga a combinação até o fim. Estão separados pela fase da partida (abertura, saída da abertura e meio-jogo) e por dificuldade, e cada um mostra a variante e o lance em que aconteceu. Os padrões se repetem: aprenda a reconhecê-los nas suas partidas.',
+  'escocesa-pretas':
+    'Problemas táticos de partidas reais contra a Abertura Escocesa (1.e4 e5 2.Nf3 Nc6 3.d4), incluindo o Gambito Escocês e o Göring, jogadas no lichess, sempre pelas pretas. As brancas acabam de jogar: ache o melhor lance e siga a combinação até o fim. Estão separados pela fase da partida (abertura, saída da abertura e meio-jogo) e por dificuldade, e cada um mostra a variante e o lance em que aconteceu.',
+  'quatro-cavalos':
+    'Problemas táticos de partidas reais do Jogo dos Quatro Cavalos (1.e4 e5 2.Nf3 Nc6 3.Nc3 Nf6) jogadas no lichess, sempre pelas brancas. As pretas acabam de jogar: ache o melhor lance e siga a combinação até o fim. Estão separados pela fase da partida (abertura, saída da abertura e meio-jogo) e por dificuldade, e cada um mostra a variante e o lance em que aconteceu. Os padrões se repetem: aprenda a reconhecê-los nas suas partidas.',
+  'quatro-cavalos-pretas':
+    'Problemas táticos de partidas reais contra o Jogo dos Quatro Cavalos (1.e4 e5 2.Nf3 Nc6 3.Nc3 Nf6) jogadas no lichess, sempre pelas pretas. As brancas acabam de jogar: ache o melhor lance e siga a combinação até o fim. Estão separados pela fase da partida (abertura, saída da abertura e meio-jogo) e por dificuldade, e cada um mostra a variante e o lance em que aconteceu.',
+  petrov:
+    'Problemas táticos de partidas reais da Defesa Petrov (1.e4 e5 2.Nf3 Nf6), incluindo o Gambito Stafford, jogadas no lichess, sempre pelas pretas. As brancas acabam de jogar: ache o melhor lance e siga a combinação até o fim. Estão separados pela fase da partida (abertura, saída da abertura e meio-jogo) e por dificuldade, e cada um mostra a variante e o lance em que aconteceu. Os padrões se repetem: aprenda a reconhecê-los nas suas partidas.',
+  'petrov-brancas':
+    'Problemas táticos de partidas reais contra a Defesa Petrov (1.e4 e5 2.Nf3 Nf6), incluindo o Gambito Stafford, jogadas no lichess, sempre pelas brancas. As pretas acabam de jogar: ache o melhor lance e siga a combinação até o fim. Estão separados pela fase da partida (abertura, saída da abertura e meio-jogo) e por dificuldade, e cada um mostra a variante e o lance em que aconteceu.',
   hangingPiece:
     'Uma peça desprotegida (ou mal protegida) pode ser capturada de graça. Antes de qualquer plano, olhe o que o adversário deixou sem defesa — e o que você deixou.',
   fork: 'Garfo: uma peça ataca duas (ou mais) peças ao mesmo tempo, e o adversário só consegue salvar uma. O cavalo é o rei dos garfos, mas peões, damas e até o rei também garfam.',

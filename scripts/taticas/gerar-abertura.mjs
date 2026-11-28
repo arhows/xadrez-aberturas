@@ -1,9 +1,10 @@
 // Gera data/taticas/<abertura>-<lado>-*.json: 900 problemas táticos de partidas de uma abertura no
 // lichess, resolvidos pelo lado escolhido, em 3 fases (pelo número do lance) × 3 faixas de dificuldade.
-// Siciliana e Índia do Rei: pretas = quem a joga, brancas = quem a enfrenta. Italiana: o contrário.
+// O lado "da abertura" é quem a escolhe: pretas na Siciliana, Índia do Rei e Petrov; brancas na Italiana,
+// Ruy López, Escocesa e Quatro Cavalos. O outro lado ganha o conjunto "Contra a ...".
 // Fonte: base de problemas do lichess (CC0), https://database.lichess.org/lichess_db_puzzle.csv.zst
 // (o .zst vem no formato pzstd, com vários frames; descompacte com zstd -d ou pzstd -d)
-// Uso: node scripts/taticas/gerar-abertura.mjs <caminho do .csv (descompactado)> <siciliana|italiana|india-do-rei> <pretas|brancas>
+// Uso: node scripts/taticas/gerar-abertura.mjs <caminho do .csv (descompactado)> <abertura (ver ABERTURAS)> <pretas|brancas>
 //
 // O lichess só marca a abertura (coluna OpeningTags) em problemas do começo da partida, por isso
 // as fases vão do lance 2 até o meio-jogo. A escolha é aleatória com semente fixa.
@@ -200,15 +201,139 @@ ABERTURAS['india-do-rei'] = {
   fonte: 'partidas da Defesa Índia do Rei',
   livro: { pretas: 'Índia do Rei, táticas pelas pretas', brancas: 'Contra a Índia do Rei, táticas pelas brancas' },
 }
+/** Variantes por sufixo, repetidas para cada prefixo (a Petrov tem dois: Russian_Game e Petrovs_Defense). */
+const porSufixo = (prefixos, nomeBase, mapa) =>
+  Object.fromEntries(
+    prefixos.flatMap((prefixo) => [[prefixo, nomeBase], ...Object.entries(mapa).map(([sufixo, nome]) => [`${prefixo}_${sufixo}`, nome])]),
+  )
+
+ABERTURAS['ruy-lopez'] = {
+  etiqueta: 'Ruy_Lopez',
+  nome: 'Ruy López',
+  variantes: porSufixo(['Ruy_Lopez'], 'Ruy López', {
+    Alapin_Defense: 'Defesa Alapin',
+    Berlin_Defense: 'Defesa Berlinense (3...Nf6)',
+    Open_Berlin_Defense: 'Berlinense aberta',
+    Closed_Berlin_Defense: 'Berlinense fechada',
+    Bird_Variation: 'Defesa Bird (3...Nd4)',
+    Birds_Defense_Deferred: 'Defesa Bird adiada',
+    Brentano_Gambit: 'Gambito Brentano',
+    Bulgarian_Variation: 'Búlgara',
+    Central_Countergambit: 'Contragambito Central',
+    Classical_Defense: 'Defesa Clássica (3...Bc5)',
+    Classical_Variation: 'Defesa Clássica (3...Bc5)',
+    Closed: 'Ruy López Fechada',
+    Cozio_Defense: 'Defesa Cozio (3...Nge7)',
+    Exchange: 'Variante das Trocas (4.Bxc6)',
+    Exchange_Variation: 'Variante das Trocas (4.Bxc6)',
+    Fianchetto_Defense: 'Defesa Fianchetto (3...g6)',
+    Halloween_Attack: 'Ataque Halloween',
+    Lucena_Variation: 'Lucena',
+    Marshall_Attack: 'Ataque Marshall',
+    Morphy_Defense: 'Defesa Morphy (3...a6)',
+    Noahs_Ark_Trap: 'Armadilha da Arca de Noé',
+    Nurnberg_Variation: 'Nuremberg',
+    Old_Steinitz_Defense: 'Defesa Steinitz antiga',
+    Open: 'Ruy López Aberta (5...Nxe4)',
+    Other_variations: 'Ruy López (outras)',
+    Pollock_Defense: 'Defesa Pollock',
+    Retreat_Variation: 'Variante da Retirada',
+    'Rotary-Albany_Gambit': 'Gambito Rotary-Albany',
+    Schliemann_Defense: 'Defesa Schliemann (3...f5)',
+    Spanish_Countergambit: 'Contragambito Espanhol',
+    Steinitz_Defense: 'Defesa Steinitz (3...d6)',
+    Vinogradov_Variation: 'Vinogradov',
+  }),
+  tema: { brancas: 'ruy-lopez', pretas: 'ruy-lopez-pretas' },
+  fonte: 'partidas da Ruy López',
+  livro: { brancas: 'Ruy López, táticas pelas brancas', pretas: 'Contra a Ruy López, táticas pelas pretas' },
+}
+ABERTURAS.escocesa = {
+  etiqueta: 'Scotch_Game',
+  nome: 'Escocesa',
+  variantes: porSufixo(['Scotch_Game'], 'Escocesa', {
+    Alekhine_Gambit: 'Gambito Alekhine',
+    Benima_Defense: 'Defesa Benima',
+    Blumenfeld_Attack: 'Ataque Blumenfeld',
+    Classical_Variation: 'Clássica (4...Bc5)',
+    'Cochrane-Shumov_Defense': 'Defesa Cochrane-Shumov',
+    'Ghulam-Kassim_Variation': 'Ghulam-Kassim',
+    Goring_Gambit: 'Gambito Göring',
+    Haxo_Gambit: 'Gambito Haxo',
+    Horwitz_Attack: 'Ataque Horwitz',
+    Lolli_Variation: 'Lolli',
+    Malaniuk_Variation: 'Malaniuk',
+    Mieses_Variation: 'Mieses',
+    Modern_Defense: 'Defesa Moderna',
+    Napoleon_Gambit: 'Gambito Napoleão',
+    Other_variations: 'Escocesa (outras)',
+    Paulsen_Attack: 'Ataque Paulsen',
+    Potter_Variation: 'Potter',
+    Relfsson_Gambit: 'Gambito Relfsson',
+    Schmidt_Variation: 'Schmidt (4...Nf6)',
+    Scotch_Gambit: 'Gambito Escocês (4.Bc4)',
+    Steinitz_Variation: 'Steinitz (4...Qh4)',
+    Vitzthum_Attack: 'Ataque Vitzthum',
+  }),
+  tema: { brancas: 'escocesa', pretas: 'escocesa-pretas' },
+  fonte: 'partidas da Abertura Escocesa',
+  livro: { brancas: 'Escocesa, táticas pelas brancas', pretas: 'Contra a Escocesa, táticas pelas pretas' },
+}
+ABERTURAS['quatro-cavalos'] = {
+  etiqueta: 'Four_Knights_Game',
+  nome: 'Quatro Cavalos',
+  variantes: porSufixo(['Four_Knights_Game'], 'Quatro Cavalos', {
+    Double_Spanish: 'Espanhola dupla',
+    Glek_System: 'Sistema Glek (4.g3)',
+    Gunsberg_Counterattack: 'Contra-ataque Gunsberg',
+    Gunsberg_Variation: 'Gunsberg (4.a3)',
+    Halloween_Gambit: 'Gambito Halloween (4.Nxe5)',
+    Italian_Variation: 'Variante Italiana (4.Bc4)',
+    Other_variations: 'Quatro Cavalos (outras)',
+    Rubinstein_Countergambit: 'Contragambito Rubinstein (4...Nd4)',
+    Scotch_Variation: 'Escocesa (4.d4)',
+    Scotch_Variation_Accepted: 'Escocesa aceita (4.d4 exd4)',
+    Spanish_Variation: 'Espanhola (4.Bb5)',
+    Symmetrical: 'Simétrica',
+  }),
+  tema: { brancas: 'quatro-cavalos', pretas: 'quatro-cavalos-pretas' },
+  fonte: 'partidas do Jogo dos Quatro Cavalos',
+  livro: { brancas: 'Quatro Cavalos, táticas pelas brancas', pretas: 'Contra os Quatro Cavalos, táticas pelas pretas' },
+}
+ABERTURAS.petrov = {
+  etiqueta: ['Russian_Game', 'Petrovs_Defense'],
+  nome: 'Petrov',
+  variantes: porSufixo(['Russian_Game', 'Petrovs_Defense'], 'Petrov', {
+    Classical_Attack: 'Ataque Clássico (3.Nxe5)',
+    Cochrane_Gambit: 'Gambito Cochrane',
+    Cozio_Attack: 'Ataque Cozio',
+    Damiano_Variation: 'Damiano',
+    French_Attack: 'Ataque Francês',
+    Italian_Variation: 'Variante Italiana (3.Bc4)',
+    'Karklins-Martinovsky_Variation': 'Karklins-Martinovsky',
+    Kaufmann_Attack: 'Ataque Kaufmann',
+    Millennium_Attack: 'Ataque do Milênio',
+    Modern_Attack: 'Ataque Moderno (3.d4)',
+    Nimzowitsch_Attack: 'Ataque Nimzowitsch',
+    Other_variations: 'Petrov (outras)',
+    Paulsen_Attack: 'Ataque Paulsen',
+    Stafford_Gambit: 'Gambito Stafford (3...Nc6)',
+    Three_Knights_Game: 'Três Cavalos (3.Nc3)',
+  }),
+  tema: { pretas: 'petrov', brancas: 'petrov-brancas' },
+  fonte: 'partidas da Defesa Petrov',
+  livro: { pretas: 'Petrov, táticas pelas pretas', brancas: 'Contra a Petrov, táticas pelas brancas' },
+}
 const CONFIG = ABERTURAS[ABERTURA]
 if (!CONFIG) throw new Error(`Abertura: ${Object.keys(ABERTURAS).join(' ou ')}`)
 const VARIANTES = CONFIG.variantes
+const PREFIXOS = [CONFIG.etiqueta].flat()
 const FASES = fases(CONFIG.fases ?? [10, 15])
 
 /** Etiqueta sem tradução: tira o prefixo e os "_" ("Sicilian_Defense_Foo_Variation" → "Foo"). */
 const nomeDaVariante = (etiqueta) =>
   VARIANTES[etiqueta] ??
-  (etiqueta.replace(new RegExp(`^${CONFIG.etiqueta}_?`), '').replace(/_(Variation|Attack)$/, '').replaceAll('_', ' ').trim() ||
+  (PREFIXOS.reduce((e, prefixo) => e.replace(new RegExp(`^${prefixo}_?`), ''), etiqueta).replace(/_(Variation|Attack)$/, '').replaceAll('_', ' ').trim() ||
     CONFIG.nome)
 
 // PRNG com semente (mulberry32), para a amostra ser reproduzível.
@@ -234,7 +359,7 @@ for await (const linha of linhas) {
   }
   total++
   const [id, fen, lances, rating, desvio, popularidade, jogadas, temas, url, aberturas] = linha.split(',')
-  if (!aberturas?.startsWith(CONFIG.etiqueta)) continue
+  if (!PREFIXOS.includes(aberturas?.split(' ')[0])) continue
   // O FEN é a posição antes do lance do adversário: brancas na vez = as pretas resolvem.
   if (fen.split(' ')[1] !== (PRETAS ? 'w' : 'b')) continue
   if (Number(popularidade) < 85 || Number(jogadas) < 300 || Number(desvio) > 90) continue
