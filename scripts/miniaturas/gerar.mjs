@@ -67,7 +67,7 @@ for (const p of lidas) {
     pretas: nome(p.campos.Pretas),
     ...(lugar ? { local: lugar } : {}),
     ...(ano ? { ano } : {}),
-    ...(p.campos.Vantagem ? { vantagem: vantagem(p.campos.Vantagem), fen: c.fenInicial } : {}),
+    ...(p.campos.Vantagem ? { vantagem: vantagem(p.campos.Vantagem) + (p.campos.FEN ? ', mas começam com dois lances seguidos' : ''), fen: c.fenInicial } : {}),
     lances: c.sans.join(' '),
     vencedor,
     mate: !!c.mate,

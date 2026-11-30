@@ -89,6 +89,8 @@ function identidadesIniciais(jogo) {
 function bate(lance, alvo, cor, ids, solto) {
   const p = alvo.peca
   if (lance.piece !== p.tipo) return false
+  // Roque só quando escrito O-O / O-O-O ("K-B1" nunca é o roque grande).
+  if (lance.flags.includes('k') || lance.flags.includes('q')) return false
   if (p.tipo === 'p' && p.colunas && !p.colunas.includes(lance.from[0])) return false
   if (p.ala && p.tipo !== 'p') {
     const ala = solto ? alaDaColuna(lance.from[0]) : ids[lance.from]

@@ -40,3 +40,7 @@ texto corrido, os lances são acrescentados à mão com uma linha `Obs:`, como n
 - Partidas 193–261 (2026-11-29): os lances bateram nas duas transcrições. O livro tem lances ambíguos (200, 208, 226, 234, 251), resolvidos pelas notas e pela posição; cada um tem uma linha `Obs:` na fonte. Em 214 e 219 uma das transcrições esqueceu o "mate".
   Desde este lote, o conversor resolve sozinho as ambiguidades em que só uma opção permite o resto da partida com os mesmos xeques e mates. Quando as duas servem, o lote para e a decisão é tomada olhando a página.
 - Partidas 262–326 (2026-11-29): os lances bateram nas duas transcrições. Na 285, o "QxKtP" ambíguo ficou como Qxg7, pela nota do livro. Na 271, a ambiguidade foi resolvida pela continuação. A 278 apareceu em dois trechos, iguais, e ficou uma cópia só.
+- Partidas 327–385 (2026-11-29): os lances bateram nas duas transcrições. Mudanças:
+  - O conversor confundia "K-B1" com o roque grande (384); roque agora só quando escrito O-O-O.
+  - A 381 tem vantagem de dama e dois lances, então ganhou o campo `FEN:`, com a numeração continuando da posição.
+  - Na 382, os dois "PxP" ambíguos ficaram gxf5 e exf5, pela posição e pelos lances seguintes.

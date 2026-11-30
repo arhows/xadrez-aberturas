@@ -62,6 +62,21 @@ describe('notação descritiva', () => {
     expect(r.mate).toBe(true)
   })
 
+  it('"K-B1" não é o roque grande', () => {
+    const fen = 'r3kbnr/pppqpppp/2n5/3p1b2/3P1B2/2N5/PPPQPPPP/R3KBNR b KQkq - 0 1'
+    expect(converter(['K-B1'], fen).erro).toMatch(/nenhum lance legal/)
+    expect(converter(['O-O-O'], fen).sans).toEqual(['O-O-O'])
+  })
+
+  it('resolve lance ambíguo pela continuação', () => {
+    // Depois de 1.e4 e5 2.Nf3 Nc6 3.Nc3 Nf6, "Kt-Q5" só pode ser Nd5, mas "Kt-Kt5" serve para Nb5 e Ng5;
+    // "KtxBP" no lance seguinte só existe com o cavalo em g5.
+    const r = converter(['P-K4', 'P-K4', 'Kt-KB3', 'Kt-QB3', 'Kt-B3', 'Kt-B3', 'Kt-Kt5', 'P-Q3', 'KtxBP'])
+    expect(r.erro).toBeNull()
+    expect(r.sans.slice(6)).toEqual(['Ng5', 'd6', 'Nxf7'])
+    expect(r.ambiguidades[0]).toMatch(/só Ng5/)
+  })
+
   it('acusa lance ilegal e xeque que não existe', () => {
     expect(converter(['P-K5']).erro).toMatch(/nenhum lance legal/)
     expect(converter(['P-K4ch']).avisos[0]).toMatch(/xeque/)

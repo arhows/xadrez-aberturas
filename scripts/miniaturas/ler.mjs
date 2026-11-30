@@ -9,7 +9,7 @@ export function lerTranscricao(texto) {
     if (!cab) continue
     const p = { n: Number(cab[1]), lances: [], campos: {} }
     for (const linha of linhas.slice(1)) {
-      const campo = linha.match(/^(Local|Brancas|Pretas|Vantagem|Fim|Obs|Extra):\s*(.*)$/)
+      const campo = linha.match(/^(Local|Brancas|Pretas|Vantagem|FEN|Fim|Obs|Extra):\s*(.*)$/)
       if (campo) { p.campos[campo[1]] = (p.campos[campo[1]] ? p.campos[campo[1]] + ' | ' : '') + campo[2]; continue }
       const m = linha.match(/^(\d+)\s+(.*)$/)
       if (!m) { p.campos.Obs = (p.campos.Obs ? p.campos.Obs + ' | ' : '') + linha; continue }
@@ -21,7 +21,9 @@ export function lerTranscricao(texto) {
         if (/^(mate!?|ch!?|e\.p\.|dis|dbl)$/.test(t) && toks.length) toks[toks.length - 1] += ' ' + t
         else toks.push(t)
       }
-      const esperado = 2 * (num - 1)
+      // Com FEN explícita a numeração começa no lance dela (ex.: vantagem de dois lances).
+      p.base ??= num
+      const esperado = 2 * (num - (p.campos.FEN ? p.base : 1))
       if (toks[0] === '...' || toks[0] === '. . .') {
         if (p.lances.length !== esperado + 1) p.problema ??= `lance ${num}: numeração fora de ordem`
         if (toks[1]) p.lances.push(toks[1])
@@ -38,7 +40,7 @@ export function lerTranscricao(texto) {
 /** Converte e anexa sans/erro/avisos/fen. */
 export function converterPartida(p) {
   let fen
-  try { fen = fenComVantagem(p.campos.Vantagem) } catch (e) { return { ...p, erro: e.message } }
+  try { fen = p.campos.FEN || fenComVantagem(p.campos.Vantagem) } catch (e) { return { ...p, erro: e.message } }
   const r = converter(p.lances, fen)
   return { ...p, fenInicial: fen, sans: r.sans, erro: p.problema ?? r.erro, avisos: r.avisos, ambiguidades: r.ambiguidades ?? [], mate: r.mate }
 }
