@@ -70,3 +70,4 @@ texto corrido, os lances são acrescentados à mão com uma linha `Obs:`, como n
   - A 810 termina num mate anunciado com um lance preto "Any" (qualquer), então a partida para no último lance definido.
   - Na 787, uma das transcrições esqueceu o "mate".
 - Partidas 827–876 (2026-11-29): os lances bateram nas duas transcrições. Na 861, o "R-B1" ambíguo ficou como Rc1, pela ameaça R-K8ch citada na nota. A 868 tem "Any" no mate anunciado, e a partida para no último lance definido. As partidas vão até o índice 565 do PDF (a 1000); depois vem o índice remissivo.
+- Partidas 877–926 (2026-11-29): os lances bateram nas duas transcrições. A 925 é "peão e dois lances" e ganhou `FEN:`, como a 381.
