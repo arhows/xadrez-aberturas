@@ -100,6 +100,7 @@ function bate(lance, alvo, cor, ids, solto) {
     const cs = casas(alvo.origem, cor)
     if (!cs || !cs.includes(lance.from)) return false
   }
+  if (alvo.ep && !lance.flags.includes('e')) return false
   if (alvo.captura) {
     if (!lance.captured) return false
     const q = alvo.captura.peca

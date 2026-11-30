@@ -48,3 +48,7 @@ texto corrido, os lances são acrescentados à mão com uma linha `Obs:`, como n
   - A vantagem "sem o peão do bispo do rei" (416) era lida como "sem o bispo"; corrigido.
   - Na 422, o livro esqueceu o "ch" de 8 BxB.
   - A 443 começa no fim da página do trecho e só uma transcrição a trouxe, então entra no lote seguinte com leitura dupla.
+- Partidas 443–501 (2026-11-29): os lances bateram nas duas transcrições. Mudanças:
+  - "PxP e.p.ch" (458) era separado em dois lances; corrigido, e "e.p." agora exige captura en passant.
+  - Na 497, o "Kt-Kt5!" ambíguo ficou como Ng4, que ameaça mate.
+  - Quatro ambiguidades foram resolvidas pela continuação.
