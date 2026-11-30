@@ -198,14 +198,16 @@ export function converter(lances, fen, forcados = {}) {
 /** Posição inicial com a vantagem dada ("Remove White's Queen Knight", "Remove Black's Queen"...). */
 export function fenComVantagem(texto) {
   if (!texto) return undefined
-  const m = texto.match(/Remove (White|Black)'s (King|Queen)(?: (Rook|Knight|Bishop|Pawn))?/i)
+  const m = texto.match(/Remove (White|Black)'s (King|Queen)(?: (Rook|Knight|Bishop))?( Pawn)?/i)
   if (!m) throw new Error(`vantagem desconhecida: ${texto}`)
   const branca = m[1].toLowerCase() === 'white'
-  const fila = branca ? '1' : '8'
-  let casa
-  if (!m[3]) casa = 'd' + fila
-  else if (m[3].toLowerCase() === 'pawn') casa = (m[2].toLowerCase() === 'king' ? 'f' : 'c') + (branca ? '2' : '7')
-  else casa = { rook: { king: 'h', queen: 'a' }, knight: { king: 'g', queen: 'b' }, bishop: { king: 'f', queen: 'c' } }[m[3].toLowerCase()][m[2].toLowerCase()] + fila
+  const ala = m[2].toLowerCase()
+  const coluna = m[3]
+    ? { rook: { king: 'h', queen: 'a' }, knight: { king: 'g', queen: 'b' }, bishop: { king: 'f', queen: 'c' } }[m[3].toLowerCase()][ala]
+    : ala === 'king' ? (m[4] ? 'e' : null) : 'd'
+  if (!coluna) throw new Error(`vantagem desconhecida: ${texto}`)
+  // "King Bishop Pawn" = peão da coluna f; sem "Pawn", a peça na primeira fila.
+  const casa = coluna + (m[4] ? (branca ? '2' : '7') : branca ? '1' : '8')
   const jogo = new Chess()
   jogo.remove(casa)
   let [pos, vez, roque, ...resto] = jogo.fen().split(' ')

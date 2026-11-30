@@ -44,3 +44,7 @@ texto corrido, os lances são acrescentados à mão com uma linha `Obs:`, como n
   - O conversor confundia "K-B1" com o roque grande (384); roque agora só quando escrito O-O-O.
   - A 381 tem vantagem de dama e dois lances, então ganhou o campo `FEN:`, com a numeração continuando da posição.
   - Na 382, os dois "PxP" ambíguos ficaram gxf5 e exf5, pela posição e pelos lances seguintes.
+- Partidas 386–442 (2026-11-29): os lances bateram nas duas transcrições. Ajustes:
+  - A vantagem "sem o peão do bispo do rei" (416) era lida como "sem o bispo"; corrigido.
+  - Na 422, o livro esqueceu o "ch" de 8 BxB.
+  - A 443 começa no fim da página do trecho e só uma transcrição a trouxe, então entra no lote seguinte com leitura dupla.
