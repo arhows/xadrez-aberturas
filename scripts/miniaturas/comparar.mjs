@@ -27,6 +27,15 @@ for (const n of ns) {
       if ((pa.campos[c] ?? '') !== (pb.campos[c] ?? '')) msgs.push(`${c}: A="${pa.campos[c] ?? ''}" B="${pb.campos[c] ?? ''}"`)
     }
   }
+  // O vencedor calculado (quem fez o último lance) precisa bater com o texto final.
+  const p = pa ?? pb
+  if (p && !p.erro) {
+    const ultimo = (p.sans.length % 2 === 1) === ((p.fenInicial?.split(' ')[1] ?? 'w') === 'w') ? 'White' : 'Black'
+    const fim = p.campos.Fim ?? ''
+    const abandonou = fim.match(/\b(White|Black)\b[^.]*\b(resign|surrender|gives up|gave up|turned down)/i)
+    if (abandonou && abandonou[1].toLowerCase() === ultimo.toLowerCase()) msgs.push(`vencedor? último lance das ${ultimo}, mas o fim diz: "${fim}"`)
+    if (/\b\d+\s*(\.\s*\.\s*\.\s*)?(K|Q|R|B|Kt|P)[A-Za-z]*\s*[-x]/.test(fim.replace(/\([^)]*\)/g, ''))) msgs.push(`fim com lances no texto (conferir se foram jogados): "${fim}"`)
+  }
   if (msgs.length) console.log(`#${n}\n  ` + msgs.join('\n  '))
   else iguais++
 }

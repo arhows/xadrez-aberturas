@@ -32,3 +32,7 @@ texto corrido, os lances são acrescentados à mão com uma linha `Obs:`, como n
 
 - Partidas 1–55 (2026-11-29): as duas transcrições bateram em todas. A única diferença foi de formatação, na
   partida 27 ("and wins" na linha do lance).
+- Partidas 56–124 (2026-11-29): os lances bateram nas duas transcrições. Três ajustes, feitos olhando a página:
+  - 89: o mate anunciado foi jogado, mas só aparece no texto corrido ("carried it out thus"), então os lances foram acrescentados.
+  - 97: o mate aparece na frase seguinte ("Double check and mate!").
+  - 105: o livro imprime só "PxP", ambíguo; a continuação mostra que foi dxc6.

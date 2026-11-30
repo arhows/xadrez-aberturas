@@ -8,6 +8,12 @@ const LUGARES = {
   London: 'Londres', Vienna: 'Viena', Berlin: 'Berlim', Munich: 'Munique', Nuremberg: 'Nuremberg', Cologne: 'Colônia',
   Rome: 'Roma', Antwerp: 'Antuérpia', Strassburg: 'Estrasburgo', Germany: 'Alemanha', 'New Zealand': 'Nova Zelândia',
   'New York': 'Nova York', 'New Orleans': 'Nova Orleans', Havana: 'Havana', Kiev: 'Kiev', Correspondence: 'Por correspondência',
+  Philadelphia: 'Filadélfia', Amsterdam: 'Amsterdã', Budapest: 'Budapeste', Moscow: 'Moscou', Brussels: 'Bruxelas',
+  England: 'Inglaterra', Dusseldorf: 'Düsseldorf', Hamburg: 'Hamburgo', Denmark: 'Dinamarca', Leningrad: 'Leningrado',
+  Stockholm: 'Estocolmo', 'U.S.S.R.': 'URSS', Brunn: 'Brünn', Prague: 'Praga', Warsaw: 'Varsóvia', Venice: 'Veneza',
+  Florence: 'Florença', Geneva: 'Genebra', Hague: 'Haia', 'The Hague': 'Haia', Copenhagen: 'Copenhague', Holland: 'Holanda',
+  Russia: 'Rússia', Austria: 'Áustria', Hungary: 'Hungria', Switzerland: 'Suíça', Sweden: 'Suécia', Poland: 'Polônia',
+  Scotland: 'Escócia', Ireland: 'Irlanda', France: 'França', Spain: 'Espanha', Italy: 'Itália', Belgium: 'Bélgica',
 }
 const NOMES = { Amateur: 'Amador' }
 const PECAS = { Rook: 'a torre', Knight: 'o cavalo', Bishop: 'o bispo', Pawn: 'o peão' }
@@ -20,6 +26,7 @@ function nome(texto) {
 }
 
 function local(texto) {
+  if (!texto?.trim()) return {}
   const m = texto.match(/^(?:(.*?),\s*)?(\d{4})$/)
   if (!m) throw new Error(`local estranho: ${texto}`)
   return { local: m[1] ? (LUGARES[m[1]] ?? m[1]) : undefined, ano: Number(m[2]) }
@@ -58,7 +65,7 @@ for (const p of lidas) {
     brancas: nome(p.campos.Brancas),
     pretas: nome(p.campos.Pretas),
     ...(lugar ? { local: lugar } : {}),
-    ano,
+    ...(ano ? { ano } : {}),
     ...(p.campos.Vantagem ? { vantagem: vantagem(p.campos.Vantagem), fen: c.fenInicial } : {}),
     lances: c.sans.join(' '),
     vencedor,

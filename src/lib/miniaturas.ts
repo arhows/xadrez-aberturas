@@ -15,7 +15,7 @@ export interface Miniatura {
   brancas: string
   pretas: string
   local?: string
-  ano: number
+  ano?: number
   /** Partidas com vantagem material ("As brancas jogam sem a dama"); começam de `fen`. */
   vantagem?: string
   fen?: string

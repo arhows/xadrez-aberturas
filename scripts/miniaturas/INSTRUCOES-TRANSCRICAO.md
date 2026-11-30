@@ -45,3 +45,8 @@ Fim: <how the game ends, verbatim short: e.g. "mate", "Resigns" (after whose mov
 Accuracy matters far more than speed: these moves will be checked automatically for legality and compared
 against an independent transcription. Double-check similar-looking glyphs: 3/5/8, B/R, Q/O, Kt/K, 1/l, "KB" vs "KB3".
 When done, write the file to the output path given to you and reply only with the list of game numbers transcribed.
+
+## Extra notes (learned from earlier batches)
+- Words like "and wins", "Resigns", "and mates next move" printed on a move line go ONLY in the Fim: line, never on the move line.
+- If the game's final moves are given only in prose but were actually played ("White won neatly by 6 BxPch, K-K2 7 B-Kt5 mate"), do NOT add them as move lines; quote the sentence in Fim:. The checker handles it.
+- A promotion suffix printed on the line below a move belongs to that move ("PxKt(Kt)ch").
