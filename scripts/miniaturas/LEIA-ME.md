@@ -64,3 +64,8 @@ texto corrido, os lances são acrescentados à mão com uma linha `Obs:`, como n
   - A 727 tem vantagem "sem a torre da dama, com o peão da torre em a3", e ganhou `FEN:`.
   - Criado o campo `VantagemPt:`, que é obrigatório junto com `FEN:` e dá o texto da vantagem em português.
   - Na 736, o "QxBP" ambíguo ficou como Qxf2, pela ameaça de mate abafado citada no fim.
+- Partidas 777–826 (2026-11-29): os lances bateram nas duas transcrições. Ajustes:
+  - Na 802, o "R-K1" ambíguo ficou como Rfe8, pela nota "mate in two".
+  - Erro de impressão na 804 ("Kt-R5" por Kt-QR4).
+  - A 810 termina num mate anunciado com um lance preto "Any" (qualquer), então a partida para no último lance definido.
+  - Na 787, uma das transcrições esqueceu o "mate".
