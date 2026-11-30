@@ -18,7 +18,7 @@ export function lerTranscricao(texto) {
       const partes = m[2].replace(/\bResigns\b/g, '').split(/\s+/).filter(Boolean)
       const toks = []
       for (const t of partes) {
-        if (/^(mate!?|ch!?|e\.p\.(ch)?!?|dis|dbl)$/.test(t) && toks.length) toks[toks.length - 1] += ' ' + t
+        if (/^(mate!?|ch!?|e\.p\.(ch)?!?|dis\.?(ch)?!?|dbl\.?(ch)?!?)$/.test(t) && toks.length) toks[toks.length - 1] += ' ' + t
         else toks.push(t)
       }
       // Com FEN explícita a numeração começa no lance dela (ex.: vantagem de dois lances).

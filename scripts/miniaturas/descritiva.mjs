@@ -42,7 +42,7 @@ export function analisar(bruto) {
   t = t.replace(/[!?]+/g, '')
   if (/\bmate\b/.test(t)) { marcas.mate = true; t = t.replace(/\s*\bmate\b/, '') }
   if (/e\.?\s?p\.?/.test(t)) { marcas.ep = true; t = t.replace(/\s*e\.?\s?p\.?/, '') }
-  if (/(dis\s*)?(dbl\s*)?ch$/.test(t)) { marcas.xeque = true; t = t.replace(/\s*(dis\s*)?(dbl\s*)?ch$/, '') }
+  if (/(dis\.?\s*)?(dbl\.?\s*)?ch$/.test(t)) { marcas.xeque = true; t = t.replace(/\s*(dis\.?\s*)?(dbl\.?\s*)?ch$/, '') }
   t = t.replace(/\s+/g, '')
   if (/^(O-O-O|0-0-0)$/.test(t)) return { roque: 'q', ...marcas }
   if (/^(O-O|0-0)$/.test(t)) return { roque: 'k', ...marcas }
