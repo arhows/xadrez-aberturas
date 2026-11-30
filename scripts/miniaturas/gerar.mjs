@@ -27,9 +27,10 @@ function nome(texto) {
 
 function local(texto) {
   if (!texto?.trim()) return {}
-  const m = texto.match(/^(?:(.*?),\s*)?(\d{4})$/)
-  if (!m) throw new Error(`local estranho: ${texto}`)
-  return { local: m[1] ? (LUGARES[m[1]] ?? m[1]) : undefined, ano: Number(m[2]) }
+  const t = texto.trim()
+  const ano = t.match(/(\d{4})$/)?.[1]
+  const lugar = (ano ? t.slice(0, -4) : t).replace(/[,\s]+$/, '')
+  return { local: lugar ? (LUGARES[lugar] ?? lugar) : undefined, ano: ano ? Number(ano) : undefined }
 }
 
 function vantagem(texto) {

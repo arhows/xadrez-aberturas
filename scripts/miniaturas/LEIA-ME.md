@@ -36,3 +36,4 @@ texto corrido, os lances são acrescentados à mão com uma linha `Obs:`, como n
   - 89: o mate anunciado foi jogado, mas só aparece no texto corrido ("carried it out thus"), então os lances foram acrescentados.
   - 97: o mate aparece na frase seguinte ("Double check and mate!").
   - 105: o livro imprime só "PxP", ambíguo; a continuação mostra que foi dxc6.
+- Partidas 125–192 (2026-11-29): os lances bateram nas duas transcrições, sem ajustes. Os mates anunciados que o livro imprime como linhas de lance (147, 153, 174) entram na partida.
