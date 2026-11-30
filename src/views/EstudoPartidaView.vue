@@ -16,15 +16,28 @@ import {
 import { fmtLance, fmtSan } from '../lib/formato'
 import { lancesAntesDoFen } from '../lib/jogo'
 import type { Cor } from '../lib/lances'
+import { buscarMiniatura, comoEstudo, proximaMiniatura, subtituloDaMiniatura, type Miniatura } from '../lib/miniaturas'
 import { progresso } from '../lib/progresso'
 import { tocar } from '../lib/som'
 
-/** Uma partida do Estudo de partidas: rever lance a lance ou adivinhar os lances de um lado. */
+/**
+ * Uma partida do Estudo de partidas, ou uma miniatura do Chernev (rota "miniatura", só leitura):
+ * rever lance a lance ou adivinhar os lances de um lado.
+ */
 
 const route = useRoute()
 const router = useRouter()
-const id = route.params.id as string
-const estudo = computed(() => progresso.estudos[id]!)
+const miniatura: Miniatura | undefined = route.name === 'miniatura' ? buscarMiniatura(Number(route.params.n)) : undefined
+const id = miniatura ? String(miniatura.n) : (route.params.id as string)
+const estudo = computed(() => (miniatura ? comoEstudo(miniatura) : progresso.estudos[id]!))
+const cartoes = miniatura ? progresso.cartoesMiniaturas : progresso.cartoesEstudos
+const melhor = computed(() => (miniatura ? progresso.miniaturas[id] : estudo.value.melhor))
+const lista = miniatura ? { name: 'miniaturas' } : { name: 'estudo-partidas' }
+const nomeDaLista = miniatura ? 'Miniaturas' : 'Estudo de partidas'
+const proxima = miniatura ? proximaMiniatura(progresso.miniaturas, miniatura.n) : undefined
+const fimDaMiniatura = miniatura
+  ? `${miniatura.vencedor === 'w' ? 'As brancas' : 'As pretas'} ${miniatura.mate ? 'dão mate' : 'vencem'} no lance ${lancesAntesDoFen(miniatura.fen) + Math.ceil(separar(miniatura.lances).length / 2)}.`
+  : ''
 const sans = separar(estudo.value.lances)
 const posicoes = posicoesDoEstudo(estudo.value)
 const antes = lancesAntesDoFen(estudo.value.fen)
@@ -94,10 +107,11 @@ function terminar() {
   const total = respondidas.value
   if (!total) return
   const atual = { acertos: acertos.value, total, data: new Date().toISOString() }
-  const anterior = estudo.value.melhor
+  const anterior = melhor.value
   // Só a partida inteira conta como recorde.
   if (desde.value === 0 && (!anterior || atual.acertos / atual.total >= anterior.acertos / anterior.total)) {
-    progresso.estudos[id] = { ...estudo.value, melhor: atual, atualizado: atual.data }
+    if (miniatura) progresso.miniaturas[id] = atual
+    else progresso.estudos[id] = { ...estudo.value, melhor: atual, atualizado: atual.data }
   }
   aviso.value = { tipo: 'certo', texto: `Fim: você acertou ${acertos.value} de ${total} lances.` }
 }
@@ -125,7 +139,7 @@ function aoJogar(de: string, para: string) {
     aviso.value = { tipo: 'certo', lance: rotulo }
   } else {
     tocar('errado')
-    registrarErroNoEstudo(progresso.cartoesEstudos, id, i)
+    registrarErroNoEstudo(cartoes, id, i)
     aviso.value = { tipo: 'errado', lance: fmtSan(san), texto: `Na partida: ${rotulo}.` }
     mostrarResposta.value = certo
   }
@@ -160,7 +174,7 @@ const formas = computed<Forma[]>(() => (mostrarResposta.value ? [{ de: mostrarRe
 const jogavel = computed(() => modo.value === 'quiz' && !aguardando.value && !fimQuiz.value)
 const historicoAte = computed(() => (modo.value === 'quiz' && !fimQuiz.value ? sans.slice(0, ply.value) : sans))
 const vezDe = computed(() => NOME_DA_COR[corDoLance(estudo.value, ply.value)])
-const revisoesDaPartida = computed(() => Object.keys(progresso.cartoesEstudos).filter((c) => c.startsWith(`${id}/`)).length)
+const revisoesDaPartida = computed(() => Object.keys(cartoes).filter((c) => c.startsWith(`${id}/`)).length)
 
 // ---------- Editar e apagar ----------
 const editando = ref(false)
@@ -200,7 +214,7 @@ const consultaAnalise = computed(() => ({
 
 <template>
   <header class="cabecalho-movel so-celular">
-    <RouterLink class="voltar" :to="{ name: 'estudo-partidas' }" aria-label="Voltar: Estudo de partidas">
+    <RouterLink class="voltar" :to="lista" :aria-label="`Voltar: ${nomeDaLista}`">
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6" /></svg>
     </RouterLink>
     <h1>{{ estudo.nome }}</h1>
@@ -221,14 +235,17 @@ const consultaAnalise = computed(() => ({
 
     <div class="painel">
       <div class="cabeca-painel so-computador">
-        <RouterLink :to="{ name: 'estudo-partidas' }" class="trilha">‹ Estudo de partidas</RouterLink>
+        <RouterLink :to="lista" class="trilha">‹ {{ nomeDaLista }}</RouterLink>
         <h1 class="titulo-pagina">{{ estudo.nome }}</h1>
       </div>
       <p class="suave">
         {{ Math.ceil(sans.length / 2) }} lances
-        <template v-if="estudo.melhor"> · melhor no Adivinhar: {{ estudo.melhor.acertos }} de {{ estudo.melhor.total }}</template>
+        <template v-if="miniatura"> · {{ subtituloDaMiniatura(miniatura) }}</template>
+        <template v-if="melhor"> · melhor no Adivinhar: {{ melhor.acertos }} de {{ melhor.total }}</template>
         <template v-if="revisoesDaPartida"> · {{ revisoesDaPartida }} {{ revisoesDaPartida === 1 ? 'lance na revisão' : 'lances na revisão' }}</template>
       </p>
+      <p v-if="miniatura?.vantagem" class="vantagem">{{ miniatura.vantagem }} (partida com vantagem).</p>
+      <p v-if="miniatura" class="suave">{{ fimDaMiniatura }}</p>
       <a v-if="linkSeguro" class="trilha" :href="linkSeguro" target="_blank" rel="noopener noreferrer">▶ Ver o vídeo</a>
 
       <template v-if="modo === 'ver'">
@@ -258,7 +275,8 @@ const consultaAnalise = computed(() => ({
         <p class="placar">✓ {{ acertos }} de {{ respondidas }}<span class="suave"> · {{ perguntas.length }} lances no total</span></p>
         <p v-if="jogavel" class="corpo-forte">Qual lance {{ vezDe }} jogaram?</p>
         <div class="acoes">
-          <button v-if="fimQuiz" type="button" class="botao primario" @click="ply = desde; comecarQuiz()">↺ De novo</button>
+          <RouterLink v-if="fimQuiz && proxima" class="botao primario" :to="{ name: 'miniatura', params: { n: proxima.n } }">Próxima: nº {{ proxima.n }}</RouterLink>
+          <button v-if="fimQuiz" type="button" class="botao" :class="{ primario: !proxima }" @click="ply = desde; comecarQuiz()">↺ De novo</button>
           <button type="button" class="botao" :class="{ fantasma: !fimQuiz }" @click="sairDoQuiz">{{ fimQuiz ? 'Rever a partida' : 'Parar' }}</button>
         </div>
       </template>
@@ -267,9 +285,11 @@ const consultaAnalise = computed(() => ({
 
       <div class="acoes mais-acoes">
         <RouterLink class="botao fantasma" :to="{ name: 'analise', query: consultaAnalise }">Analisar com o Stockfish</RouterLink>
-        <RouterLink class="botao fantasma" :to="{ name: 'analisar', query: { estudo: id } }">Corrigir lances</RouterLink>
-        <button type="button" class="botao fantasma" :aria-expanded="editando" @click="editando = !editando">Editar</button>
-        <button type="button" class="botao fantasma" @click="confirmandoApagar = true">Apagar</button>
+        <template v-if="!miniatura">
+          <RouterLink class="botao fantasma" :to="{ name: 'analisar', query: { estudo: id } }">Corrigir lances</RouterLink>
+          <button type="button" class="botao fantasma" :aria-expanded="editando" @click="editando = !editando">Editar</button>
+          <button type="button" class="botao fantasma" @click="confirmandoApagar = true">Apagar</button>
+        </template>
       </div>
 
       <div v-if="confirmandoApagar" class="cartao confirmar" role="alert">
@@ -352,6 +372,11 @@ const consultaAnalise = computed(() => ({
 .mais-acoes {
   padding-top: var(--espaco-3);
   border-top: 1px solid var(--borda);
+}
+.vantagem {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
 }
 .placar {
   margin: 0;

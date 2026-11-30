@@ -1,0 +1,34 @@
+# Miniaturas: *The 1000 Best Short Games of Chess* (Irving Chernev)
+
+Tela **Praticar → Miniaturas** (`/miniaturas`). Os dados ficam em `data/miniaturas/chernev.json` e trazem só
+os lances e os dados da partida: número no livro, jogadores, local, ano e vantagem. Nenhum texto do livro entra.
+
+## De onde vêm os lances
+
+O PDF do usuário (`fotos/pdfcoffee.com_irving-chernev-the-1000-b-pdf-free.pdf`, 579 páginas) é só imagem, em
+notação descritiva. Página do livro N = índice N + 12 no PDF (a partida 1 está no índice 14).
+
+Os estudos do lichess não servem: o do usuário *flakefly* tem só 32 partidas, sem número, e é do mesmo autor do
+estudo impreciso do livro removido.
+
+## Processo por lote
+
+1. Gerar as páginas do lote em PNG de 150 dpi com o PyMuPDF.
+2. Pedir a **dois agentes independentes** que transcrevam cada trecho, seguindo `INSTRUCOES-TRANSCRICAO.md`.
+3. Comparar as duas versões: `node scripts/miniaturas/comparar.mjs A.txt B.txt`. Aparecem os erros de
+   legalidade, os avisos de xeque e mate e as divergências entre as duas. Cada divergência é resolvida olhando a
+   página.
+4. Juntar a versão resolvida em `fontes/chernev-NNN-NNN.txt` e rodar `node scripts/miniaturas/gerar.mjs`.
+   O script recusa qualquer lance ilegal e qualquer "ch" ou "mate" que não bata com o tabuleiro.
+5. Rodar `npx vitest run tests/miniaturas.test.ts`.
+
+O conversor (`descritiva.mjs`) testa todos os lances legais contra o texto e exige exatamente um. Quando o
+texto não basta, como em "B-Kt5ch", desempata pelo xeque, como o próprio livro faz.
+
+**Vencedor:** quem fez o último lance impresso (mate, abandono ou golpe decisivo). Quando o final aparece só no
+texto corrido, os lances são acrescentados à mão com uma linha `Obs:`, como na partida 2.
+
+## Feito
+
+- Partidas 1–55 (2026-11-29): as duas transcrições bateram em todas. A única diferença foi de formatação, na
+  partida 27 ("and wins" na linha do lance).

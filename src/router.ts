@@ -28,6 +28,7 @@ import JogadorView from './views/JogadorView.vue'
 import TaticaView from './views/TaticaView.vue'
 import { buscarEstrutura, carregarEstrategia } from './lib/estrategia'
 import { buscarPartidaLogica, carregarLogico, ehLivro, partidaPronta } from './lib/logico'
+import { buscarMiniatura, carregarMiniaturas } from './lib/miniaturas'
 import { buscarQuiz, carregarQuizzes } from './lib/quizzes'
 import { buscarArmadilha, carregarArmadilhas } from './lib/armadilhas'
 import ExerciciosView from './views/ExerciciosView.vue'
@@ -107,6 +108,30 @@ export const router = createRouter({
       component: () => import('./views/DiarioView.vue'),
       beforeEnter: () => carregarConjuntos().then(() => true),
       meta: { secao: 'praticar', foco: true },
+    },
+    {
+      path: '/miniaturas',
+      name: 'miniaturas',
+      component: () => import('./views/MiniaturasView.vue'),
+      meta: { secao: 'praticar' },
+      beforeEnter: () => carregarMiniaturas().then(() => true),
+    },
+    {
+      path: '/miniaturas/revisao',
+      name: 'miniaturas-revisao',
+      component: () => import('./views/EstudoRevisaoView.vue'),
+      meta: { secao: 'praticar', foco: true },
+      beforeEnter: () => carregarMiniaturas().then(() => true),
+    },
+    {
+      path: '/miniaturas/:n',
+      name: 'miniatura',
+      component: () => import('./views/EstudoPartidaView.vue'),
+      meta: { secao: 'praticar', foco: true },
+      beforeEnter: async (destino) => {
+        await carregarMiniaturas()
+        return buscarMiniatura(Number(destino.params.n)) ? true : { name: 'miniaturas' }
+      },
     },
     { path: '/estudo-partidas', name: 'estudo-partidas', component: () => import('./views/EstudoPartidasView.vue'), meta: { secao: 'praticar' } },
     {

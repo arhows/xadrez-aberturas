@@ -132,6 +132,10 @@ export interface Progresso {
   estudos: Record<string, EstudoPartida>
   /** Revisão espaçada dos lances errados no Estudo de partidas (chave "id/meio-lance"). */
   cartoesEstudos: Record<string, Cartao>
+  /** Miniaturas do Chernev: melhor resultado no Adivinhar (chave = número da partida). */
+  miniaturas: Record<string, ResultadoQuiz>
+  /** Revisão espaçada dos lances errados nas miniaturas (chave "número/meio-lance"). */
+  cartoesMiniaturas: Record<string, Cartao>
   config: Configuracoes
 }
 
@@ -184,6 +188,8 @@ function progressoVazio(): Progresso {
     sequencia: 0,
     estudos: {},
     cartoesEstudos: {},
+    miniaturas: {},
+    cartoesMiniaturas: {},
     repertorio: { capitulos: [], atualizado: '' },
     config: { ...CONFIG_PADRAO },
   }
@@ -220,6 +226,8 @@ export function normalizarProgresso(dados: unknown): Progresso | null {
     sequencia: typeof parcial.sequencia === 'number' ? parcial.sequencia : 0,
     estudos: ehObjeto(parcial.estudos) ? parcial.estudos! : {},
     cartoesEstudos: ehObjeto(parcial.cartoesEstudos) ? parcial.cartoesEstudos! : {},
+    miniaturas: ehObjeto(parcial.miniaturas) ? parcial.miniaturas! : {},
+    cartoesMiniaturas: ehObjeto(parcial.cartoesMiniaturas) ? parcial.cartoesMiniaturas! : {},
     repertorio:
       ehObjeto(parcial.repertorio) && Array.isArray(parcial.repertorio!.capitulos)
         ? { capitulos: parcial.repertorio!.capitulos, atualizado: String(parcial.repertorio!.atualizado ?? '') }

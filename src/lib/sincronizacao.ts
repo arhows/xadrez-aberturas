@@ -94,6 +94,8 @@ export function juntarProgresso(local: ProgressoSincronizado, nuvem: ProgressoSi
     sequencia: Math.max(nuvem.sequencia ?? 0, local.sequencia ?? 0),
     estudos: juntarEstudos(nuvem.estudos ?? {}, local.estudos ?? {}),
     cartoesEstudos: juntarPorChave(nuvem.cartoesEstudos ?? {}, local.cartoesEstudos ?? {}, cartaoMaisRecente),
+    miniaturas: juntarEstrategia(nuvem.miniaturas ?? {}, local.miniaturas ?? {}),
+    cartoesMiniaturas: juntarPorChave(nuvem.cartoesMiniaturas ?? {}, local.cartoesMiniaturas ?? {}, cartaoMaisRecente),
     relampago: juntarPorChave(nuvem.relampago ?? {}, local.relampago ?? {}, (a, b) => Math.max(a, b)),
     anotacoes: juntarPorChave(nuvem.anotacoes ?? {}, local.anotacoes ?? {}, (a, b) => (b.atualizado > a.atualizado ? b : a)),
     // A escolha do repertório é uma lista inteira: vale a mudada por último.

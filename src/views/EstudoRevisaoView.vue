@@ -13,20 +13,32 @@ import {
 } from '../lib/estudoPartidas'
 import { fmtLance, fmtSan } from '../lib/formato'
 import { lancesAntesDoFen } from '../lib/jogo'
+import { miniaturasComoEstudos } from '../lib/miniaturas'
 import { somarAtividade } from '../lib/painel'
 import { progresso } from '../lib/progresso'
 import { tocar } from '../lib/som'
+import { useRoute } from 'vue-router'
 
-/** Revisão dos lances errados no Estudo de partidas: cada posição pede o lance da partida. */
+/**
+ * Revisão dos lances errados no Estudo de partidas (ou nas miniaturas, na rota "miniaturas-revisao"):
+ * cada posição pede o lance da partida.
+ */
 
-const fila = revisoesDeEstudo(progresso.cartoesEstudos, progresso.estudos)
+const ehMiniatura = useRoute().name === 'miniaturas-revisao'
+const estudos = ehMiniatura ? miniaturasComoEstudos() : progresso.estudos
+const cartoes = ehMiniatura ? progresso.cartoesMiniaturas : progresso.cartoesEstudos
+const lista = ehMiniatura ? { name: 'miniaturas' } : { name: 'estudo-partidas' }
+const nomeDaLista = ehMiniatura ? 'Miniaturas' : 'Estudo de partidas'
+const linkDaPartida = (id: string) => (ehMiniatura ? { name: 'miniatura', params: { n: id } } : { name: 'estudo-partida', params: { id } })
+
+const fila = revisoesDeEstudo(cartoes, estudos)
 const atual = ref(0)
 const acertos = ref(0)
 const respondido = ref<null | { certo: boolean; jogado: string }>(null)
 const tabuleiro = ref<InstanceType<typeof Tabuleiro>>()
 
 const item = computed(() => fila[atual.value])
-const estudo = computed(() => (item.value ? progresso.estudos[item.value.id] : undefined))
+const estudo = computed(() => (item.value ? estudos[item.value.id] : undefined))
 const posicoes = computed(() => (estudo.value ? posicoesDoEstudo(estudo.value) : []))
 const sans = computed(() => (estudo.value ? separar(estudo.value.lances) : []))
 const cor = computed(() => (estudo.value && item.value ? corDoLance(estudo.value, item.value.i) : 'w'))
@@ -61,10 +73,10 @@ function aoJogar(de: string, para: string) {
   const acertou = certo[0] === de && certo[1] === para
   if (acertou) {
     acertos.value++
-    registrarAcertoNoEstudo(progresso.cartoesEstudos, id, i)
+    registrarAcertoNoEstudo(cartoes, id, i)
     tocar('certo')
   } else {
-    registrarErroNoEstudo(progresso.cartoesEstudos, id, i)
+    registrarErroNoEstudo(cartoes, id, i)
     tocar('errado')
   }
   somarAtividade(progresso.atividade, 'exercicios')
@@ -79,7 +91,7 @@ function proximo() {
 
 <template>
   <header class="cabecalho-movel so-celular">
-    <RouterLink class="voltar" :to="{ name: 'estudo-partidas' }" aria-label="Voltar: Estudo de partidas">
+    <RouterLink class="voltar" :to="lista" :aria-label="`Voltar: ${nomeDaLista}`">
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6" /></svg>
     </RouterLink>
     <h1>Revisão</h1>
@@ -99,7 +111,7 @@ function proximo() {
     </div>
     <div class="painel">
       <div class="cabeca-painel so-computador">
-        <RouterLink :to="{ name: 'estudo-partidas' }" class="trilha">‹ Estudo de partidas</RouterLink>
+        <RouterLink :to="lista" class="trilha">‹ {{ nomeDaLista }}</RouterLink>
         <h1 class="titulo-pagina">Revisão</h1>
       </div>
       <p class="suave">{{ atual + 1 }} de {{ fila.length }} · {{ estudo.nome }}</p>
@@ -114,17 +126,17 @@ function proximo() {
         <button v-if="respondido" type="button" class="botao primario" @click="proximo">
           {{ atual + 1 < fila.length ? 'Próximo' : 'Terminar' }}
         </button>
-        <RouterLink class="botao fantasma" :to="{ name: 'estudo-partida', params: { id: item.id } }">Abrir a partida</RouterLink>
+        <RouterLink class="botao fantasma" :to="linkDaPartida(item.id)">Abrir a partida</RouterLink>
       </div>
     </div>
   </div>
 
   <div v-else class="pagina">
-    <RouterLink :to="{ name: 'estudo-partidas' }" class="trilha">‹ Estudo de partidas</RouterLink>
+    <RouterLink :to="lista" class="trilha">‹ {{ nomeDaLista }}</RouterLink>
     <h1>Revisão</h1>
     <p v-if="fila.length">Fim da revisão: {{ acertos }} de {{ fila.length }} certos.</p>
     <p v-else>Nada para revisar hoje.</p>
-    <RouterLink class="botao primario" :to="{ name: 'estudo-partidas' }">Voltar ao Estudo de partidas</RouterLink>
+    <RouterLink class="botao primario" :to="lista">Voltar: {{ nomeDaLista }}</RouterLink>
   </div>
 </template>
 
