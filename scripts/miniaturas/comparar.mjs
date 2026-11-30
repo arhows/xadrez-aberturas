@@ -15,6 +15,7 @@ for (const n of ns) {
     if (!p) continue
     if (p.erro) msgs.push(`${rot} erro: ${p.erro}`)
     for (const av of p.avisos ?? []) msgs.push(`${rot} aviso: ${av}`)
+    if (rot === 'A') for (const av of p.ambiguidades ?? []) msgs.push(`resolvido: ${av}`)
   }
   if (pa && pb) {
     const limpa = (l) => l.map((x) => x.replace(/[!?]/g, ''))

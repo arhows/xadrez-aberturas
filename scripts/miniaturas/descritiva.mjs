@@ -125,11 +125,12 @@ function bate(lance, alvo, cor, ids, solto) {
  * Converte uma partida. `lances` = lista de textos descritivos na ordem; `fen` opcional.
  * Devolve { sans, erros, avisos }. Para no primeiro erro.
  */
-export function converter(lances, fen) {
+export function converter(lances, fen, forcados = {}) {
   const jogo = new Chess(fen)
   const ids = identidadesIniciais(jogo)
   const sans = []
   const avisos = []
+  const avisosDeAmbiguidade = []
   for (let i = 0; i < lances.length; i++) {
     const texto = lances[i]
     const cor = jogo.turn()
@@ -151,6 +152,20 @@ export function converter(lances, fen) {
     }
     // Promoção sem peça escrita: fica a dama.
     if (achados.length > 1 && achados.every((l) => l.promotion)) achados = achados.filter((l) => l.promotion === (alvo.promocao ?? 'q'))
+    // Escolha já feita numa tentativa anterior (ver abaixo).
+    if (forcados[i]) achados = achados.filter((l) => l.san === forcados[i])
+    // O livro às vezes escreve um lance que serve para duas peças ("Q-B4"): fica a única opção
+    // com que o resto da partida continua legal.
+    if (achados.length > 1) {
+      const servem = achados.filter((l) => {
+        const r = converter(lances, fen, { ...forcados, [i]: l.san })
+        return !r.erro && !r.avisos.length
+      })
+      if (servem.length === 1) {
+        avisosDeAmbiguidade.push(`${rotulo}: ambíguo no livro (${achados.map((l) => l.san).join(', ')}); só ${servem[0].san} permite o resto da partida, com os mesmos xeques e mates`)
+        achados = servem
+      }
+    }
     if (achados.length !== 1) {
       const opcoes = achados.map((l) => l.san).join(', ')
       return { sans, erro: `${rotulo}: ${achados.length ? `ambíguo (${opcoes})` : 'nenhum lance legal bate'}`, avisos }
@@ -175,7 +190,7 @@ export function converter(lances, fen) {
     else if (alvo.xeque && !xequeNoTabuleiro) avisos.push(`${rotulo}: o texto diz xeque, o tabuleiro não`)
     else if (!alvo.xeque && !alvo.mate && xequeNoTabuleiro) avisos.push(`${rotulo}: é xeque no tabuleiro, o texto não diz`)
   }
-  return { sans, erro: null, avisos, fen: jogo.fen(), mate: jogo.isCheckmate() }
+  return { sans, erro: null, avisos, ambiguidades: avisosDeAmbiguidade, fen: jogo.fen(), mate: jogo.isCheckmate() }
 }
 
 /** Posição inicial com a vantagem dada ("Remove White's Queen Knight", "Remove Black's Queen"...). */

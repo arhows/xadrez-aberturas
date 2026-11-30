@@ -40,5 +40,5 @@ export function converterPartida(p) {
   let fen
   try { fen = fenComVantagem(p.campos.Vantagem) } catch (e) { return { ...p, erro: e.message } }
   const r = converter(p.lances, fen)
-  return { ...p, fenInicial: fen, sans: r.sans, erro: p.problema ?? r.erro, avisos: r.avisos, mate: r.mate }
+  return { ...p, fenInicial: fen, sans: r.sans, erro: p.problema ?? r.erro, avisos: r.avisos, ambiguidades: r.ambiguidades ?? [], mate: r.mate }
 }

@@ -37,3 +37,5 @@ texto corrido, os lances são acrescentados à mão com uma linha `Obs:`, como n
   - 97: o mate aparece na frase seguinte ("Double check and mate!").
   - 105: o livro imprime só "PxP", ambíguo; a continuação mostra que foi dxc6.
 - Partidas 125–192 (2026-11-29): os lances bateram nas duas transcrições, sem ajustes. Os mates anunciados que o livro imprime como linhas de lance (147, 153, 174) entram na partida.
+- Partidas 193–261 (2026-11-29): os lances bateram nas duas transcrições. O livro tem lances ambíguos (200, 208, 226, 234, 251), resolvidos pelas notas e pela posição; cada um tem uma linha `Obs:` na fonte. Em 214 e 219 uma das transcrições esqueceu o "mate".
+  Desde este lote, o conversor resolve sozinho as ambiguidades em que só uma opção permite o resto da partida com os mesmos xeques e mates. Quando as duas servem, o lote para e a decisão é tomada olhando a página.
