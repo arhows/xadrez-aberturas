@@ -200,20 +200,24 @@ export function converter(lances, fen, forcados = {}) {
 /** Posição inicial com a vantagem dada ("Remove White's Queen Knight", "Remove Black's Queen"...). */
 export function fenComVantagem(texto) {
   if (!texto) return undefined
-  const m = texto.match(/Remove (White|Black)'s (King|Queen)(?: (Rook|Knight|Bishop))?( Pawn)?/i)
-  if (!m) throw new Error(`vantagem desconhecida: ${texto}`)
-  const branca = m[1].toLowerCase() === 'white'
-  const ala = m[2].toLowerCase()
-  const coluna = m[3]
-    ? { rook: { king: 'h', queen: 'a' }, knight: { king: 'g', queen: 'b' }, bishop: { king: 'f', queen: 'c' } }[m[3].toLowerCase()][ala]
-    : ala === 'king' ? (m[4] ? 'e' : null) : 'd'
-  if (!coluna) throw new Error(`vantagem desconhecida: ${texto}`)
-  // "King Bishop Pawn" = peão da coluna f; sem "Pawn", a peça na primeira fila.
-  const casa = coluna + (m[4] ? (branca ? '2' : '7') : branca ? '1' : '8')
+  // Uma ou mais remoções: "Remove White's Queen Knight and Black's King Bishop Pawn".
+  const partes = [...texto.matchAll(/(White|Black)'s (King|Queen)(?: (Rook|Knight|Bishop))?( Pawn)?/gi)]
+  if (!/^Remove /i.test(texto) || !partes.length) throw new Error(`vantagem desconhecida: ${texto}`)
   const jogo = new Chess()
-  jogo.remove(casa)
+  let tirar = ''
+  for (const m of partes) {
+    const branca = m[1].toLowerCase() === 'white'
+    const ala = m[2].toLowerCase()
+    const coluna = m[3]
+      ? { rook: { king: 'h', queen: 'a' }, knight: { king: 'g', queen: 'b' }, bishop: { king: 'f', queen: 'c' } }[m[3].toLowerCase()][ala]
+      : ala === 'king' ? (m[4] ? 'e' : null) : 'd'
+    if (!coluna) throw new Error(`vantagem desconhecida: ${texto}`)
+    // "King Bishop Pawn" = peão da coluna f; sem "Pawn", a peça na primeira fila.
+    const casa = coluna + (m[4] ? (branca ? '2' : '7') : branca ? '1' : '8')
+    jogo.remove(casa)
+    tirar += { a1: 'Q', h1: 'K', a8: 'q', h8: 'k' }[casa] ?? ''
+  }
   let [pos, vez, roque, ...resto] = jogo.fen().split(' ')
-  const tira = { a1: 'Q', h1: 'K', a8: 'q', h8: 'k' }[casa]
-  if (tira) roque = roque.replace(tira, '') || '-'
-  return [pos, vez, roque, ...resto].join(' ')
+  for (const c of tirar) roque = roque.replace(c, '')
+  return [pos, vez, roque || '-', ...resto].join(' ')
 }

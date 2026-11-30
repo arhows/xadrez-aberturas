@@ -35,13 +35,16 @@ function local(texto) {
 
 function vantagem(texto) {
   if (!texto) return undefined
-  const m = texto.match(/Remove (White|Black)'s (King|Queen)(?: (Rook|Knight|Bishop))?( Pawn)?/i)
-  const cor = m[1] === 'White' ? 'As brancas' : 'As pretas'
-  const ala = m[2] === 'King' ? 'do rei' : 'da dama'
   const DA = { Rook: 'da torre', Knight: 'do cavalo', Bishop: 'do bispo' }
-  if (m[4]) return `${cor} jogam sem o peão ${m[3] ? `${DA[m[3]]} ${ala}` : ala}`
-  if (!m[3]) return `${cor} jogam sem a dama`
-  return `${cor} jogam sem ${PECAS[m[3]]} ${ala}`
+  const frases = [...texto.matchAll(/(White|Black)'s (King|Queen)(?: (Rook|Knight|Bishop))?( Pawn)?/gi)].map((m) => {
+    const cor = m[1] === 'White' ? 'as brancas' : 'as pretas'
+    const ala = m[2] === 'King' ? 'do rei' : 'da dama'
+    if (m[4]) return `${cor} jogam sem o peão ${m[3] ? `${DA[m[3]]} ${ala}` : ala}`
+    if (!m[3]) return `${cor} jogam sem a dama`
+    return `${cor} jogam sem ${PECAS[m[3]]} ${ala}`
+  })
+  const texto2 = frases.join(', e ')
+  return texto2[0].toUpperCase() + texto2.slice(1)
 }
 
 const pasta = 'scripts/miniaturas/fontes'

@@ -85,5 +85,8 @@ describe('notação descritiva', () => {
   it('tira a peça da vantagem e o roque correspondente', () => {
     expect(fenComVantagem("Remove White's Queen Rook")).toBe('rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/1NBQKBNR w Kkq - 0 1')
     expect(fenComVantagem("Remove White's Queen")).toBe('rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNB1KBNR w KQkq - 0 1')
+    expect(fenComVantagem("Remove White's Queen Knight and Black's King Bishop Pawn")).toBe(
+      'rnbqkbnr/ppppp1pp/8/8/8/8/PPPPPPPP/R1BQKBNR w KQkq - 0 1',
+    )
   })
 })
