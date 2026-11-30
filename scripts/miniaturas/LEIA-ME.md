@@ -52,3 +52,4 @@ texto corrido, os lances são acrescentados à mão com uma linha `Obs:`, como n
   - "PxP e.p.ch" (458) era separado em dois lances; corrigido, e "e.p." agora exige captura en passant.
   - Na 497, o "Kt-Kt5!" ambíguo ficou como Ng4, que ameaça mate.
   - Quatro ambiguidades foram resolvidas pela continuação.
+- Partidas 502–558 (2026-11-29): os lances bateram nas duas transcrições. Na 505, "QxKt(Kt5)" dá a casa do cavalo pelo lado das pretas; o conversor agora aceita isso na segunda tentativa. Quatro ambiguidades foram resolvidas pela continuação.

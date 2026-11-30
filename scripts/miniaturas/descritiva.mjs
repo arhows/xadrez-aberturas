@@ -112,8 +112,9 @@ function bate(lance, alvo, cor, ids, solto) {
       if (ala !== q.ala) return false
     }
     if (alvo.captura.casa) {
-      const cs = casas(alvo.captura.casa, cor)
-      if (!cs || !cs.includes(lance.to)) return false
+      // Às vezes o livro dá a casa da peça capturada do ponto de vista do dono dela.
+      const cs = [...(casas(alvo.captura.casa, cor) ?? []), ...(solto ? (casas(alvo.captura.casa, cor === 'w' ? 'b' : 'w') ?? []) : [])]
+      if (!cs.includes(lance.to)) return false
     }
   } else {
     if (lance.captured) return false
