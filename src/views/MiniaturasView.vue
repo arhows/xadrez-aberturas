@@ -67,8 +67,7 @@ const lado = (p: Miniatura) => (p.vencedor === 'w' ? 'brancas' : 'pretas')
       golpe decisivo. Os lances que você errar voltam na revisão.
     </p>
     <p class="suave">
-      {{ partidas.length }} partidas por enquanto (nº {{ partidas[0]?.n }} a {{ partidas.at(-1)?.n }}); as outras chegam
-      aos poucos · {{ feitas }} feitas
+      {{ partidas.length }} partidas (nº {{ partidas[0]?.n }} a {{ partidas.at(-1)?.n }}) · {{ feitas }} feitas
     </p>
     <p v-if="faltando.length" class="suave">
       Faltam as partidas {{ faixas(faltando) }}: as páginas delas não estão no exemplar digitalizado usado aqui.

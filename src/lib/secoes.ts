@@ -60,7 +60,7 @@ export const PRATICAR: SecaoDoApp = {
         { id: 'taticas', icone: 'mira', nome: 'Táticas e mates', descricao: 'Por tema e por livro: garfos, cravadas, mates em 1 a 4', para: '/exercicios' },
         { id: 'sequencia', icone: 'escada', nome: 'Sequência', descricao: 'Exercícios cada vez mais difíceis até o primeiro erro', para: { name: 'diario', query: { modo: 'sequencia' } } },
         { id: 'relampago', icone: 'raio', nome: 'Relâmpago', descricao: 'O máximo de acertos contra o relógio', para: '/relampago' },
-        { id: 'miniaturas', icone: 'chama', nome: 'Miniaturas', descricao: 'Partidas curtas do Chernev: ache os lances do vencedor até o golpe final', para: '/miniaturas' },
+        { id: 'miniaturas', icone: 'chama', nome: 'Miniaturas', descricao: 'As 1000 partidas curtas do Chernev: ache os lances do vencedor até o golpe final', para: '/miniaturas' },
       ],
     },
     {
