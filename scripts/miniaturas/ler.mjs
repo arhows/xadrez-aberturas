@@ -9,7 +9,7 @@ export function lerTranscricao(texto) {
     if (!cab) continue
     const p = { n: Number(cab[1]), lances: [], campos: {} }
     for (const linha of linhas.slice(1)) {
-      const campo = linha.match(/^(Local|Brancas|Pretas|Vantagem|FEN|Fim|Obs|Extra):\s*(.*)$/)
+      const campo = linha.match(/^(Local|Brancas|Pretas|Vantagem|VantagemPt|FEN|Fim|Obs|Extra):\s*(.*)$/)
       if (campo) { p.campos[campo[1]] = (p.campos[campo[1]] ? p.campos[campo[1]] + ' | ' : '') + campo[2]; continue }
       const m = linha.match(/^(\d+)\s+(.*)$/)
       if (!m) { p.campos.Obs = (p.campos.Obs ? p.campos.Obs + ' | ' : '') + linha; continue }

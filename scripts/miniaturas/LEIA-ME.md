@@ -60,3 +60,7 @@ texto corrido, os lances são acrescentados à mão com uma linha `Obs:`, como n
   - Na 677 e na 698, os lances ambíguos foram resolvidos pela posição.
   - "dis.ch" (xeque descoberto) passou a ser lido.
   - A 712 apareceu em dois trechos; ficou a cópia que foi comparada.
+- Partidas 725–776 (2026-11-29): os lances bateram nas duas transcrições. Ajustes:
+  - A 727 tem vantagem "sem a torre da dama, com o peão da torre em a3", e ganhou `FEN:`.
+  - Criado o campo `VantagemPt:`, que é obrigatório junto com `FEN:` e dá o texto da vantagem em português.
+  - Na 736, o "QxBP" ambíguo ficou como Qxf2, pela ameaça de mate abafado citada no fim.

@@ -58,6 +58,7 @@ const partidas = []
 const problemas = []
 for (const p of lidas) {
   const c = converterPartida(p)
+  if (p.campos.FEN && !p.campos.VantagemPt) problemas.push(`#${p.n}: FEN sem VantagemPt`)
   if (c.erro || c.avisos.length) {
     problemas.push(`#${p.n}: ${[c.erro, ...c.avisos].filter(Boolean).join('; ')}`)
     continue
@@ -72,7 +73,7 @@ for (const p of lidas) {
     pretas: nome(p.campos.Pretas),
     ...(lugar ? { local: lugar } : {}),
     ...(ano ? { ano } : {}),
-    ...(p.campos.Vantagem ? { vantagem: vantagem(p.campos.Vantagem) + (p.campos.FEN ? ', mas começam com dois lances seguidos' : ''), fen: c.fenInicial } : {}),
+    ...(p.campos.Vantagem ? { vantagem: p.campos.VantagemPt || vantagem(p.campos.Vantagem), fen: c.fenInicial } : {}),
     lances: c.sans.join(' '),
     vencedor,
     mate: !!c.mate,
