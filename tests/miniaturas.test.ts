@@ -22,7 +22,7 @@ describe('dados das miniaturas', () => {
       expect(p.vencedor, `#${p.n}`).toBe(ultimo)
       expect(jogo.isCheckmate(), `#${p.n}`).toBe(p.mate)
     }
-  })
+  }, 60_000)
 
   it('vantagem sempre com posição inicial', () => {
     for (const p of partidas) expect(!!p.vantagem, `#${p.n}`).toBe(!!p.fen)

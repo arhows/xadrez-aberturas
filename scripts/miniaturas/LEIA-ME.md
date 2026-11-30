@@ -53,3 +53,4 @@ texto corrido, os lances são acrescentados à mão com uma linha `Obs:`, como n
   - Na 497, o "Kt-Kt5!" ambíguo ficou como Ng4, que ameaça mate.
   - Quatro ambiguidades foram resolvidas pela continuação.
 - Partidas 502–558 (2026-11-29): os lances bateram nas duas transcrições. Na 505, "QxKt(Kt5)" dá a casa do cavalo pelo lado das pretas; o conversor agora aceita isso na segunda tentativa. Quatro ambiguidades foram resolvidas pela continuação.
+- Partidas 559–616 (2026-11-29): **o PDF não tem as páginas 300 e 301 do livro**. As partidas 595 a 598 não existem no arquivo e a 594 fica incompleta; as cinco ficam de fora, e a lista do app mostra o aviso. A partir do índice 312 do PDF, a página do livro é o índice + 10, não + 12. O livro imprime a 606 antes da 605. Na 559, uma das transcrições errou o 7º lance das pretas (a página mostra Q-K4).

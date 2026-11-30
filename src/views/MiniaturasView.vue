@@ -36,6 +36,23 @@ const blocos = computed(() => {
   return [...porBloco].map(([inicio, lista]) => ({ titulo: `${inicio}–${inicio + 49}`, partidas: lista }))
 })
 
+/** Números do livro que faltam na sequência (páginas ausentes do PDF usado na transcrição). */
+const faltando = (() => {
+  const ns = new Set(partidas.map((p) => p.n))
+  const ultimo = partidas.at(-1)?.n ?? 0
+  return Array.from({ length: ultimo }, (_, i) => i + 1).filter((n) => !ns.has(n))
+})()
+const faixas = (ns: number[]) =>
+  ns
+    .reduce<number[][]>((acc, n) => {
+      const ult = acc.at(-1)
+      if (ult && n === ult[1] + 1) ult[1] = n
+      else acc.push([n, n])
+      return acc
+    }, [])
+    .map(([a, b]) => (a === b ? `${a}` : `${a}–${b}`))
+    .join(', ')
+
 const lances = (p: Miniatura) => lancesAntesDoFen(p.fen) + Math.ceil(separar(p.lances).length / 2)
 const lado = (p: Miniatura) => (p.vencedor === 'w' ? 'brancas' : 'pretas')
 </script>
@@ -52,6 +69,9 @@ const lado = (p: Miniatura) => (p.vencedor === 'w' ? 'brancas' : 'pretas')
     <p class="suave">
       {{ partidas.length }} partidas por enquanto (nº {{ partidas[0]?.n }} a {{ partidas.at(-1)?.n }}); as outras chegam
       aos poucos · {{ feitas }} feitas
+    </p>
+    <p v-if="faltando.length" class="suave">
+      Faltam as partidas {{ faixas(faltando) }}: as páginas delas não estão no exemplar digitalizado usado aqui.
     </p>
 
     <section class="revisao" :class="{ vazia: !revisoes.length }">
