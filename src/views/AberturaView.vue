@@ -3,6 +3,7 @@ import { computed } from 'vue'
 import { useRoute } from 'vue-router'
 import Avaliacao from '../components/Avaliacao.vue'
 import MiniTabuleiro from '../components/MiniTabuleiro.vue'
+import PopularidadeLichess from '../components/PopularidadeLichess.vue'
 import { caminhoDaArmadilha } from '../lib/arvore'
 import { buscarCapitulo } from '../lib/capitulos'
 import { baixarTexto } from '../lib/download'
@@ -169,6 +170,8 @@ function baixarPgn() {
         </li>
       </ul>
     </details>
+
+    <PopularidadeLichess v-if="capitulo.capitulo.linhas.length > 1" :capitulo="capitulo" />
 
     <details v-for="grupo in capitulo.capitulo.grupos" :key="grupo.id" class="grupo">
       <summary>
