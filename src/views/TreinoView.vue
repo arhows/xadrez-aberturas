@@ -512,6 +512,11 @@ const titulo = computed(() =>
   partida.value ? descreverUnidade(capitulo, partida.value.alvo) : null,
 )
 
+/** "Coluna 23 · 9.Qd2": a coluna e o nome dela, para saber qual linha o treino está cobrando. */
+const nomeDaLinha = computed(() =>
+  titulo.value ? [titulo.value.titulo, titulo.value.nome].filter(Boolean).join(' · ') : '',
+)
+
 /** O adversário acabou de entrar numa nota: mostra o comentário dela. */
 const notaAoEntrar = computed(() => {
   const atual = partida.value
@@ -653,7 +658,7 @@ if (revisaoAutomatica || route.query.comecar === '1') iniciarSessao()
   <div v-else-if="noDoTabuleiro" class="tela">
     <div v-if="fase === 'jogando'" class="progresso fino linha-progresso so-celular">
       <div class="rotulos">
-        <span class="nome-linha">{{ titulo?.titulo }}</span>
+        <span class="nome-linha">{{ nomeDaLinha }}</span>
         <span>lance <strong>{{ partida?.jogadas.length ?? 0 }}</strong> de {{ totalDaLinha }}</span>
       </div>
       <div class="trilho"><span :style="{ width: `${progressoDaLinha}%` }"></span></div>
@@ -677,14 +682,14 @@ if (revisaoAutomatica || route.query.comecar === '1') iniciarSessao()
       <template v-if="fase === 'jogando'">
         <div class="so-computador cabeca-painel">
           <RouterLink :to="voltarPara" class="trilha">‹ {{ nomeDaVolta }}</RouterLink>
-          <h1 class="titulo-pagina">Treino</h1>
+          <h1 class="titulo-pagina">{{ capitulo.capitulo.nome }}</h1>
           <p class="apoio suave">
-            {{ partida?.cor === 'w' ? 'Você joga de brancas' : 'Você joga de pretas' }}<template v-if="revisando"> · revisão</template>
+            {{ revisaoAutomatica ? 'Revisão do dia' : 'Treino' }} · {{ partida?.cor === 'w' ? 'você joga de brancas' : 'você joga de pretas' }}<template v-if="revisando"> · revisão</template>
           </p>
         </div>
         <div class="progresso so-computador">
           <div class="rotulos">
-            <span>{{ titulo?.titulo }}</span>
+            <span class="nome-linha">{{ nomeDaLinha }}</span>
             <span>lance <strong>{{ partida?.jogadas.length ?? 0 }}</strong> de {{ totalDaLinha }}</span>
           </div>
           <div class="trilho"><span :style="{ width: `${progressoDaLinha}%` }"></span></div>
