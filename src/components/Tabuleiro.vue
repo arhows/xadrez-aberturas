@@ -9,7 +9,7 @@ import 'chessground/assets/chessground.brown.css'
 import 'chessground/assets/chessground.cburnett.css'
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import PecasCapturadas from './PecasCapturadas.vue'
-import { corDaPosicao, destinosLegais, estaEmXeque } from '../lib/lances'
+import { casaDoReiEmMate, corDaPosicao, destinosLegais, estaEmXeque } from '../lib/lances'
 import { progresso } from '../lib/progresso'
 import { formatarAvaliacao } from '../lib/motor'
 import { chanceDasBrancas } from '../lib/probabilidade'
@@ -59,6 +59,17 @@ const props = withDefaults(
 )
 
 const posicaoDoSelo = computed(() => (props.selo ? cantoDaCasa(props.selo.casa, props.orientacao) : null))
+
+/** Rei em xeque-mate: leva o sinal "#" no canto da casa, como no lichess. */
+const posicaoDoMate = computed(() => {
+  if (props.destinos || props.editavel) return null
+  try {
+    const casa = casaDoReiEmMate(props.fen)
+    return casa ? cantoDaCasa(casa, props.orientacao) : null
+  } catch {
+    return null
+  }
+})
 
 const comBarra = computed(() => props.avaliacao !== undefined && progresso.config.barraAvaliacao)
 const chance = computed(() => (props.avaliacao == null ? 50 : chanceDasBrancas(props.avaliacao)))
@@ -198,7 +209,7 @@ onBeforeUnmount(() => temaEscuro.removeEventListener('change', trocarPinceis))
 </script>
 
 <template>
-  <div class="conjunto tabuleiro-tema">
+  <div class="conjunto tabuleiro-tema" :class="{ 'com-mate': posicaoDoMate }">
     <PecasCapturadas v-if="capturadas" :fen="fen" :lado="orientacao === 'white' ? 'b' : 'w'" />
     <div class="grade" :class="{ 'com-barra': comBarra }">
       <div
@@ -234,6 +245,14 @@ onBeforeUnmount(() => temaEscuro.removeEventListener('change', trocarPinceis))
           </svg>
           <template v-else>{{ selo.simbolo }}</template>
         </span>
+        <span
+          v-if="posicaoDoMate"
+          class="selo-casa mate"
+          :style="{ left: `${posicaoDoMate.esquerda}%`, top: `${posicaoDoMate.topo}%` }"
+          role="img"
+          aria-label="Xeque-mate"
+          title="Xeque-mate"
+        >#</span>
       </div>
       <div class="colunas coordenadas" aria-hidden="true">
         <span v-for="c in colunas" :key="c">{{ c }}</span>
@@ -372,6 +391,12 @@ onBeforeUnmount(() => temaEscuro.removeEventListener('change', trocarPinceis))
 .selo-casa.imprecisao { background: #e3ad1d; }
 .selo-casa.erro { background: #e0802a; }
 .selo-casa.grave { background: #c9352f; }
+/* O rei em mate muitas vezes está na borda: o sinal fica por dentro do canto, sem ser cortado. */
+.selo-casa.mate { background: #d23c32; font-size: clamp(12px, 2.6vmin, 18px); transform: translate(-100%, 4%); }
+/* No mate, o brilho vermelho do rei fica mais forte que no xeque comum. */
+.com-mate :deep(cg-board square.check) {
+  background: radial-gradient(ellipse at center, rgb(230 30 20) 0%, rgb(230 30 20 / 60%) 40%, transparent 75%);
+}
 /* No computador o tabuleiro ganha cantos arredondados; no celular vai de ponta a ponta. */
 @media (min-width: 800px) {
   .moldura {

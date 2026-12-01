@@ -71,6 +71,13 @@ export function estaEmXeque(fen: string): boolean {
   return new Chess(fen).inCheck()
 }
 
+/** Casa do rei que levou xeque-mate (o da vez), ou null se a posição não for mate. */
+export function casaDoReiEmMate(fen: string): string | null {
+  const jogo = new Chess(fen)
+  if (!jogo.isCheckmate()) return null
+  return jogo.findPiece({ type: 'k', color: jogo.turn() })[0] ?? null
+}
+
 /** Casas de origem e destino de um lance em SAN, ou null se ele for ilegal. */
 export function casasDoLance(fen: string, san: string): { from: string; to: string } | null {
   try {
