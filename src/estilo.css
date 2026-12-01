@@ -359,7 +359,11 @@ code {
 .barra-inferior [aria-current='page'] .icone,
 .barra-inferior [aria-expanded='true'] .icone { background: var(--destaque-suave); }
 
+/* O menu fica preso no alto ao rolar páginas longas (no celular é a barra de baixo). */
 .topo {
+  position: sticky;
+  top: 0;
+  z-index: 20;
   display: flex;
   align-items: center;
   gap: var(--espaco-1);
@@ -367,6 +371,10 @@ code {
   padding: 0 var(--espaco-5);
   border-bottom: 1px solid var(--borda);
   background: var(--superficie);
+}
+/* Âncoras e foco do teclado não ficam escondidos atrás do menu fixo. */
+@media (min-width: 800px) {
+  html { scroll-padding-top: var(--topo-altura); }
 }
 .topo .marca {
   display: flex;
