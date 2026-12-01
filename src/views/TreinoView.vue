@@ -365,6 +365,8 @@ function registrarErro(aresta: Aresta) {
   }
 }
 
+const naFila = (linha: string, cor: UnidadeRevisao['cor']) => fila.value.some((u) => u.linha === linha && u.cor === cor)
+
 function aoJogar(de: string, para: string) {
   const atual = partida.value!
   const aceito = lancesAceitos(arvore, atual, escopoDaPartida).find(
@@ -385,6 +387,23 @@ function aoJogar(de: string, para: string) {
       nota: lerNota(chaveDaNota(idCapitulo, certo.id)),
     }
     // Desfaz o lance e espera o usuário jogar o certo, com a seta na tela.
+    aguardando.value = true
+    esperar(TEMPO_DESFAZER_MS, () => {
+      aguardando.value = false
+      tabuleiro.value?.sincronizar()
+    })
+    return
+  }
+
+  // Lance do livro que sai da linha cobrada e só leva a variantes já treinadas nesta sessão
+  // (ou fora da fila): trocar de alvo para elas faria a mesma variante voltar sem fim.
+  // Não conta como erro; o usuário procura o outro lance (com pista, se precisar).
+  const certo = esperado.value
+  if (!revisando.value && certo && !aceito.linhas.includes(atual.alvo) && !aceito.linhas.some((id) => naFila(id, atual.cor))) {
+    aviso.value = {
+      tipo: 'neutro',
+      texto: 'Esse lance também é do livro, mas leva a uma variante que já saiu da fila. Nesta variante o livro segue com outro lance: procure-o (a pista ajuda).',
+    }
     aguardando.value = true
     esperar(TEMPO_DESFAZER_MS, () => {
       aguardando.value = false
@@ -437,7 +456,10 @@ function finalizarPartida() {
     const id = idCartao({ capitulo: idCapitulo, linha: alvo, cor })
     const nota = notaDaPartida(placar.value.erros, placar.value.pistas)
     progresso.cartoes[id] = aplicarResultado(progresso.cartoes[id], nota, dataLocal())
-    fila.value = fila.value.filter((u) => idCartao(u) !== id)
+    // A sorteada também sai: se a partida trocou de alvo, ela voltaria logo e repetiria o mesmo trecho.
+    // O cartão dela não muda (como ao pular), então continua pendente para a próxima revisão.
+    const sorteada = unidadeSorteada ? idCartao(unidadeSorteada) : null
+    fila.value = fila.value.filter((u) => idCartao(u) !== id && idCartao(u) !== sorteada)
   }
   fase.value = 'fim-partida'
 }
