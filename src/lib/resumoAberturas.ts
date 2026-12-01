@@ -1,19 +1,25 @@
 import { computed } from 'vue'
 import { obterCapitulos, type CapituloCarregado } from './capitulos'
-import { planoDeRevisao } from './escopo'
+import { coresDaEscolha, corDoCapitulo, planoDeRevisao } from './escopo'
 import { progresso } from './progresso'
-import { dataLocal, estaDominado, estaPendente, idCartao } from './srs'
+import { dataLocal, estaPendente, fracaoDominada, idCartao } from './srs'
 import type { Linha } from './tipos'
 
 /** Resumos de progresso das aberturas, usados no início, na lista e na página de cada uma. */
 
+/** Cartões da linha nas cores que o usuário treina neste capítulo (as duas, ou só a escolhida). */
 const cartoesDe = (capitulo: CapituloCarregado, linha: string) =>
-  (['w', 'b'] as const).map((cor) => progresso.cartoes[idCartao({ capitulo: capitulo.capitulo.id, linha, cor })])
+  coresDaEscolha(corDoCapitulo(capitulo, progresso.corPorCapitulo)).map(
+    (cor) => progresso.cartoes[idCartao({ capitulo: capitulo.capitulo.id, linha, cor })],
+  )
 
-/** Dominar a linha é dominar as duas cores; cada cor vale metade. */
+/**
+ * Progresso da linha até o domínio: média das cores treinadas, e em cada cor cada revisão
+ * certa no prazo vale um terço (a terceira seguida a torna dominada).
+ */
 export function percentualLinha(capitulo: CapituloCarregado, linha: Linha): number {
-  const dominadas = cartoesDe(capitulo, linha.id).filter(estaDominado).length
-  return (dominadas / 2) * 100
+  const cartoes = cartoesDe(capitulo, linha.id)
+  return Math.round((cartoes.reduce((soma, cartao) => soma + fracaoDominada(cartao), 0) / cartoes.length) * 100)
 }
 
 export function percentual(capitulo: CapituloCarregado, linhas: Linha[] = capitulo.capitulo.linhas): number {

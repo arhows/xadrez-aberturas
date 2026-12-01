@@ -105,6 +105,11 @@ export function estaDominado(cartao: Cartao | undefined): boolean {
   return cartao !== undefined && cartao.repeticoes >= REPETICOES_DOMINADO
 }
 
+/** Caminho até o domínio, de 0 a 1: cada revisão certa no prazo vale um terço; um erro volta a zero. */
+export function fracaoDominada(cartao: Cartao | undefined): number {
+  return cartao ? Math.min(cartao.repeticoes, REPETICOES_DOMINADO) / REPETICOES_DOMINADO : 0
+}
+
 /** Quantas linhas novas ainda cabem hoje, somando todos os capítulos. */
 export function vagasDoDia(
   cartoes: Record<string, Cartao>,

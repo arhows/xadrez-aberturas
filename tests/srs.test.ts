@@ -3,6 +3,7 @@ import {
   aplicarResultado,
   estaDominado,
   filaDoDia,
+  fracaoDominada,
   idCartao,
   notaDaPartida,
   revisar,
@@ -62,6 +63,13 @@ describe('SM-2 simplificado', () => {
     expect(estaDominado(undefined)).toBe(false)
     expect(estaDominado(cartao({ repeticoes: 2 }))).toBe(false)
     expect(estaDominado(cartao({ repeticoes: 3 }))).toBe(true)
+  })
+
+  it('cada revisão certa no prazo vale um terço do domínio', () => {
+    expect(fracaoDominada(undefined)).toBe(0)
+    expect(fracaoDominada(cartao({ repeticoes: 1 }))).toBeCloseTo(1 / 3)
+    expect(fracaoDominada(cartao({ repeticoes: 2 }))).toBeCloseTo(2 / 3)
+    expect(fracaoDominada(cartao({ repeticoes: 7 }))).toBe(1)
   })
 })
 
