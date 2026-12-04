@@ -42,6 +42,7 @@ export const AUTORES_DOS_LIVROS: Record<string, string> = {
   'quatro-cavalos-pretas': 'Contra os Quatro Cavalos',
   petrov: 'Petrov',
   'petrov-brancas': 'Contra a Petrov',
+  londres: 'Sistema Londres',
 }
 
 /** Explicação curta de cada tema, mostrada antes dos problemas. */
@@ -78,6 +79,8 @@ export const EXPLICACOES: Record<string, string> = {
     'Problemas táticos de partidas reais da Defesa Petrov (1.e4 e5 2.Nf3 Nf6), incluindo o Gambito Stafford, jogadas no lichess, sempre pelas pretas. As brancas acabam de jogar: ache o melhor lance e siga a combinação até o fim. Estão separados pela fase da partida (abertura, saída da abertura e meio-jogo) e por dificuldade, e cada um mostra a variante e o lance em que aconteceu. Os padrões se repetem: aprenda a reconhecê-los nas suas partidas.',
   'petrov-brancas':
     'Problemas táticos de partidas reais contra a Defesa Petrov (1.e4 e5 2.Nf3 Nf6), incluindo o Gambito Stafford, jogadas no lichess, sempre pelas brancas. As pretas acabam de jogar: ache o melhor lance e siga a combinação até o fim. Estão separados pela fase da partida (abertura, saída da abertura e meio-jogo) e por dificuldade, e cada um mostra a variante e o lance em que aconteceu.',
+  londres:
+    'Problemas táticos das partidas históricas do Sistema Londres do material do curso (1.d4, Nf3 e Bf4 contra ...d5 e ...e6), sempre pelas brancas. O Stockfish percorreu cada partida e marcou os momentos em que só um lance ganhava, e em todos o mestre encontrou o lance. O adversário acaba de jogar: ache o lance e siga a combinação até o fim. Repare nos padrões típicos do Londres: o sacrifício em h7, a dama em h5, o cavalo em e5 e g5, as torres pela coluna h. Estão separados por fase (abertura, meio-jogo e finais) e por dificuldade.',
   hangingPiece:
     'Uma peça desprotegida (ou mal protegida) pode ser capturada de graça. Antes de qualquer plano, olhe o que o adversário deixou sem defesa — e o que você deixou.',
   fork: 'Garfo: uma peça ataca duas (ou mais) peças ao mesmo tempo, e o adversário só consegue salvar uma. O cavalo é o rei dos garfos, mas peões, damas e até o rei também garfam.',
