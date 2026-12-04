@@ -14,8 +14,8 @@ if (!BINARIO || !PGN || !ID) throw new Error('Uso: node scripts/taticas/gerar-pa
 
 const CONJUNTOS = {
   londres: {
-    tema: 'londres',
-    livro: 'Sistema Londres, táticas das partidas do curso',
+    tema: 'londres-curso',
+    livro: 'Sistema Londres, táticas pelas brancas',
     fonte: 'Partidas históricas do Sistema Londres (variante clássica com ...e6), material de apoio do curso. Problemas achados pelo Stockfish 19.',
   },
 }
@@ -241,9 +241,9 @@ async function principal() {
   writeFileSync(CACHE, JSON.stringify(cache))
 
   const FASES = [
-    { chave: 'abertura', arquivo: '1-abertura', nome: 'Abertura (até o lance 15)' },
-    { chave: 'meio-jogo', arquivo: '2-meio-jogo', nome: 'Meio-jogo' },
-    { chave: 'finais', arquivo: '3-finais', nome: 'Finais' },
+    { chave: 'abertura', arquivo: '1-abertura', nome: 'Partidas do curso: abertura (até o lance 15)' },
+    { chave: 'meio-jogo', arquivo: '2-meio-jogo', nome: 'Partidas do curso: meio-jogo' },
+    { chave: 'finais', arquivo: '3-finais', nome: 'Partidas do curso: finais' },
   ]
   for (const f of FASES) {
     const lista = problemas.filter((p) => p._fase === f.chave).sort((a, b) => a._dif - b._dif)

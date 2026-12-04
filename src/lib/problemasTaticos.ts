@@ -43,6 +43,8 @@ export const AUTORES_DOS_LIVROS: Record<string, string> = {
   petrov: 'Petrov',
   'petrov-brancas': 'Contra a Petrov',
   londres: 'Sistema Londres',
+  'londres-pretas': 'Contra o Sistema Londres',
+  'londres-curso': 'Sistema Londres',
 }
 
 /** Explicação curta de cada tema, mostrada antes dos problemas. */
@@ -80,6 +82,10 @@ export const EXPLICACOES: Record<string, string> = {
   'petrov-brancas':
     'Problemas táticos de partidas reais contra a Defesa Petrov (1.e4 e5 2.Nf3 Nf6), incluindo o Gambito Stafford, jogadas no lichess, sempre pelas brancas. As pretas acabam de jogar: ache o melhor lance e siga a combinação até o fim. Estão separados pela fase da partida (abertura, saída da abertura e meio-jogo) e por dificuldade, e cada um mostra a variante e o lance em que aconteceu.',
   londres:
+    'Problemas táticos de partidas reais do Sistema Londres (1.d4 com Bf4, contra ...d5 ou ...Nf6, incluindo o Londres acelerado) jogadas no lichess, sempre pelas brancas. As pretas acabam de jogar: ache o melhor lance e siga a combinação até o fim. Estão separados pela fase da partida e por dificuldade, e cada um mostra a variante e o lance em que aconteceu. O Londres é um sistema calmo e as táticas costumam surgir mais tarde, por isso a abertura vai até o lance 12. Os padrões se repetem: aprenda a reconhecê-los nas suas partidas.',
+  'londres-pretas':
+    'Problemas táticos de partidas reais contra o Sistema Londres (1.d4 com Bf4) jogadas no lichess, sempre pelas pretas. As brancas acabam de jogar: ache o melhor lance e siga a combinação até o fim. Estão separados pela fase da partida e por dificuldade, e cada um mostra a variante e o lance em que aconteceu. Servem também para quem joga o Londres: mostram os golpes que o adversário pode dar contra você.',
+  'londres-curso':
     'Problemas táticos das partidas históricas do Sistema Londres do material do curso (1.d4, Nf3 e Bf4 contra ...d5 e ...e6), sempre pelas brancas. O Stockfish percorreu cada partida e marcou os momentos em que só um lance ganhava, e em todos o mestre encontrou o lance. O adversário acaba de jogar: ache o lance e siga a combinação até o fim. Repare nos padrões típicos do Londres: o sacrifício em h7, a dama em h5, o cavalo em e5 e g5, as torres pela coluna h. Estão separados por fase (abertura, meio-jogo e finais) e por dificuldade.',
   hangingPiece:
     'Uma peça desprotegida (ou mal protegida) pode ser capturada de graça. Antes de qualquer plano, olhe o que o adversário deixou sem defesa — e o que você deixou.',

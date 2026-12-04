@@ -324,6 +324,32 @@ ABERTURAS.petrov = {
   fonte: 'partidas da Defesa Petrov',
   livro: { pretas: 'Petrov, táticas pelas pretas', brancas: 'Contra a Petrov, táticas pelas brancas' },
 }
+ABERTURAS.londres = {
+  // O lichess põe a maior parte do Londres como variante de outras famílias (Queen's Pawn Game,
+  // Indian Defense): essas entram pela 2ª etiqueta. O Londres acelerado é 1.d4 d5 2.Bf4.
+  etiqueta: ['London_System', 'London_System_with_Bd3', 'London_System_with_Be2'],
+  subetiquetas: [
+    'Queens_Pawn_Game_London_System',
+    'Queens_Pawn_Game_Accelerated_London_System',
+    'Indian_Defense_London_System',
+    'Indian_Defense_Accelerated_London_System',
+  ],
+  nome: 'Sistema Londres',
+  fases: [12, 17],
+  variantes: {
+    Queens_Pawn_Game_London_System: 'Londres contra ...d5 (3.Bf4)',
+    Queens_Pawn_Game_Accelerated_London_System: 'Londres acelerado (1.d4 d5 2.Bf4)',
+    Indian_Defense_London_System: 'Londres contra ...Nf6 (3.Bf4)',
+    Indian_Defense_Accelerated_London_System: 'Londres acelerado contra ...Nf6 (2.Bf4)',
+    London_System_Other_variations: 'Sistema Londres',
+    London_System_Poisoned_Pawn_Variation: 'Peão envenenado (...Qb6)',
+    London_System_with_Bd3_Other_variations: 'Londres com Bd3',
+    London_System_with_Be2_Other_variations: 'Londres com Be2',
+  },
+  tema: { brancas: 'londres', pretas: 'londres-pretas' },
+  fonte: 'partidas do Sistema Londres',
+  livro: { brancas: 'Sistema Londres, táticas pelas brancas', pretas: 'Contra o Sistema Londres, táticas pelas pretas' },
+}
 const CONFIG = ABERTURAS[ABERTURA]
 if (!CONFIG) throw new Error(`Abertura: ${Object.keys(ABERTURAS).join(' ou ')}`)
 const VARIANTES = CONFIG.variantes
@@ -359,7 +385,8 @@ for await (const linha of linhas) {
   }
   total++
   const [id, fen, lances, rating, desvio, popularidade, jogadas, temas, url, aberturas] = linha.split(',')
-  if (!PREFIXOS.includes(aberturas?.split(' ')[0])) continue
+  const [familia, subetiqueta] = aberturas?.split(' ') ?? []
+  if (!PREFIXOS.includes(familia) && !(CONFIG.subetiquetas ?? []).includes(subetiqueta)) continue
   // O FEN é a posição antes do lance do adversário: brancas na vez = as pretas resolvem.
   if (fen.split(' ')[1] !== (PRETAS ? 'w' : 'b')) continue
   if (Number(popularidade) < 85 || Number(jogadas) < 300 || Number(desvio) > 90) continue
