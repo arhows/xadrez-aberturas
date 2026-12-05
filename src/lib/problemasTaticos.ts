@@ -45,6 +45,8 @@ export const AUTORES_DOS_LIVROS: Record<string, string> = {
   londres: 'Sistema Londres',
   'londres-pretas': 'Contra o Sistema Londres',
   'londres-curso': 'Sistema Londres',
+  'gambito-escoces': 'Gambito Escocês',
+  'gambito-escoces-pretas': 'Contra o Gambito Escocês',
 }
 
 /** Explicação curta de cada tema, mostrada antes dos problemas. */
@@ -87,6 +89,10 @@ export const EXPLICACOES: Record<string, string> = {
     'Problemas táticos de partidas reais contra o Sistema Londres (1.d4 com Bf4) jogadas no lichess, sempre pelas pretas. As brancas acabam de jogar: ache o melhor lance e siga a combinação até o fim. Estão separados pela fase da partida e por dificuldade, e cada um mostra a variante e o lance em que aconteceu. Servem também para quem joga o Londres: mostram os golpes que o adversário pode dar contra você.',
   'londres-curso':
     'Problemas táticos das partidas históricas do Sistema Londres do material do curso (1.d4, Nf3 e Bf4 contra ...d5 e ...e6), sempre pelas brancas. O Stockfish percorreu cada partida e marcou os momentos em que só um lance ganhava, e em todos o mestre encontrou o lance. O adversário acaba de jogar: ache o lance e siga a combinação até o fim. Repare nos padrões típicos do Londres: o sacrifício em h7, a dama em h5, o cavalo em e5 e g5, as torres pela coluna h. Estão separados por fase (abertura, meio-jogo e finais) e por dificuldade.',
+  'gambito-escoces':
+    'Problemas táticos de partidas reais do Gambito Escocês (1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.Bc4, ou a mesma ideia pela Italiana, com 3.Bc4 e d4) jogadas no lichess, sempre pelas brancas. As pretas acabam de jogar: ache o melhor lance e siga a combinação até o fim. Estão separados pela fase da partida e por dificuldade, e cada um mostra a variante e o lance em que aconteceu. É um gambito de desenvolvimento rápido: procure os golpes em f7, as cravadas na coluna e e os ataques ao rei que ficou no centro.',
+  'gambito-escoces-pretas':
+    'Problemas táticos de partidas reais contra o Gambito Escocês (1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.Bc4, ou pela Italiana, com 3.Bc4 e d4) jogadas no lichess, sempre pelas pretas. As brancas acabam de jogar: ache o melhor lance e siga a combinação até o fim. Estão separados pela fase da partida e por dificuldade, e cada um mostra a variante e o lance em que aconteceu. Mostram tanto como punir um ataque precipitado das brancas quanto os golpes que você precisa evitar.',
   hangingPiece:
     'Uma peça desprotegida (ou mal protegida) pode ser capturada de graça. Antes de qualquer plano, olhe o que o adversário deixou sem defesa — e o que você deixou.',
   fork: 'Garfo: uma peça ataca duas (ou mais) peças ao mesmo tempo, e o adversário só consegue salvar uma. O cavalo é o rei dos garfos, mas peões, damas e até o rei também garfam.',

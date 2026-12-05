@@ -352,6 +352,24 @@ ABERTURAS.londres = {
   fonte: 'partidas do Sistema Londres',
   livro: { brancas: 'Sistema Londres, táticas pelas brancas', pretas: 'Contra o Sistema Londres, táticas pelas pretas' },
 }
+ABERTURAS['gambito-escoces'] = {
+  // O lichess não tem família própria: o gambito é a 2ª etiqueta da Escocesa (3.d4 exd4 4.Bc4)
+  // ou da Italiana (3.Bc4 e depois d4). A `etiqueta` não casa com nenhuma família; tudo entra
+  // pelas subetiquetas. As táticas começam cedo e escasseiam depois do lance 16, daí as fases.
+  etiqueta: 'Scotch_Gambit',
+  subetiquetas: ['Scotch_Game_Scotch_Gambit', 'Italian_Game_Scotch_Gambit', 'Italian_Game_Scotch_Gambit_Declined'],
+  nome: 'Gambito Escocês',
+  fases: [12, 16],
+  porFaixa: 300,
+  variantes: {
+    Scotch_Game_Scotch_Gambit: 'Gambito Escocês (3.d4 exd4 4.Bc4)',
+    Italian_Game_Scotch_Gambit: 'Gambito Escocês pela Italiana (3.Bc4 e 4.d4)',
+    Italian_Game_Scotch_Gambit_Declined: 'Gambito Escocês recusado',
+  },
+  tema: { brancas: 'gambito-escoces', pretas: 'gambito-escoces-pretas' },
+  fonte: 'partidas do Gambito Escocês',
+  livro: { brancas: 'Gambito Escocês, táticas pelas brancas', pretas: 'Contra o Gambito Escocês, táticas pelas pretas' },
+}
 const CONFIG = ABERTURAS[ABERTURA]
 if (!CONFIG) throw new Error(`Abertura: ${Object.keys(ABERTURAS).join(' ou ')}`)
 const VARIANTES = CONFIG.variantes
