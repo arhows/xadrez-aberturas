@@ -30,7 +30,8 @@ const FAIXAS = [
   { nome: 'medio', min: 1300, max: 1800 },
   { nome: 'dificil', min: 1800, max: 3000 },
 ]
-const POR_FAIXA = 100
+/** Problemas por faixa; uma abertura pode pedir mais com `porFaixa` (o Londres usa 300). */
+const POR_FAIXA_PADRAO = 100
 /** Abaixo disso a faixa é considerada vazia demais e nada é gravado. */
 const MINIMO_POR_FAIXA = 50
 const RESERVATORIO = 1500
@@ -336,6 +337,7 @@ ABERTURAS.londres = {
   ],
   nome: 'Sistema Londres',
   fases: [12, 17],
+  porFaixa: 300,
   variantes: {
     Queens_Pawn_Game_London_System: 'Londres contra ...d5 (3.Bf4)',
     Queens_Pawn_Game_Accelerated_London_System: 'Londres acelerado (1.d4 d5 2.Bf4)',
@@ -355,6 +357,7 @@ if (!CONFIG) throw new Error(`Abertura: ${Object.keys(ABERTURAS).join(' ou ')}`)
 const VARIANTES = CONFIG.variantes
 const PREFIXOS = [CONFIG.etiqueta].flat()
 const FASES = fases(CONFIG.fases ?? [10, 15])
+const POR_FAIXA = CONFIG.porFaixa ?? POR_FAIXA_PADRAO
 
 /** Etiqueta sem tradução: tira o prefixo e os "_" ("Sicilian_Defense_Foo_Variation" → "Foo"). */
 const nomeDaVariante = (etiqueta) =>
