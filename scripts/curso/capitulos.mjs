@@ -112,4 +112,35 @@ export const CAPITULOS = {
       { caminho: '1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Bc4', grupo: 'outros', nome: '5.Bc4 Nxe4' },
     ],
   },
+  'curso-dragao-moscou': {
+    meta: {
+      id: 'curso-dragao-moscou',
+      arquivo: 'curso-dragao-moscou',
+      nome: 'Moscou (3.Bb5+ Nd7)',
+      curso: CURSO,
+      fonte: 'Curso “Chess Openings — Complete Repertoire for Black”: Moscow Variation (partes 1–2)',
+      base: '1. e4 c5 2. Nf3 d6 3. Bb5+ Nd7',
+      corPadrao: 'b',
+      ordem: 4,
+    },
+    grupos: [
+      { id: 'd4', nome: '4.d4, 4.O-O e 4.c3' },
+      { id: 'a4', nome: '4.a4, 4.Ba4 e outros' },
+    ],
+    arquivos: [
+      { pgn: 'Moscow+Variation+-+Part+1.pgn', grupo: 'd4', nome: '4.d4' },
+      { pgn: 'Moscow+Variation+-+Part+2.pgn', grupo: 'a4', nome: '4.a4' },
+    ],
+    colunas: [
+      { caminho: '1. e4 c5 2. Nf3 d6 3. Bb5+ Nd7 4. d4 cxd4 5. Qxd4 a6 6. Be2', grupo: 'd4', nome: '6.Be2 Ngf6' },
+      { caminho: '1. e4 c5 2. Nf3 d6 3. Bb5+ Nd7 4. d4 cxd4 5. Qxd4 a6 6. Bxd7+ Bxd7 7. Nc3', grupo: 'd4', nome: '7.Nc3 e5' },
+      { caminho: '1. e4 c5 2. Nf3 d6 3. Bb5+ Nd7 4. d4 cxd4 5. Qxd4 a6 6. Bxd7+ Bxd7 7. Bg5', grupo: 'd4', nome: '7.Bg5 h6' },
+      { caminho: '1. e4 c5 2. Nf3 d6 3. Bb5+ Nd7 4. d4 cxd4 5. Qxd4 a6 6. Bxd7+ Bxd7 7. O-O', grupo: 'd4', nome: '7.O-O Nf6' },
+      { caminho: '1. e4 c5 2. Nf3 d6 3. Bb5+ Nd7 4. O-O', grupo: 'd4', nome: '4.O-O a6' },
+      { caminho: '1. e4 c5 2. Nf3 d6 3. Bb5+ Nd7 4. c3', grupo: 'd4', nome: '4.c3 Nf6' },
+      { caminho: '1. e4 c5 2. Nf3 d6 3. Bb5+ Nd7 4. Ba4', grupo: 'a4', nome: '4.Ba4 Nf6' },
+      { caminho: '1. e4 c5 2. Nf3 d6 3. Bb5+ Nd7 4. c4', grupo: 'a4', nome: '4.c4 Nf6' },
+      { caminho: '1. e4 c5 2. Nf3 d6 3. Bb5+ Nd7 4. Be2', grupo: 'a4', nome: '4.Be2 Ngf6' },
+    ],
+  },
 }

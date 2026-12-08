@@ -60,4 +60,13 @@ module.exports = {
   'is also common': '{lance} também é comum.',
   'is dangerous as Black has to develop': '{lance} é perigoso, porque as pretas precisam desenvolver.',
   'very rare move': '{lance} é um lance muito raro.',
+  'and Bb7': '{lance}, seguido de Bb7.',
+  'has been recently played only a few times': '{lance} foi jogado poucas vezes recentemente.',
+  'is a bit more common': '{lance} é um pouco mais comum.',
+  'is very rare': '{lance} é muito raro.',
+  'planning Bc6': '{lance}, planejando Bc6.',
+  'preventing Bg5': '{lance}, impedindo Bg5.',
+  'see 4.d4': '{lance}: veja 4.d4.',
+  'transposes': '{lance} transpõe.',
+  'transposes to 4.Ba4 lines': '{lance} transpõe para as linhas de 4.Ba4.',
 }
