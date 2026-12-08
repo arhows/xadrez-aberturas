@@ -143,4 +143,32 @@ export const CAPITULOS = {
       { caminho: '1. e4 c5 2. Nf3 d6 3. Bb5+ Nd7 4. Be2', grupo: 'a4', nome: '4.Be2 Ngf6' },
     ],
   },
+  'curso-dragao-fechada': {
+    meta: {
+      id: 'curso-dragao-fechada',
+      arquivo: 'curso-dragao-fechada',
+      nome: 'Siciliana Fechada (2.Nc3)',
+      curso: CURSO,
+      fonte: 'Curso “Chess Openings — Complete Repertoire for Black”: Closed Sicilian (partes 1–2)',
+      base: '1. e4 c5 2. Nc3 d6',
+      corPadrao: 'b',
+      ordem: 5,
+    },
+    grupos: [
+      { id: 'f4', nome: '3.f4, 3.Nge2 e 3.g3' },
+      { id: 'nf3', nome: '3.Nf3, 3.d4 e 3.Bb5+' },
+    ],
+    arquivos: [
+      { pgn: 'Closed+Sicilian+-+Part+1.pgn', grupo: 'f4', nome: '3.f4' },
+      { pgn: 'Closed+Sicilian+-+Part+2.pgn', grupo: 'nf3', nome: '3.Nf3' },
+    ],
+    colunas: [
+      { caminho: '1. e4 c5 2. Nc3 d6 3. f4 g6 4. Nf3 Bg7 5. Bb5+', grupo: 'f4', nome: '5.Bb5+ Bd7' },
+      { caminho: '1. e4 c5 2. Nc3 d6 3. Nge2', grupo: 'f4', nome: '3.Nge2 Nf6' },
+      { caminho: '1. e4 c5 2. Nc3 d6 3. g3', grupo: 'f4', nome: '3.g3 Nc6' },
+      { caminho: '1. e4 c5 2. Nc3 d6 3. Nf3 Nf6 4. g3', grupo: 'nf3', nome: '3.Nf3 Nf6 4.g3' },
+      { caminho: '1. e4 c5 2. Nc3 d6 3. d4', grupo: 'nf3', nome: '3.d4 cxd4' },
+      { caminho: '1. e4 c5 2. Nc3 d6 3. Bb5+', grupo: 'nf3', nome: '3.Bb5+ Nd7' },
+    ],
+  },
 }

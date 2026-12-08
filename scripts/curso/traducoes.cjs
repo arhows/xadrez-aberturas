@@ -69,4 +69,12 @@ module.exports = {
   'see 4.d4': '{lance}: veja 4.d4.',
   'transposes': '{lance} transpõe.',
   'transposes to 4.Ba4 lines': '{lance} transpõe para as linhas de 4.Ba4.',
+  'and Nge7': '{lance}, seguido de Nge7.',
+  'is also popular': '{lance} também é popular.',
+  'transposes into a line analyzed in the Moscow variation': '{lance} transpõe para uma linha analisada na Variante Moscou.',
+  'transposes into an Open Sicilian': '{lance} transpõe para uma Siciliana Aberta.',
+  'transposes into the Dragon Variation': '{lance} transpõe para a Variante do Dragão.',
+  'transposes into the Fianchetto Variation in the Sicilian Dragon': '{lance} transpõe para a Variante Fianchetto do Dragão.',
+  'transposes into the Sicilian Dragon': '{lance} transpõe para o Dragão.',
+  'will normally transpose into lines covered in the Hungarian variation': '{lance} normalmente transpõe para linhas vistas na Variante Húngara.',
 }
