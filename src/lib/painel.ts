@@ -1,6 +1,6 @@
 import type { CapituloCarregado } from './capitulos'
 import { corDoCapitulo, coresDaEscolha, type EscolhaCor } from './escopo'
-import { familiaDaAbertura, type Familia } from './familias'
+import { familiaDoCapitulo, type Familia } from './familias'
 import type { Atividade } from './progresso'
 import { ultimaRevisao } from './sincronizacao'
 import { dataLocal, estaDominado, estaPendente, idCartao, somarDias, type Cartao } from './srs'
@@ -154,7 +154,7 @@ export function resumoDosCapitulos(
       }
     }
     const total = estagios.novas + estagios.aprendendo + estagios.dominadas
-    return { capitulo, familia: familiaDaAbertura(capitulo.capitulo.base), estagios, total, pendentes }
+    return { capitulo, familia: familiaDoCapitulo(capitulo.capitulo), estagios, total, pendentes }
   })
 }
 

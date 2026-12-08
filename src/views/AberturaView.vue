@@ -8,7 +8,7 @@ import { caminhoDaArmadilha } from '../lib/arvore'
 import { buscarCapitulo } from '../lib/capitulos'
 import { baixarTexto } from '../lib/download'
 import { corDoCapitulo, linhasDoGrupo, type EscolhaCor } from '../lib/escopo'
-import { familiaDaAbertura } from '../lib/familias'
+import { familiaDoCapitulo } from '../lib/familias'
 import { fmtLance, fmtTexto } from '../lib/formato'
 import { aproveitamento, resumoPorAbertura } from '../lib/partidasRepertorio'
 import { progresso } from '../lib/progresso'
@@ -20,7 +20,7 @@ import { filaDoCapitulo, percentual, percentualLinha, revisoesDaLinha } from '..
 const route = useRoute()
 const capitulo = buscarCapitulo(route.params.cap as string)!
 const id = capitulo.capitulo.id
-const familia = familiaDaAbertura(capitulo.capitulo.base)
+const familia = familiaDoCapitulo(capitulo.capitulo)
 
 const noRepertorio = computed(() => estaNoRepertorio(id))
 /** A mesma cor da tela de Treino: as revisões e linhas novas deste capítulo usam esta escolha. */

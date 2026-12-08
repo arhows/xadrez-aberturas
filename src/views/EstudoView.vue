@@ -247,6 +247,7 @@ function trocarLinha(evento: Event) {
         v-if="arestaAtual"
         :marca="marcas.get(arestaAtual.id) ?? null"
         :motor="qualidadeDoMotor(arestaAtual, dadosMotor?.posicoes)"
+        :fonte="capitulo.capitulo.curso ? 'Curso' : 'MCO'"
       />
       <MinhaNota
         v-if="lanceAtual && arestaAtual"

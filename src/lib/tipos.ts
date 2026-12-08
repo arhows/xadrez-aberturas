@@ -62,6 +62,11 @@ export interface Nota {
   dicas?: Record<string, string>
   /** Trecho cortado na foto: a nota precisa ser conferida antes de entrar no Treino. */
   conferir?: string
+  /**
+   * Outro lance do lado do repertório (capítulos de curso): fica no Estudo e no Explorar, mas o Treino
+   * cobra um único lance por posição, o do curso.
+   */
+  foraDoTreino?: boolean
   /** O que cada lado busca no meio-jogo depois da última posição da nota (texto do app). */
   plano?: { brancas: string; pretas: string }
   /** Lances já conferidos no build (ver jogoPrecalculado.ts). */
@@ -75,6 +80,8 @@ export interface Capitulo {
   base: string
   /** Página do MCO em que o capítulo começa; define a ordem na lista de aberturas. */
   ordem?: number
+  /** Nome do curso de repertório de onde o capítulo vem; sem ele, o capítulo é do MCO. */
+  curso?: string
   /** Cor sugerida no Treino; sem ela, o capítulo treina as duas cores. */
   corPadrao?: EscolhaCor
   grupos: Grupo[]

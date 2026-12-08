@@ -1,9 +1,11 @@
 import type { CapituloCarregado } from './capitulos'
-import { FAMILIAS, familiaDaAbertura } from './familias'
+import { familiaDoCapitulo, familiasDosCapitulos } from './familias'
 
 /** Aberturas na ordem da tela Aberturas: por família, e dentro dela na ordem do livro. */
 export function ordemDasAberturas(capitulos: CapituloCarregado[]): CapituloCarregado[] {
-  return FAMILIAS.flatMap((f) => capitulos.filter((c) => familiaDaAbertura(c.capitulo.base).id === f.id))
+  return familiasDosCapitulos(capitulos.map((c) => c.capitulo)).flatMap((f) =>
+    capitulos.filter((c) => familiaDoCapitulo(c.capitulo).id === f.id),
+  )
 }
 
 /**

@@ -23,7 +23,7 @@ import { percorrer, type Aresta } from '../lib/arvore'
 import { buscarCapitulo } from '../lib/capitulos'
 import { corDoCapitulo, descreverUnidade } from '../lib/escopo'
 import { deveResponder, escolherResposta } from '../lib/estudo'
-import { lanceInferior, melhoriaDoMotor, mesmoLance, type LanceInferior } from '../lib/recomendacao'
+import { FORA_DO_REPERTORIO, lanceInferior, melhoriaDoMotor, mesmoLance, type LanceInferior } from '../lib/recomendacao'
 import { fmtLance, fmtSan, fmtTexto } from '../lib/formato'
 import { Chess } from 'chess.js'
 import { casasDoLance } from '../lib/lances'
@@ -318,15 +318,20 @@ const contextoRecomendacao = {
   colunas: idsColunas,
   avaliacoes: new Map([...capitulo.capitulo.linhas, ...(capitulo.capitulo.notas ?? [])].map((l) => [l.id, l.avaliacao] as const)),
   marca: marcaDe,
+  foraDoTreino: new Set((capitulo.capitulo.notas ?? []).filter((nota) => nota.foraDoTreino).map((nota) => nota.id)),
 }
 const NOME_DA_MARCA: Record<string, string> = { '?!': 'duvidoso', '?': 'um erro', '??': 'um erro grave' }
 const textoInferior = computed(() => {
   const r = inferior.value
   if (!r) return ''
-  const porque = NOME_DA_MARCA[r.motivo]
-    ? `o MCO marca o lance como ${NOME_DA_MARCA[r.motivo]} (${r.motivo})`
-    : `a avaliação do MCO é ${r.motivo}, pior para você`
+  const livro = capitulo.capitulo.curso ? 'o curso' : 'o MCO'
   const melhores = r.melhores.map((a) => fmtLance(plyAtual.value + 1, a.san)).join(' ou ')
+  if (r.motivo === FORA_DO_REPERTORIO) {
+    return `${fmtLance(plyAtual.value + 1, r.san)} está no curso, mas não é o lance do repertório. Recomendado: ${melhores}. Tente de novo.`
+  }
+  const porque = NOME_DA_MARCA[r.motivo]
+    ? `${livro} marca o lance como ${NOME_DA_MARCA[r.motivo]} (${r.motivo})`
+    : `a avaliação d${capitulo.capitulo.curso ? 'o curso' : 'o MCO'} é ${r.motivo}, pior para você`
   return `${fmtLance(plyAtual.value + 1, r.san)} está no livro, mas é inferior: ${porque}. Recomendado: ${melhores}. Tente de novo.`
 })
 const escondido = computed(() => progresso.config.adivinhar && !revelado.value && continuacoes.value.length > 0)
@@ -531,7 +536,7 @@ if (!caminho.value.length && !foraDoLivro.value) responderSeForAVez()
         </p>
       </CartaoDica>
       <PlanoMeioJogo v-if="!foraDoLivro" :plano="planosNoFim.get(noAtual)" />
-      <SeloQualidade v-if="ultima" :marca="marcaDe(ultima)" :motor="motorDe(ultima)" />
+      <SeloQualidade v-if="ultima" :marca="marcaDe(ultima)" :motor="motorDe(ultima)" :fonte="capitulo.capitulo.curso ? 'Curso' : 'MCO'" />
       <MinhaNota
         v-if="ultima"
         :chave="chaveDaNota(capitulo.capitulo.id, ultima.id)"

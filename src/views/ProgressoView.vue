@@ -4,7 +4,7 @@ import GraficoSemanal from '../components/GraficoSemanal.vue'
 import { buscarCapitulo, obterCapitulos } from '../lib/capitulos'
 import { descreverUnidade } from '../lib/escopo'
 import { livroDoConjunto, obterConjuntos } from '../lib/exercicios'
-import { FAMILIAS } from '../lib/familias'
+import { familiasDosCapitulos } from '../lib/familias'
 import { fmtTexto } from '../lib/formato'
 import {
   acertoDePrimeiraPorSemana,
@@ -60,9 +60,9 @@ const temDePrimeira = computed(() => deprimeira.value.some((p) => p.valor !== nu
 const resumos = computed(() => resumoDosCapitulos(capitulos, progresso.cartoes, progresso.corPorCapitulo, hoje))
 const geral = computed(() => somarEstagios(resumos.value))
 const porFamilia = computed(() =>
-  FAMILIAS.map((familia) => ({ familia, estagios: somarEstagios(resumos.value.filter((r) => r.familia.id === familia.id)) })).filter(
-    (f) => f.estagios.novas + f.estagios.aprendendo + f.estagios.dominadas > 0,
-  ),
+  familiasDosCapitulos(resumos.value.map((r) => r.capitulo.capitulo))
+    .map((familia) => ({ familia, estagios: somarEstagios(resumos.value.filter((r) => r.familia.id === familia.id)) }))
+    .filter((f) => f.estagios.novas + f.estagios.aprendendo + f.estagios.dominadas > 0),
 )
 const iniciados = computed(() =>
   resumos.value

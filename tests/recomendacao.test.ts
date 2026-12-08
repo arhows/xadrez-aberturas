@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import type { Aresta } from '../src/lib/arvore'
-import { lanceInferior, melhoriaDoMotor, pontosDaAvaliacao } from '../src/lib/recomendacao'
+import { FORA_DO_REPERTORIO, lanceInferior, melhoriaDoMotor, pontosDaAvaliacao } from '../src/lib/recomendacao'
 
 const DE_PRETAS = 'posicao b - - 0 9'
 const aresta = (san: string, linhas: string[], de = DE_PRETAS): Aresta =>
@@ -57,6 +57,20 @@ describe('lanceInferior (Ataque Möller, lance 9 das pretas)', () => {
   })
   it('sem alternativa recomendada, não corrige', () => {
     expect(lanceInferior(ne7, [ne7], contexto)).toBeNull()
+  })
+})
+
+describe('lanceInferior (curso: notas fora do treino)', () => {
+  const doCurso = aresta('O-O', ['c01', 'c01-c'])
+  const alternativa = aresta('Nc6', ['c01-b'])
+  const ctx = { ...contexto, colunas: new Set(['c01']), foraDoTreino: new Set(['c01-b']) }
+  it('lance só de notas fora do treino não é o do repertório', () => {
+    const r = lanceInferior(alternativa, [doCurso, alternativa], ctx)
+    expect(r?.motivo).toBe(FORA_DO_REPERTORIO)
+    expect(r?.melhores.map((a) => a.san)).toEqual(['O-O'])
+  })
+  it('o lance do curso vale', () => {
+    expect(lanceInferior(doCurso, [doCurso, alternativa], ctx)).toBeNull()
   })
 })
 

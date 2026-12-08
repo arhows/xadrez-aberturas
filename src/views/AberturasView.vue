@@ -6,7 +6,7 @@ import EstadoVazio from '../components/EstadoVazio.vue'
 import { useRoute, useRouter } from 'vue-router'
 import { buscarAberturas } from '../lib/busca'
 import { obterCapitulos, type CapituloCarregado } from '../lib/capitulos'
-import { FAMILIAS, familiaDaAbertura } from '../lib/familias'
+import { familiaDoCapitulo, familiasDosCapitulos } from '../lib/familias'
 import { fmtLance, fmtSan, fmtTexto } from '../lib/formato'
 import { alternarRepertorio, estaNoRepertorio, repertorioEscolhido } from '../lib/repertorio'
 import { fenDaAbertura, orientacaoDaAbertura } from '../lib/posicaoDaAbertura'
@@ -18,12 +18,12 @@ const volta = useVolta('/aprender')
 /** "Meu repertório" abre por padrão quando a pessoa já escolheu alguma abertura. */
 const aba = ref<'meu' | 'todas'>(repertorioEscolhido.value ? 'meu' : 'todas')
 
-/** Famílias do MCO que têm alguma abertura no app (ou no repertório), na ordem do livro. */
+/** Cursos e famílias do MCO que têm alguma abertura no app (ou no repertório), na ordem do livro. */
 const familias = computed(() =>
-  FAMILIAS.map((familia) => ({
+  familiasDosCapitulos(obterCapitulos().map((c) => c.capitulo)).map((familia) => ({
     ...familia,
     capitulos: obterCapitulos().filter(
-      (c) => familiaDaAbertura(c.capitulo.base).id === familia.id && (aba.value === 'todas' || estaNoRepertorio(c.capitulo.id)),
+      (c) => familiaDoCapitulo(c.capitulo).id === familia.id && (aba.value === 'todas' || estaNoRepertorio(c.capitulo.id)),
     ),
   })).filter((familia) => familia.capitulos.length),
 )
@@ -85,7 +85,7 @@ const plural = (n: number, palavra: string) => `${n} ${palavra}${n === 1 ? '' : 
             <span class="textos-cartao">
             <strong class="titulo-item">{{ fmtTexto(r.capitulo.capitulo.nome) }}</strong>
             <span class="lance suave">{{ fmtTexto(r.capitulo.capitulo.base) }}</span>
-            <span class="suave">{{ familiaDaAbertura(r.capitulo.capitulo.base).nome }} · {{ percentual(r.capitulo) }}% dominado</span>
+            <span class="suave">{{ familiaDoCapitulo(r.capitulo.capitulo).nome }} · {{ percentual(r.capitulo) }}% dominado</span>
             <span v-for="grupo in r.grupos" :key="grupo.id" class="grupo-achado">{{ fmtTexto(grupo.nome) }}</span>
             </span>
           </RouterLink>
@@ -150,7 +150,7 @@ const plural = (n: number, palavra: string) => `${n} ${palavra}${n === 1 ? '' : 
         </template>
       </EstadoVazio>
       <section v-for="familia in familias" :key="familia.id" class="familia">
-        <h2>{{ familia.nome }} <span class="suave">{{ fmtTexto(familia.lances) }}</span></h2>
+        <h2>{{ familia.nome }} <span v-if="familia.lances" class="suave">{{ fmtTexto(familia.lances) }}</span></h2>
         <ul class="cartoes">
           <li v-for="capitulo in familia.capitulos" :key="capitulo.capitulo.id" class="com-estrela">
             <button

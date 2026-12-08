@@ -1,0 +1,44 @@
+// Capítulos do curso de repertório pelas pretas (Siciliana com 2...d6 e Dragão).
+// `arquivos`: PGN do curso, cuja linha principal vira coluna; `colunas`: variantes promovidas a coluna,
+// pelo caminho completo até o lance que as separa.
+export const CURSO = 'Siciliana Dragão'
+
+export const CAPITULOS = {
+  'curso-dragao-iugoslavo': {
+    meta: {
+      id: 'curso-dragao-iugoslavo',
+      arquivo: 'curso-dragao-iugoslavo',
+      nome: 'Dragão — Ataque Iugoslavo',
+      curso: CURSO,
+      fonte: 'Curso “Chess Openings — Complete Repertoire for Black”: Sicilian Dragon, Yugoslav Attack (partes 1–3)',
+      base: '1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be3 Bg7',
+      corPadrao: 'b',
+      ordem: 1,
+    },
+    grupos: [
+      { id: 'bc4', nome: '9.Bc4 Bd7 10.O-O-O Rc8 11.Bb3 Ne5' },
+      { id: 'ooo', nome: '9.O-O-O d5' },
+      { id: 'g4', nome: '9.g4 Be6 e outros 9º lances' },
+      { id: 'antes', nome: 'Desvios antes do 9º lance' },
+    ],
+    arquivos: [
+      { pgn: 'Sicilian+Dragon,+Yugoslav+Attack+-+Part+1.pgn', grupo: 'bc4', nome: '12.Kb1 Re8 13.h4 h5 14.Bh6' },
+      { pgn: 'Sicilian+Dragon,+Yugoslav+Attack+-+Part+2.pgn', grupo: 'ooo', nome: '9.O-O-O d5 10.exd5 · 12.Bd4' },
+      { pgn: 'Sicilian+Dragon,+Yugoslav+Attack+-+Part+3.pgn', grupo: 'g4', nome: '9.g4 Be6 10.O-O-O · 12.a3' },
+    ],
+    colunas: [
+      { caminho: '1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be3 Bg7 7. Qd2', grupo: 'antes', nome: '7.Qd2 Ng4' },
+      { caminho: '1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be3 Bg7 7. f3 O-O 8. Qd2 Nc6 9. Bc4 Bd7 10. O-O-O Rc8 11. Bb3 Ne5 12. Bg5', grupo: 'bc4', nome: '12.Bg5 Nc4' },
+      { caminho: '1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be3 Bg7 7. f3 O-O 8. Qd2 Nc6 9. Bc4 Bd7 10. O-O-O Rc8 11. Bb3 Ne5 12. g4', grupo: 'bc4', nome: '12.g4 b5' },
+      { caminho: '1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be3 Bg7 7. f3 O-O 8. Qd2 Nc6 9. Bc4 Bd7 10. O-O-O Rc8 11. Bb3 Ne5 12. Kb1 Re8 13. h4 h5 14. g4', grupo: 'bc4', nome: '12.Kb1 Re8 13.h4 h5 14.g4' },
+      { caminho: '1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be3 Bg7 7. f3 O-O 8. Qd2 Nc6 9. Bc4 Bd7 10. O-O-O Rc8 11. Bb3 Ne5 12. Kb1 Re8 13. h4 h5 14. Bg5', grupo: 'bc4', nome: '12.Kb1 Re8 13.h4 h5 14.Bg5' },
+      { caminho: '1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be3 Bg7 7. f3 O-O 8. Qd2 Nc6 9. O-O-O d5 10. Nxc6', grupo: 'ooo', nome: '10.Nxc6 bxc6' },
+      { caminho: '1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be3 Bg7 7. f3 O-O 8. Qd2 Nc6 9. O-O-O d5 10. Qe1', grupo: 'ooo', nome: '10.Qe1 e5' },
+      { caminho: '1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be3 Bg7 7. f3 O-O 8. Qd2 Nc6 9. O-O-O d5 10. Kb1', grupo: 'ooo', nome: '10.Kb1 Nxd4' },
+      { caminho: '1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be3 Bg7 7. f3 O-O 8. Qd2 Nc6 9. O-O-O d5 10. exd5 Nxd5 11. Nxc6 bxc6 12. Nxd5', grupo: 'ooo', nome: '12.Nxd5 cxd5 13.Qxd5' },
+      { caminho: '1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be3 Bg7 7. f3 O-O 8. Qd2 Nc6 9. g4 Be6 10. Nxe6', grupo: 'g4', nome: '10.Nxe6 fxe6' },
+      { caminho: '1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be3 Bg7 7. f3 O-O 8. Qd2 Nc6 9. g4 Be6 10. O-O-O Nxd4 11. Bxd4 Qa5 12. Kb1', grupo: 'g4', nome: '12.Kb1 Rfc8' },
+      { caminho: '1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be3 Bg7 7. f3 O-O 8. Qd2 Nc6 9. Nb3', grupo: 'g4', nome: '9.Nb3 Be6' },
+    ],
+  },
+}

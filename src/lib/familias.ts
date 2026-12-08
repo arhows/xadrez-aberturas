@@ -1,8 +1,12 @@
 import { separarLances } from './lances'
+import type { Capitulo } from './tipos'
 
-/** As cinco partes do MCO, na ordem do livro (lances em notação inglesa; a tela usa fmtTexto). */
+/**
+ * As cinco partes do MCO, na ordem do livro (lances em notação inglesa; a tela usa fmtTexto), e uma
+ * família para cada curso de repertório (id "curso:<nome do curso>"), que vem antes das do MCO.
+ */
 export interface Familia {
-  id: 'abertos' | 'semiabertos' | 'fechados' | 'indianos' | 'flanco'
+  id: 'abertos' | 'semiabertos' | 'fechados' | 'indianos' | 'flanco' | `curso:${string}`
   nome: string
   lances: string
 }
@@ -31,4 +35,19 @@ export function familiaDaAbertura(base: string): Familia {
             : 'fechados'
         : 'flanco'
   return FAMILIAS.find((familia) => familia.id === id)!
+}
+
+/** Família de um capítulo: a do curso de onde ele vem ou, nos do MCO, a dos primeiros lances. */
+export function familiaDoCapitulo(capitulo: Pick<Capitulo, 'base' | 'curso'>): Familia {
+  if (capitulo.curso) return { id: `curso:${capitulo.curso}`, nome: `Curso: ${capitulo.curso}`, lances: '' }
+  return familiaDaAbertura(capitulo.base)
+}
+
+/** Famílias na ordem da tela: primeiro os cursos (na ordem em que aparecem), depois as do MCO. */
+export function familiasDosCapitulos(capitulos: Pick<Capitulo, 'base' | 'curso'>[]): Familia[] {
+  const cursos = new Map<string, Familia>()
+  for (const capitulo of capitulos) {
+    if (capitulo.curso && !cursos.has(capitulo.curso)) cursos.set(capitulo.curso, familiaDoCapitulo(capitulo))
+  }
+  return [...cursos.values(), ...FAMILIAS]
 }

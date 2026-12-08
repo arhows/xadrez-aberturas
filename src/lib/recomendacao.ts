@@ -5,7 +5,8 @@ import type { MarcaLivro } from './qualidade'
  * Modo Adivinhar no Explorar: separa os lances do livro recomendados dos inferiores para o seu lado.
  * Um lance é inferior quando o MCO o marca com ?!, ? ou ??, ou quando só aparece em notas cuja
  * avaliação é pior que a da melhor continuação e favorece o adversário (ex.: 9...Ne7 ⩲ contra 9...Bf6 ∓
- * no Ataque Möller). Os lances das colunas valem sempre, a não ser que tenham marca ruim.
+ * no Ataque Möller). Os lances das colunas valem sempre, a não ser que tenham marca ruim. Nos capítulos de
+ * curso, um lance que só aparece em notas fora do treino também é inferior: não é o do repertório.
  */
 
 /** Avaliação do MCO em pontos para as brancas (+3 = vencendo); null quando não dá para medir. */
@@ -21,6 +22,9 @@ export function pontosDaAvaliacao(avaliacao: string | null | undefined): number 
 
 const MARCAS_RUINS: ReadonlySet<MarcaLivro> = new Set(['?!', '?', '??'])
 
+/** Motivo de um lance que só aparece em notas fora do treino (outra escolha do lado do repertório). */
+export const FORA_DO_REPERTORIO = 'fora do repertório'
+
 export interface LanceInferior {
   /** Avaliação do MCO que tornou o lance inferior (ou a marca, como "?!"). */
   motivo: string
@@ -34,6 +38,8 @@ interface Contexto {
   /** Avaliação de cada linha e nota, pelo id. */
   avaliacoes: ReadonlyMap<string, string | null | undefined>
   marca: (aresta: Aresta) => MarcaLivro | null
+  /** Notas fora do treino (capítulos de curso): um lance só delas não é o do repertório. */
+  foraDoTreino?: ReadonlySet<string>
 }
 
 /** null quando o lance é recomendado (ou quando não há como saber). */
@@ -57,6 +63,7 @@ export function lanceInferior(escolhido: Aresta, opcoes: readonly Aresta[], cont
   const motivo = (aresta: Aresta): string | null => {
     const marca = marcaRuim(aresta)
     if (marca) return marca
+    if (contexto.foraDoTreino?.size && aresta.linhas.every((id) => contexto.foraDoTreino!.has(id))) return FORA_DO_REPERTORIO
     if (ehColuna(aresta)) return null
     const p = pontos(aresta)
     if (p === null || melhorPonto === null || p >= melhorPonto || p >= 0) return null

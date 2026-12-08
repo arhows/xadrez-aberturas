@@ -138,6 +138,15 @@ describe('escopo', () => {
     expect(ids.every((id) => id.startsWith('c01'))).toBe(true)
   })
 
+  it('nota fora do treino (outro lance do repertório no curso) não entra', () => {
+    const curso = todosOsCapitulos.find((c) => c.capitulo.id === 'curso-dragao-iugoslavo')!
+    const ids = idsDoEscopo(curso, { tipo: 'capitulo' }, 'notas', [])
+    const fora = curso.capitulo.notas!.filter((nota) => nota.foraDoTreino).map((nota) => nota.id)
+    expect(fora).toContain('c01-a') // 6...Ng4??
+    expect(ids.filter((id) => fora.includes(id))).toEqual([])
+    expect(ids).toContain('c01-c') // 8.Bc4: desvio das brancas, treinado
+  })
+
   it('nota a conferir só entra depois de marcada', () => {
     const escopo = { tipo: 'linha', id: 'c05' } as const
     expect(idsDoEscopo(dois, escopo, 'notas', [])).not.toContain('c05-t-A')

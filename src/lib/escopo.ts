@@ -47,7 +47,7 @@ function linhasDoEscopo(capitulo: CapituloCarregado, escopo: Escopo): Linha[] {
   return capitulo.capitulo.linhas
 }
 
-/** Ids treináveis: sem linhas desativadas e sem notas ainda não conferidas (SPEC 3.2 e 3.4). */
+/** Ids treináveis: sem linhas desativadas, sem notas ainda não conferidas (SPEC 3.2 e 3.4) e sem as fora do treino. */
 export function idsDoEscopo(
   capitulo: CapituloCarregado,
   escopo: Escopo,
@@ -60,6 +60,7 @@ export function idsDoEscopo(
   if (profundidade === 'notas') {
     const colunas = new Set(linhas.map((linha) => linha.coluna))
     for (const nota of capitulo.capitulo.notas ?? []) {
+      if (nota.foraDoTreino) continue
       if (colunas.has(nota.coluna) && (!nota.conferir || conferidas.includes(nota.id))) {
         ids.push(nota.id)
       }
