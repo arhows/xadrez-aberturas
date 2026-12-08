@@ -171,4 +171,34 @@ export const CAPITULOS = {
       { caminho: '1. e4 c5 2. Nc3 d6 3. Bb5+', grupo: 'nf3', nome: '3.Bb5+ Nd7' },
     ],
   },
+  'curso-dragao-alapin': {
+    meta: {
+      id: 'curso-dragao-alapin',
+      arquivo: 'curso-dragao-alapin',
+      nome: 'Alapin (2.c3)',
+      curso: CURSO,
+      fonte: 'Curso “Chess Openings — Complete Repertoire for Black”: Alapin Variation',
+      base: '1. e4 c5 2. c3',
+      corPadrao: 'b',
+      ordem: 6,
+    },
+    grupos: [
+      { id: 'd4', nome: '3.e5 Nd5 4.d4 cxd4' },
+      { id: 'outros', nome: '3º e 4º lances alternativos' },
+    ],
+    arquivos: [
+      { pgn: 'Alapin+Variation.pgn', grupo: 'd4', nome: '5.Nf3 Nc6 6.cxd4 d6 7.Bc4 Nb6 8.Bb5' },
+    ],
+    colunas: [
+      { caminho: '1. e4 c5 2. c3 Nf6 3. e5 Nd5 4. d4 cxd4 5. Nf3 Nc6 6. cxd4 d6 7. Bc4 Nb6 8. Bb3', grupo: 'd4', nome: '7.Bc4 Nb6 8.Bb3' },
+      { caminho: '1. e4 c5 2. c3 Nf6 3. e5 Nd5 4. d4 cxd4 5. Nf3 Nc6 6. cxd4 d6 7. Nc3', grupo: 'd4', nome: '7.Nc3 Nxc3' },
+      { caminho: '1. e4 c5 2. c3 Nf6 3. e5 Nd5 4. d4 cxd4 5. Nf3 Nc6 6. cxd4 d6 7. exd6', grupo: 'd4', nome: '7.exd6 Qxd6' },
+      { caminho: '1. e4 c5 2. c3 Nf6 3. e5 Nd5 4. d4 cxd4 5. Nf3 Nc6 6. Bc4', grupo: 'd4', nome: '6.Bc4 Nb6' },
+      { caminho: '1. e4 c5 2. c3 Nf6 3. e5 Nd5 4. d4 cxd4 5. Qxd4', grupo: 'd4', nome: '5.Qxd4 e6' },
+      { caminho: '1. e4 c5 2. c3 Nf6 3. e5 Nd5 4. Nf3', grupo: 'outros', nome: '4.Nf3 Nc6' },
+      { caminho: '1. e4 c5 2. c3 Nf6 3. e5 Nd5 4. Bc4', grupo: 'outros', nome: '4.Bc4 Nb6' },
+      { caminho: '1. e4 c5 2. c3 Nf6 3. Bd3', grupo: 'outros', nome: '3.Bd3 Nc6' },
+      { caminho: '1. e4 c5 2. c3 Nf6 3. d3', grupo: 'outros', nome: '3.d3 g6' },
+    ],
+  },
 }

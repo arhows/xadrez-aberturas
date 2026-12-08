@@ -1,0 +1,133 @@
+// Capítulo do curso (extraído por scripts/curso/extrair.mjs; agora editado à mão).
+// colunas: id → [lances desde 1.e4, grupo, nome, avaliação, resumo]
+// notas: [linha base, sufixo, lances desde o desvio, { a: avaliação, r: partida, c: comentário, f: fora do treino }]
+module.exports = {
+  capitulo: {
+    "id": "curso-dragao-alapin",
+    "arquivo": "curso-dragao-alapin",
+    "nome": "Alapin (2.c3)",
+    "curso": "Siciliana Dragão",
+    "fonte": "Curso “Chess Openings — Complete Repertoire for Black”: Alapin Variation",
+    "base": "1. e4 c5 2. c3",
+    "corPadrao": "b",
+    "ordem": 6,
+    "grupos": [
+      {
+        "id": "d4",
+        "nome": "3.e5 Nd5 4.d4 cxd4"
+      },
+      {
+        "id": "outros",
+        "nome": "3º e 4º lances alternativos"
+      }
+    ]
+  },
+  colunas: {
+  c01: [
+    "1. e4 c5 2. c3 Nf6 3. e5 Nd5 4. d4 cxd4 5. Nf3 Nc6 6. cxd4 d6 7. Bc4 Nb6 8. Bb5 dxe5 9. Nxe5 Bd7 10. Nxd7 Qxd7 11. Nc3 e6 12. O-O Rd8 13. Be3 Be7 14. Qb3 O-O",
+    "d4", "5.Nf3 Nc6 6.cxd4 d6 7.Bc4 Nb6 8.Bb5", "=",
+    "3.e5 é quase sempre o lance jogado nesta posição no alto nível. No fim da linha, a posição fica igual. O curso segue a partida Stevic–Ivanchuk, Porto Carras 2011, ½–½.",
+  ],
+  c02: [
+    "1. e4 c5 2. c3 Nf6 3. e5 Nd5 4. d4 cxd4 5. Qxd4 e6 6. Nf3 Nc6 7. Qe4 f5 8. Qe2 b5 9. Qxb5 Qc7 10. Qe2 a5 11. c4 Ba6 12. Qd1 Nb6",
+    "d4", "5.Qxd4 e6", "⩱",
+    "No fim da linha, as pretas ficam um pouco melhor. O curso segue a partida Deviatkin–Najer, Moscow 2007, 0–1.",
+  ],
+  c03: [
+    "1. e4 c5 2. c3 Nf6 3. e5 Nd5 4. d4 cxd4 5. Nf3 Nc6 6. Bc4 Nb6 7. Bb3 d5 8. exd6 Qxd6 9. O-O Be6 10. Na3 Bxb3 11. Qxb3 Qd5 12. Nb5 Rc8 13. Nfxd4 Nxd4 14. Nxd4 e6",
+    "d4", "6.Bc4 Nb6", null,
+    "O curso anota 9...Be6!?. O curso segue a partida Yudasin–Georgiev, Manila 1990, ½–½.",
+  ],
+  c04: [
+    "1. e4 c5 2. c3 Nf6 3. e5 Nd5 4. d4 cxd4 5. Nf3 Nc6 6. cxd4 d6 7. Nc3 dxe5 8. dxe5 Nxc3 9. Qxd8+ Nxd8 10. bxc3 Bd7",
+    "d4", "7.Nc3 Nxc3", "=",
+    "No fim da linha, a posição fica igual. O curso segue a partida Kharlov–Fedorov, Ekaterinburg 2002, 0–1.",
+  ],
+  c05: [
+    "1. e4 c5 2. c3 Nf6 3. e5 Nd5 4. d4 cxd4 5. Nf3 Nc6 6. cxd4 d6 7. exd6 Qxd6 8. Nc3 Bg4 9. Be2 e6 10. O-O Be7 11. Be3 O-O",
+    "d4", "7.exd6 Qxd6", "=",
+    "No fim da linha, a posição fica igual. O curso segue a partida Mamedov–Avrukh, Cala Mayor 2008, ½–½.",
+  ],
+  c06: [
+    "1. e4 c5 2. c3 Nf6 3. e5 Nd5 4. d4 cxd4 5. Nf3 Nc6 6. cxd4 d6 7. Bc4 Nb6 8. Bb3 dxe5 9. d5 Na5 10. Nc3 Bg4 11. Be3 Nxb3 12. Qxb3 Bxf3 13. gxf3 g6 14. a4 Rc8 15. a5 Nc4 16. Qxb7 Nxe3 17. fxe3 Bh6 18. Qb5+ Kf8",
+    "d4", "7.Bc4 Nb6 8.Bb3", "=",
+    "10...Bg4!?: as pretas têm outras opções. No fim da linha, a posição fica igual. O curso segue a partida Smerdon–Van Kampen, Helsingor 2013, 0–1.",
+  ],
+  c07: [
+    "1. e4 c5 2. c3 Nf6 3. d3 g6 4. g3 Bg7 5. Bg2 Nc6 6. Nf3 O-O 7. O-O d6 8. Re1 Rb8",
+    "outros", "3.d3 g6", null,
+    "O curso segue a partida Amin–Bacrot, Dubai 2014, ½–½.",
+  ],
+  c08: [
+    "1. e4 c5 2. c3 Nf6 3. Bd3 Nc6 4. Nf3 d5 5. e5 c4 6. Bc2 Ng4 7. Ba4 Qc7 8. d4 cxd3 9. Qxd3 e6 10. Qd4 h5 11. h3 Nh6",
+    "outros", "3.Bd3 Nc6", "∞",
+    "O curso anota 7...Qc7!?. No fim da linha, a posição fica pouco clara. O curso segue a partida Bontempi–Martinez, Genova 2006, 0–1.",
+  ],
+  c09: [
+    "1. e4 c5 2. c3 Nf6 3. e5 Nd5 4. Nf3 Nc6 5. Bc4 Nb6 6. Bb3 d5 7. exd6 Qxd6 8. O-O Be6",
+    "outros", "4.Nf3 Nc6", "=",
+    "No fim da linha, a posição fica igual. O curso segue a partida Skoberne–Guseinov, Batumi 2019, 0–1.",
+  ],
+  c10: [
+    "1. e4 c5 2. c3 Nf6 3. e5 Nd5 4. Bc4 Nb6 5. Bb3 d5 6. exd6 Qxd6 7. Nf3 c4 8. Bc2 Qe6+ 9. Qe2 Qxe2+ 10. Kxe2 Nc6 11. Re1 Bg4",
+    "outros", "4.Bc4 Nb6", "=",
+    "O curso anota 5...d5!?. No fim da linha, a posição fica igual. O curso segue a partida Potapov–Andreikin, Sochi 2017, 0–1.",
+  ],
+  },
+  notas: [
+  ["c01", "a", "3. Qc2 Nc6 4. Nf3 a6 5. d4 cxd4 6. e5 Nd5 7. Bc4 Nb6", {"a":"=","c":"No fim da linha, a posição fica igual."}],
+  ["c01-a", "1", "6. cxd4 d5 7. e5 Ne4", {"a":"=","c":"No fim da linha, a posição fica igual."}],
+  ["c01", "b", "3... Ne4 4. d3", {"a":"+−","c":"3...Ne4?? é um erro grave. No fim da linha, as brancas ganham.","f":1}],
+  ["c01", "c", "4. g3 d6 5. exd6 Qxd6 6. Bg2 Nc6 7. Ne2 Bf5 8. d4 cxd4 9. O-O d3", {"a":"⩱","r":"Deviatkin–Andriasian, Voronezh 2011, ½–½","c":"4.g3 raramente é jogado. O curso anota 9.O-O?. No fim da linha, as pretas ficam um pouco melhor."}],
+  ["c01-c", "1", "9. cxd4", {"a":"=","c":"No fim da linha, a posição fica igual."}],
+  ["c01", "d", "5. cxd4 d6 6. Nf3", {"a":null,"c":"6.Nf3 transpõe para as linhas de 5.Nf3."}],
+  ["c01", "e", "5... dxc3 6. Qxd5", {"a":"+−","c":"5...dxc3?? é um erro grave. No fim da linha, as brancas ganham.","f":1}],
+  ["c01", "f", "7. Be2 g6", {"a":"=","c":"No fim da linha, a posição fica igual."}],
+  ["c01", "g", "8. Bxf7+ Kxf7 9. e6+ Ke8 10. Ng5 Nd5", {"a":"−+","r":"Starke–Westera, ICCF 2012, 0–1","c":"O curso anota 9...Ke8!? e 10...Nd5!. No fim da linha, as pretas ganham."}],
+  ["c01-g", "1", "9... Kg8", {"a":"⩱","c":"No fim da linha, as pretas ficam um pouco melhor.","f":1}],
+  ["c01-g", "2", "10. d5 Nxd5 11. Qxd5 Qa5+ 12. Nc3 Qxd5 13. Nxd5 Rb8 14. Ng5 h6 15. Nf7 Bxe6 16. Nxh8 Bxd5 17. Ng6 Nd4 18. O-O Nc2", {"a":"∓","c":"No fim da linha, as pretas ficam melhor."}],
+  ["c01-g-2", "a", "12. Qxa5 Nxa5 13. Ng5 h6 14. Nf7 Rh7", {"a":"−+","c":"12...Nxa5, e o peão de e6 cai. O curso anota 14.Nf7??. No fim da linha, as pretas ganham."}],
+  ["c01", "h", "9. Bxc6+ bxc6 10. Nxe5 Ba6 11. Nxc6 Qd5 12. Qf3 Qxf3 13. gxf3 Rc8", {"a":"−+","c":"O curso anota 10...Ba6!? e 11.Nxc6?. No fim da linha, as pretas ganham."}],
+  ["c01-h", "1", "11. Nc3 e6 12. Qf3 Qc7 13. Qxc6+ Qxc6 14. Nxc6 f6", {"a":"comp.","c":"O curso anota 14...f6!?. No fim da linha, as pretas têm compensação pelo material."}],
+  ["c01-h-1", "a", "12. Nxc6 Qc7 13. Ne5 Bd6", {"a":"∓","c":"No fim da linha, as pretas ficam melhor."}],
+  ["c01-h-1", "b", "14... Bb7 15. d5 Nxd5 16. Nxd5 exd5", {"a":"=","c":"No fim da linha, a posição fica igual.","f":1}],
+  ["c01", "i", "10. Bxc6 Bxc6 11. Nxc6 bxc6 12. O-O g6 13. Be3 Bg7 14. Qc2 O-O", {"a":"=","r":"Nguyen Ngoc Truong Son–Gelfand, Berlin 2015, ½–½","c":"No fim da linha, a posição fica igual."}],
+  ["c01", "j", "10. Nc3 Nxe5 11. dxe5 Bxb5 12. Nxb5 Qxd1+ 13. Kxd1 O-O-O+ 14. Ke2 Rd5", {"a":null,"r":"Sveshnikov–Vorobiov, Cappelle la Grande 2012, ½–½","c":"O curso segue a partida citada, que terminou empatada."}],
+  ["c02", "a", "6. Bc4 Nc6 7. Qe4 Nde7 8. Nf3 Ng6", {"a":"⩱","c":"8...Ng6, seguido de Qc7. No fim da linha, as pretas ficam um pouco melhor."}],
+  ["c02", "b", "7. Qg4 d6 8. exd6 Qxd6", {"a":"=","c":"No fim da linha, a posição fica igual."}],
+  ["c02-b", "1", "8... e5 9. Qe4 Nf6 10. Qh4 Bxd6 11. Bg5 Be7", {"a":"=","c":"No fim da linha, a posição fica igual.","f":1}],
+  ["c02", "c", "8. exf6 Nxf6 9. Qh4 e5", {"a":"⩱","r":"Jakymov–Miroshnichenko, Alushta 2002, 0–1","c":"No fim da linha, as pretas ficam um pouco melhor."}],
+  ["c02", "d", "9. g3 a5", {"a":null,"c":"9...a5, com ideias de Ba6."}],
+  ["c02", "e", "9. a4 b4 10. c4 Ba6", {"a":"⩱","c":"No fim da linha, as pretas ficam um pouco melhor."}],
+  ["c02", "f", "12. g3 a4 13. Bg2 Na5", {"a":"−+","c":"No fim da linha, as pretas ganham."}],
+  ["c03", "a", "7. Bb5 a6 8. Bxc6 dxc6", {"a":"⩱","c":"7.Bb5?! é duvidoso. No fim da linha, as pretas ficam um pouco melhor."}],
+  ["c03", "b", "7... dxc3 8. Nxc3", {"a":"±","c":"7...dxc3?! é duvidoso. No fim da linha, as brancas ficam melhor.","f":1}],
+  ["c03", "c", "9. Na3 Be6 10. Nb5 Qd7 11. O-O Bxb3 12. axb3 a6 13. Nbxd4 Nxd4", {"a":null,"r":"Olivotto–Badolati, ICCF 2010, ½–½","c":"O curso segue a partida citada, que terminou empatada."}],
+  ["c03-c", "1", "11. Bxe6 Qxe6+", {"a":"=","c":"No fim da linha, a posição fica igual."}],
+  ["c03-c", "2", "12. Qxb3 e6 13. Nbxd4 Be7", {"a":"=","c":"No fim da linha, a posição fica igual."}],
+  ["c03-c-2", "a", "13. Nxa7 Rxa7 14. Qxb6 dxc3", {"a":"=","c":"No fim da linha, a posição fica igual."}],
+  ["c03", "d", "9. cxd4 Be6 10. Nc3 Bxb3 11. Qxb3 e6 12. O-O Be7 13. Nb5 Qd8 14. Bf4 Rc8 15. Ne5 Nd5 16. Bg3 a6 17. Nxc6 Rxc6 18. Nc3 Nxc3 19. bxc3 b5 20. a4 O-O", {"a":"=","r":"Megaranto–Senff, Dieren 2005, ½–½","c":"No fim da linha, a posição fica igual."}],
+  ["c03-d", "1", "11... Nxd4 12. Nxd4 Qxd4 13. Be3", {"a":"+−","c":"11...Nxd4? é um erro. No fim da linha, as brancas ganham.","f":1}],
+  ["c03-d", "2", "19... Qc8", {"a":"⩱","c":"19...Qc8!? é uma ideia interessante. No fim da linha, as pretas ficam um pouco melhor.","f":1}],
+  ["c03", "e", "12. Qxd5 Nxd5 13. Nxd4 Nxd4 14. cxd4 e6", {"a":"⩱","c":"12.Qxd5?! é duvidoso. No fim da linha, as pretas ficam um pouco melhor."}],
+  ["c03", "f", "14... Qxb3 15. axb3 a6", {"a":"=","c":"No fim da linha, a posição fica igual.","f":1}],
+  ["c04", "a", "7... Nxc3 8. bxc3 dxe5 9. d5", {"a":"±","c":"O curso anota 8...dxe5?. No fim da linha, as brancas ficam melhor.","f":1}],
+  ["c04", "b", "8. Nxe5 Nxc3 9. bxc3 Nxe5 10. dxe5 Qxd1+", {"a":"=","c":"No fim da linha, a posição fica igual."}],
+  ["c05", "a", "8... g6", {"a":null,"c":"8...g6 é possível, mas o curso não aborda.","f":1}],
+  ["c05", "b", "11... Nxe3 12. fxe3", {"a":"=","c":"No fim da linha, a posição fica igual.","f":1}],
+  ["c06", "a", "9. Nxe5 Nxe5 10. dxe5 Qxd1+ 11. Bxd1 Bd7 12. O-O Rc8", {"a":"=","r":"Rausis–Bacrot, France 2001, 0–1","c":"No fim da linha, a posição fica igual."}],
+  ["c06", "b", "10. Nxe5 Nxb3", {"a":"−+","c":"10.Nxe5? é um erro. 10...Nxb3, seguido de Qxd5. No fim da linha, as pretas ganham."}],
+  ["c06", "c", "10... Nxb3 11. Qxb3 e6 12. Nxe5 Nxd5 13. Qb5+ Bd7 14. Qxb7 Bb4 15. Nxd7 Qc8", {"a":null,"r":"Lautier–Tregubov, Reykjavik 2003, ½–½","c":"O curso segue a partida citada, que terminou empatada.","f":1}],
+  ["c06", "d", "16. Bxa7 Qd7", {"a":"=","c":"No fim da linha, a posição fica igual."}],
+  ["c06", "e", "18. Qxa7 Rb8 19. Ra2 O-O", {"a":"comp.","c":"No fim da linha, as pretas têm compensação pelo material."}],
+  ["c07", "a", "8... e5", {"a":"=","c":"No fim da linha, a posição fica igual.","f":1}],
+  ["c08", "a", "5. exd5 Qxd5", {"a":"=","c":"No fim da linha, a posição fica igual."}],
+  ["c08", "b", "6. exf6 cxd3", {"a":"∓","c":"No fim da linha, as pretas ficam melhor."}],
+  ["c08", "c", "8. Qe2 Bf5 9. Nd4 Bxb1 10. Rxb1 Nxe5", {"a":"∞","c":"No fim da linha, a posição fica pouco clara."}],
+  ["c08", "d", "9... Nxe5 10. Qxd5 Bd7", {"a":"=","c":"No fim da linha, a posição fica igual.","f":1}],
+  ["c09", "a", "5. d4 cxd4 6. cxd4 d6", {"a":null,"c":"6...d6 transpõe para as linhas de 4.d4."}],
+  ["c10", "a", "5... c4", {"a":null,"c":"5...c4 é uma alternativa, que o curso não aborda.","f":1}],
+  ["c10", "b", "6. d4 cxd4 7. cxd4 Bf5", {"a":"=","c":"No fim da linha, a posição fica igual."}],
+  ["c10", "c", "7. Na3 Be6", {"a":"=","c":"No fim da linha, a posição fica igual."}],
+  ],
+}

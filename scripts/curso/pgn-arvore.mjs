@@ -98,7 +98,11 @@ export const anotacaoDe = (nags) => nags.map((n) => ANOTACAO[n]).find(Boolean) ?
 
 /** "1/2-1/2 Socko, B (2631) - Gashimov, V (2723) Gibraltar 2009" → partida citada. */
 export function partidaCitada(comentario) {
-  const m = comentario.replace(/^1\/ 2-1\/2/, '1/2-1/2').match(/^(1-0|0-1|1\/2-1\/2)\s+(?:\(\d+\)\s+)?(.+?)\s*\(\d{4}\)\s*-\s*(.+?)\s*\(\d{4}\)\s+(.+?)\s+(\d{4})$/)
+  // O PGN quebra linhas no meio do resultado ("1/ 2-1/2", "1/2-1/ 2"); há jogadores sem rating ("Amin, B - Bacrot, E").
+  const texto = comentario.replace(/^1\/\s*2-1\/\s*2/, '1/2-1/2')
+  const m =
+    texto.match(/^(1-0|0-1|1\/2-1\/2)\s+(?:\(\d+\)\s+)?(.+?)\s*\(\d{4}\)\s*-\s*(.+?)\s*\(\d{4}\)\s+(.+?)\s+(\d{4})$/) ??
+    texto.match(/^(1-0|0-1|1\/2-1\/2)\s+([^,()]+,\s*[^-()]+?)\s+-\s+([^,()]+,\s*\S+)\s+(.+?)\s+(\d{4})$/)
   if (!m) return null
   const sobrenome = (n) => n.replace(/,.*$/, '').trim()
   return { resultado: m[1], brancas: sobrenome(m[2]), pretas: sobrenome(m[3]), evento: m[4].trim(), ano: Number(m[5]) }
