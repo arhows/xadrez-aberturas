@@ -80,4 +80,36 @@ export const CAPITULOS = {
       { caminho: '1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. h3', grupo: 'outras', nome: '6.h3 Bg7' },
     ],
   },
+  'curso-dragao-prins-hungara': {
+    meta: {
+      id: 'curso-dragao-prins-hungara',
+      arquivo: 'curso-dragao-prins-hungara',
+      nome: 'Prins (5.f3), Húngara (4.Qxd4) e outros 4º e 5º lances',
+      curso: CURSO,
+      fonte: 'Curso “Chess Openings — Complete Repertoire for Black”: Prins Variation e Hungarian Variation',
+      base: '1. e4 c5 2. Nf3 d6 3. d4 cxd4',
+      corPadrao: 'b',
+      ordem: 3,
+    },
+    grupos: [
+      { id: 'prins', nome: 'Prins: 5.f3' },
+      { id: 'hungara', nome: 'Húngara: 4.Qxd4' },
+      { id: 'outros', nome: 'Outros: 4.c3 e 5º lances raros' },
+    ],
+    arquivos: [
+      { pgn: 'Prins+Variation.pgn', grupo: 'prins', nome: '5.f3 Nc6 6.c4 Qb6' },
+      { pgn: 'Hungarian+Variation.pgn', grupo: 'hungara', nome: '4.Qxd4' },
+    ],
+    colunas: [
+      { caminho: '1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. f3 Nc6 6. c4 Qb6 7. Nxc6', grupo: 'prins', nome: '7.Nxc6 bxc6' },
+      { caminho: '1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. f3 Nc6 6. c4 Qb6 7. Nb3', grupo: 'prins', nome: '7.Nb3 g6' },
+      { caminho: '1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Qxd4 a6 5. Be3', grupo: 'hungara', nome: '5.Be3 Nc6' },
+      { caminho: '1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Qxd4 a6 5. Bg5', grupo: 'hungara', nome: '5.Bg5 Nc6' },
+      { caminho: '1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Qxd4 a6 5. c4 Nc6 6. Qe3', grupo: 'hungara', nome: '5.c4 Nc6 6.Qe3' },
+      { caminho: '1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. c3', grupo: 'outros', nome: '4.c3 Nf6' },
+      { caminho: '1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Bd3', grupo: 'outros', nome: '4.Nxd4 Nf6 5.Bd3' },
+      { caminho: '1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Bb5+', grupo: 'outros', nome: '5.Bb5+ Nbd7' },
+      { caminho: '1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Bc4', grupo: 'outros', nome: '5.Bc4 Nxe4' },
+    ],
+  },
 }
