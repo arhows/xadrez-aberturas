@@ -56,7 +56,11 @@ function corte(lances, principal) {
   const citada = lances.flatMap((l) => l.comentarios).some((c) => partidaCitada(c))
   if (!citada) return fim
   const avaliados = lances.filter((l) => avaliacaoDe(l.nags)).map((l) => l.ply)
-  let ate = avaliados.length ? (principal ? avaliados.at(-1) : avaliados[0]) : Math.min(fim, lances[0].ply + 9)
+  // Coluna sem avaliação na linha: vai até o último lance de onde sai uma variante avaliada.
+  const ramos = lances.filter((l) => l.variantes.some(temAvaliacao)).map((l) => l.ply)
+  let ate = avaliados.length
+    ? principal ? avaliados.at(-1) : avaliados[0]
+    : principal && ramos.length ? ramos.at(-1) : Math.min(fim, lances[0].ply + 9)
   const limite = ate + 8
   for (const l of lances) if (l.ply > ate && l.ply <= limite && l.variantes.some(temAvaliacao)) ate = l.ply
   if (ate % 2 === 1 && ate < fim) ate++

@@ -1,0 +1,1742 @@
+{
+ "id": "curso-dragao-outras",
+ "nome": "Dragão — Clássica, Levenfish, Fianchetto e outros 6º lances",
+ "curso": "Siciliana Dragão",
+ "fonte": "Curso “Chess Openings — Complete Repertoire for Black”: Sicilian Dragon — Classical, Levenfish, Fianchetto e Other Options",
+ "base": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6",
+ "corPadrao": "b",
+ "grupos": [
+  {
+   "id": "classica",
+   "nome": "Clássica: 6.Be2"
+  },
+  {
+   "id": "levenfish",
+   "nome": "Levenfish: 6.f4"
+  },
+  {
+   "id": "fianchetto",
+   "nome": "Fianchetto: 6.g3"
+  },
+  {
+   "id": "outras",
+   "nome": "Outros 6º lances e 6.Be3 sem f3"
+  }
+ ],
+ "ordem": 2,
+ "linhas": [
+  {
+   "id": "c01",
+   "coluna": 1,
+   "grupo": "classica",
+   "nome": "6.Be2 · 8.Bg5",
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be2 Bg7 7. O-O O-O 8. Bg5 Nc6 9. Nb3 a6 10. f4 b5 11. Bf3 b4 12. Na4 Qc7 13. c4 Nd7 14. Kh1 Nb6 15. Nxb6 Qxb6 16. e5 dxe5 17. Bxe7 Nxe7 18. Bxa8 exf4",
+   "avaliacao": "comp.",
+   "resumo": "No fim da linha, as pretas têm compensação pelo material. O curso segue a partida Fedorov–Jojua, Batumi 2018, ½–½.",
+   "dicas": {
+    "1. e4": "Ocupa o centro e abre caminho para a dama e o bispo de f1.",
+    "1... c5": "A Defesa Siciliana: as pretas lutam por d4 com um peão lateral.",
+    "2. Nf3": "Desenvolve e prepara d4.",
+    "2... d6": "As pretas preparam ...Nf6 e as linhas Najdorf e Dragão.",
+    "3. d4": "Abre o centro.",
+    "3... cxd4": "Troca o peão da ala por um peão central.",
+    "4. Nxd4": "Retoma com o cavalo, que fica bem centralizado.",
+    "4... Nf6": "Desenvolve e ataca e4.",
+    "5. Nc3": "Defende e4.",
+    "5... g6": "Variante do Dragão: prepara o fianqueto do bispo de f8.",
+    "6. Be2": "Sistema Clássico: desenvolvimento tranquilo, preparando o roque pequeno.",
+    "6... Bg7": "O bispo na grande diagonal, mirando d4 e a ala da dama.",
+    "7. O-O": "Roca.",
+    "7... O-O": "Roca.",
+    "8. Bg5": "O bispo vai para g5.",
+    "8... Nc6": "O cavalo vai para c6 e oferece a troca dos cavalos.",
+    "9. Nb3": "O cavalo vai para b3.",
+    "9... a6": "Avança o peão para a6.",
+    "10. f4": "Avança o peão para f4.",
+    "10... b5": "Avança o peão para b5.",
+    "11. Bf3": "O bispo vai para f3.",
+    "11... b4": "Avança o peão para b4 e ataca o cavalo de c3.",
+    "12. Na4": "O cavalo vai para a4.",
+    "12... Qc7": "A dama vai para c7.",
+    "13. c4": "Avança o peão para c4.",
+    "13... Nd7": "O cavalo vai para d7.",
+    "14. Kh1": "O rei vai para h1.",
+    "14... Nb6": "O cavalo vai para b6 e ataca o cavalo de a4 e o peão de c4.",
+    "15. Nxb6": "Captura o cavalo de b6 e ataca a torre de a8.",
+    "15... Qxb6": "Retoma em b6.",
+    "16. e5": "Avança o peão para e5.",
+    "16... dxe5": "Captura o peão de e5.",
+    "17. Bxe7": "Captura o peão de e7 e ataca a torre de f8.",
+    "17... Nxe7": "Retoma em e7.",
+    "18. Bxa8": "Captura a torre de a8.",
+    "18... exf4": "Captura o peão de f4."
+   }
+  },
+  {
+   "id": "c02",
+   "coluna": 2,
+   "grupo": "classica",
+   "nome": "8.Be3 Nc6 9.Nb3 a6",
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be2 Bg7 7. O-O O-O 8. Be3 Nc6 9. Nb3 a6 10. f4 b5 11. Bf3 Bb7",
+   "avaliacao": "=",
+   "resumo": "No fim da linha, a posição fica igual. O curso segue a partida Svidler–Carlsen, Nice 2010, 0–1.",
+   "dicas": {
+    "8. Be3": "O bispo vai para e3.",
+    "8... Nc6": "O cavalo vai para c6 e oferece a troca dos cavalos.",
+    "9. Nb3": "Tira o cavalo de d4, evitando trocas e liberando o peão f.",
+    "9... a6": "Prepara ...b5, como na Najdorf.",
+    "10. f4": "Ganha espaço.",
+    "10... b5": "Avança o peão para b5.",
+    "11. Bf3": "O bispo vai para f3.",
+    "11... Bb7": "O bispo vai para b7."
+   }
+  },
+  {
+   "id": "c03",
+   "coluna": 3,
+   "grupo": "classica",
+   "nome": "8.Re1 Nc6 9.Nb3 a6",
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be2 Bg7 7. O-O O-O 8. Re1 Nc6 9. Nb3 a6 10. Bf1 b5 11. Nd5 Nd7 12. c3 e6 13. Ne3 Nb6 14. Nd4 Bb7",
+   "avaliacao": "=",
+   "resumo": "No fim da linha, a posição fica igual. O curso segue a partida Gallagher–Jumabayev, Istanbul 2012, 0–1.",
+   "dicas": {
+    "8. Re1": "A torre vai para e1.",
+    "8... Nc6": "O cavalo vai para c6 e oferece a troca dos cavalos.",
+    "9. Nb3": "O cavalo vai para b3.",
+    "9... a6": "Avança o peão para a6.",
+    "10. Bf1": "O bispo vai para f1.",
+    "10... b5": "Avança o peão para b5.",
+    "11. Nd5": "O cavalo vai para d5 e oferece a troca dos cavalos.",
+    "11... Nd7": "O cavalo vai para d7.",
+    "12. c3": "Avança o peão para c3.",
+    "12... e6": "Avança o peão para e6 e ataca o cavalo de d5.",
+    "13. Ne3": "O cavalo vai para e3.",
+    "13... Nb6": "O cavalo vai para b6.",
+    "14. Nd4": "O cavalo vai para d4 e ataca o cavalo de c6.",
+    "14... Bb7": "O bispo vai para b7 e defende o cavalo de c6."
+   }
+  },
+  {
+   "id": "c04",
+   "coluna": 4,
+   "grupo": "classica",
+   "nome": "8.Kh1 Nc6 9.Nb3 a6",
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be2 Bg7 7. O-O O-O 8. Kh1 Nc6 9. Nb3 a6 10. f4 b5 11. Bf3 Bb7",
+   "avaliacao": "=",
+   "resumo": "No fim da linha, a posição fica igual. O curso segue a partida Nisipeanu–Carlsen, Foros 2008, 0–1.",
+   "dicas": {
+    "8. Kh1": "O rei vai para h1.",
+    "8... Nc6": "O cavalo vai para c6 e oferece a troca dos cavalos.",
+    "9. Nb3": "O cavalo vai para b3.",
+    "9... a6": "Avança o peão para a6.",
+    "10. f4": "Avança o peão para f4.",
+    "10... b5": "Avança o peão para b5.",
+    "11. Bf3": "O bispo vai para f3.",
+    "11... Bb7": "O bispo vai para b7."
+   }
+  },
+  {
+   "id": "c05",
+   "coluna": 5,
+   "grupo": "classica",
+   "nome": "8.Bg5 · 10.a4 Be6",
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be2 Bg7 7. O-O O-O 8. Bg5 Nc6 9. Nb3 a6 10. a4 Be6 11. Kh1 Rc8 12. f4 Na5 13. Nxa5 Qxa5 14. Bd3 Rfe8 15. Qe2 Qb4",
+   "avaliacao": "=",
+   "resumo": "No fim da linha, a posição fica igual. O curso segue a partida Anand–Topalov, Linares 1994, 0–1.",
+   "dicas": {
+    "10. a4": "Avança o peão para a4.",
+    "10... Be6": "O bispo vai para e6.",
+    "11. Kh1": "O rei vai para h1.",
+    "11... Rc8": "A torre vai para c8.",
+    "12. f4": "Avança o peão para f4.",
+    "12... Na5": "O cavalo vai para a5 e oferece a troca dos cavalos.",
+    "13. Nxa5": "Captura o cavalo de a5 e ataca o peão de b7.",
+    "13... Qxa5": "Retoma em a5.",
+    "14. Bd3": "O bispo vai para d3.",
+    "14... Rfe8": "A torre vai para e8.",
+    "15. Qe2": "A dama vai para e2.",
+    "15... Qb4": "A dama vai para b4 e ataca o peão de b2."
+   }
+  },
+  {
+   "id": "c06",
+   "coluna": 6,
+   "grupo": "levenfish",
+   "nome": "6.f4 Nc6 7.Nxc6",
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. f4 Nc6 7. Nxc6 bxc6 8. e5 Nd7 9. exd6 exd6 10. Be3 Be7 11. Qd2 O-O 12. O-O-O d5 13. h4 Nf6",
+   "avaliacao": null,
+   "resumo": "O curso segue a partida Polok–Sowul, Suwalki 2017, 0–1.",
+   "dicas": {
+    "6. f4": "Variante Levenfish: ameaça e5.",
+    "6... Nc6": "O melhor: desenvolve e prepara a troca em d4.",
+    "7. Nxc6": "Troca os cavalos.",
+    "7... bxc6": "Retoma em direção ao centro.",
+    "8. e5": "Expulsa o cavalo de f6.",
+    "8... Nd7": "O cavalo recua.",
+    "9. exd6": "Troca o peão.",
+    "9... exd6": "Retoma com o peão e.",
+    "10. Be3": "Desenvolve.",
+    "10... Be7": "O bispo vai para e7, defendendo d6.",
+    "11. Qd2": "A dama vai para d2.",
+    "11... O-O": "Roque pequeno.",
+    "12. O-O-O": "Roque grande.",
+    "12... d5": "Avança o peão para d5.",
+    "13. h4": "Avança o peão para h4.",
+    "13... Nf6": "O cavalo vai para f6."
+   }
+  },
+  {
+   "id": "c07",
+   "coluna": 7,
+   "grupo": "levenfish",
+   "nome": "7.Nf3 Bg7",
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. f4 Nc6 7. Nf3 Bg7 8. Bd3 O-O 9. O-O Bg4 10. Qe1 Rc8 11. h3 Bxf3 12. Rxf3 Nd7",
+   "avaliacao": "=",
+   "resumo": "O curso anota 12...Nd7!?. No fim da linha, a posição fica igual. O curso segue a partida Popov–Timofeev, Krasnoyarsk 2007, 0–1.",
+   "dicas": {
+    "7. Nf3": "O cavalo recua para f3.",
+    "7... Bg7": "O bispo vai para g7.",
+    "8. Bd3": "O bispo vai para d3.",
+    "8... O-O": "Roque pequeno.",
+    "9. O-O": "Roque pequeno.",
+    "9... Bg4": "O bispo vai para g4.",
+    "10. Qe1": "A dama vai para e1.",
+    "10... Rc8": "A torre vai para c8.",
+    "11. h3": "Avança o peão para h3 e ataca o bispo de g4.",
+    "11... Bxf3": "Captura o cavalo de f3.",
+    "12. Rxf3": "Retoma em f3.",
+    "12... Nd7": "O cavalo vai para d7."
+   }
+  },
+  {
+   "id": "c08",
+   "coluna": 8,
+   "grupo": "levenfish",
+   "nome": "7.Be2 Bg7",
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. f4 Nc6 7. Be2 Bg7 8. Be3 O-O 9. Nb3 e5 10. O-O exf4 11. Bxf4 Re8 12. Qxd6 Qxd6 13. Bxd6 Nxe4 14. Nxe4 Rxe4",
+   "avaliacao": "=",
+   "resumo": "O curso anota 9...e5!?. No fim da linha, a posição fica igual. O curso segue a partida Jones–Abdusattorov, Douglas 2019, 0–1.",
+   "dicas": {
+    "7. Be2": "O bispo vai para e2.",
+    "7... Bg7": "O bispo vai para g7.",
+    "8. Be3": "O bispo vai para e3.",
+    "8... O-O": "Roque pequeno.",
+    "9. Nb3": "O cavalo vai para b3.",
+    "9... e5": "Avança o peão para e5.",
+    "10. O-O": "Roque pequeno.",
+    "10... exf4": "Captura o peão de f4 e ataca o bispo de e3.",
+    "11. Bxf4": "Retoma em f4.",
+    "11... Re8": "A torre vai para e8.",
+    "12. Qxd6": "Captura o peão de d6 e oferece a troca das damas.",
+    "12... Qxd6": "Retoma em d6.",
+    "13. Bxd6": "Retoma em d6.",
+    "13... Nxe4": "Captura o peão de e4, oferece a troca dos cavalos e ataca o bispo de d6.",
+    "14. Nxe4": "Retoma em e4.",
+    "14... Rxe4": "Retoma em e4 e ataca o bispo de e2."
+   }
+  },
+  {
+   "id": "c09",
+   "coluna": 9,
+   "grupo": "levenfish",
+   "nome": "7.Be3 Bg7",
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. f4 Nc6 7. Be3 Bg7 8. Be2 O-O 9. O-O Qb6 10. Qd3 Ng4 11. Bxg4 Bxd4 12. Bxd4 Qxd4+ 13. Qxd4 Nxd4",
+   "avaliacao": "=",
+   "resumo": "No fim da linha, a posição fica igual. O curso segue a partida Petrov–Nielsen, Helsingor 2011, ½–½.",
+   "dicas": {
+    "7. Be3": "O bispo vai para e3.",
+    "7... Bg7": "O bispo vai para g7.",
+    "8. Be2": "O bispo vai para e2.",
+    "8... O-O": "Roque pequeno.",
+    "9. O-O": "Roque pequeno.",
+    "9... Qb6": "Ataca o cavalo de d4 e o peão de b2.",
+    "10. Qd3": "A dama defende o cavalo.",
+    "10... Ng4": "Ataca o bispo de e3.",
+    "11. Bxg4": "Troca o cavalo.",
+    "11... Bxd4": "Pega o cavalo de d4.",
+    "12. Bxd4": "Retoma com o bispo.",
+    "12... Qxd4+": "Retoma com xeque.",
+    "13. Qxd4": "Troca as damas.",
+    "13... Nxd4": "Retoma com o cavalo."
+   }
+  },
+  {
+   "id": "c10",
+   "coluna": 10,
+   "grupo": "fianchetto",
+   "nome": "6.g3 Nc6 7.Nde2",
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. g3 Nc6 7. Nde2 b6 8. Bg2 Bb7 9. O-O Bg7 10. Nd5 O-O 11. Bg5 e6 12. Nxf6+ Bxf6 13. Bxf6 Qxf6 14. c3 Qe7",
+   "avaliacao": null,
+   "resumo": "O curso anota 7...b6!?. O curso segue a partida Becerra Rivero–Epishin, Connecticut 2000, ½–½.",
+   "dicas": {
+    "6. g3": "Prepara o fianqueto do bispo de f1.",
+    "6... Nc6": "Desenvolve e pressiona d4.",
+    "7. Nde2": "O cavalo recua e evita a troca.",
+    "7... b6": "Avança o peão para b6.",
+    "8. Bg2": "O bispo vai para g2.",
+    "8... Bb7": "O bispo vai para b7.",
+    "9. O-O": "Roque pequeno.",
+    "9... Bg7": "O bispo vai para g7.",
+    "10. Nd5": "O cavalo vai para d5 e oferece a troca dos cavalos.",
+    "10... O-O": "Roque pequeno.",
+    "11. Bg5": "O bispo vai para g5.",
+    "11... e6": "Avança o peão para e6 e ataca o cavalo de d5.",
+    "12. Nxf6+": "Captura o cavalo de f6 e dá xeque.",
+    "12... Bxf6": "Retoma em f6 e ataca o bispo de g5 e o peão de b2.",
+    "13. Bxf6": "Retoma em f6 e ataca a dama de d8.",
+    "13... Qxf6": "Retoma em f6 e ataca o peão de b2.",
+    "14. c3": "Avança o peão para c3.",
+    "14... Qe7": "A dama vai para e7 e defende o peão de d6."
+   }
+  },
+  {
+   "id": "c11",
+   "coluna": 11,
+   "grupo": "fianchetto",
+   "nome": "7.Nxc6 bxc6",
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. g3 Nc6 7. Nxc6 bxc6 8. Bg2 Qc7",
+   "avaliacao": "=",
+   "resumo": "No fim da linha, a posição fica igual.",
+   "dicas": {
+    "7. Nxc6": "Captura o cavalo de c6 e ataca a dama de d8.",
+    "7... bxc6": "Retoma em c6.",
+    "8. Bg2": "O bispo vai para g2.",
+    "8... Qc7": "A dama vai para c7."
+   }
+  },
+  {
+   "id": "c12",
+   "coluna": 12,
+   "grupo": "fianchetto",
+   "nome": "7.Bg2 Nxd4",
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. g3 Nc6 7. Bg2 Nxd4 8. Qxd4 Bg7 9. O-O O-O 10. Qd3 Be6 11. Nd5 Rc8 12. c3 Ng4 13. h3 Ne5 14. Qe2 Re8 15. Kh2 Bd7 16. f4 Nc4",
+   "avaliacao": "=",
+   "resumo": "No fim da linha, a posição fica igual. O curso segue a partida Gorin–Zontakh, Krakow 2001, 0–1.",
+   "dicas": {
+    "7. Bg2": "Fianqueto.",
+    "7... Nxd4": "Captura o cavalo de d4.",
+    "8. Qxd4": "Retoma em d4.",
+    "8... Bg7": "O bispo vai para g7.",
+    "9. O-O": "Roque pequeno.",
+    "9... O-O": "Roque pequeno.",
+    "10. Qd3": "A dama vai para d3.",
+    "10... Be6": "O bispo vai para e6.",
+    "11. Nd5": "O cavalo vai para d5 e oferece a troca dos cavalos.",
+    "11... Rc8": "A torre vai para c8.",
+    "12. c3": "Avança o peão para c3.",
+    "12... Ng4": "O cavalo vai para g4.",
+    "13. h3": "Avança o peão para h3 e ataca o cavalo de g4.",
+    "13... Ne5": "O cavalo vai para e5 e ataca a dama de d3.",
+    "14. Qe2": "A dama vai para e2.",
+    "14... Re8": "A torre vai para e8.",
+    "15. Kh2": "O rei vai para h2.",
+    "15... Bd7": "O bispo vai para d7.",
+    "16. f4": "Avança o peão para f4 e ataca o cavalo de e5.",
+    "16... Nc4": "O cavalo vai para c4."
+   }
+  },
+  {
+   "id": "c13",
+   "coluna": 13,
+   "grupo": "fianchetto",
+   "nome": "7.Nb3 Bg7",
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. g3 Nc6 7. Nb3 Bg7 8. Bg2 O-O 9. O-O Bg4 10. f3 Be6 11. Kh1 b5 12. a4 bxa4",
+   "avaliacao": "=",
+   "resumo": "O curso anota 9...Bg4!?. No fim da linha, a posição fica igual. O curso segue a partida Damljanovic–Kasparov, Belgrade 1989, 0–1.",
+   "dicas": {
+    "7. Nb3": "O cavalo vai para b3.",
+    "7... Bg7": "O bispo vai para g7.",
+    "8. Bg2": "O bispo vai para g2.",
+    "8... O-O": "Roque pequeno.",
+    "9. O-O": "Roque pequeno.",
+    "9... Bg4": "O bispo vai para g4 e ataca a dama de d1.",
+    "10. f3": "Avança o peão para f3 e ataca o bispo de g4.",
+    "10... Be6": "O bispo vai para e6.",
+    "11. Kh1": "O rei vai para h1.",
+    "11... b5": "Avança o peão para b5.",
+    "12. a4": "Avança o peão para a4 e ataca o peão de b5.",
+    "12... bxa4": "Captura o peão de a4 e ataca o cavalo de b3."
+   }
+  },
+  {
+   "id": "c14",
+   "coluna": 14,
+   "grupo": "outras",
+   "nome": "6.Be3 Bg7 7.Be2",
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be3 Bg7 7. Be2 O-O 8. Qd2 Nc6 9. O-O-O Ng4 10. Bxg4 Bxg4 11. f3 Be6 12. Nxe6 fxe6 13. Bh6 Qa5 14. Bxg7 Kxg7 15. h4 Rf6 16. h5 g5",
+   "avaliacao": "=",
+   "resumo": "11...Be6!?, planejando Qa5 e Rac8. No fim da linha, a posição fica igual.",
+   "dicas": {
+    "6. Be3": "Desenvolve e prepara Qd2 e o roque grande.",
+    "6... Bg7": "O bispo na grande diagonal, mirando d4 e a ala da dama.",
+    "7. Be2": "O bispo vai para e2.",
+    "7... O-O": "Roque pequeno.",
+    "8. Qd2": "A dama vai para d2.",
+    "8... Nc6": "O cavalo vai para c6 e oferece a troca dos cavalos.",
+    "9. O-O-O": "Roque grande.",
+    "9... Ng4": "O cavalo vai para g4.",
+    "10. Bxg4": "Captura o cavalo de g4 e oferece a troca dos bispos.",
+    "10... Bxg4": "Retoma em g4 e ataca a torre de d1.",
+    "11. f3": "Avança o peão para f3 e ataca o bispo de g4.",
+    "11... Be6": "O bispo vai para e6.",
+    "12. Nxe6": "Captura o bispo de e6 e ataca a dama de d8 e a torre de f8.",
+    "12... fxe6": "Retoma em e6.",
+    "13. Bh6": "O bispo vai para h6 e oferece a troca dos bispos.",
+    "13... Qa5": "A dama vai para a5.",
+    "14. Bxg7": "Captura o bispo de g7 e ataca a torre de f8.",
+    "14... Kxg7": "Retoma em g7.",
+    "15. h4": "Avança o peão para h4.",
+    "15... Rf6": "A torre vai para f6.",
+    "16. h5": "Avança o peão para h5.",
+    "16... g5": "Avança o peão para g5."
+   }
+  },
+  {
+   "id": "c15",
+   "coluna": 15,
+   "grupo": "outras",
+   "nome": "6.Bc4 Bg7",
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Bc4 Bg7 7. O-O O-O 8. Re1 Nc6 9. Bb3 Bd7 10. Bg5 h6 11. Bh4 Nxd4 12. Qxd4 g5 13. Bg3 Nh5 14. Qe3 Nxg3 15. hxg3 e6",
+   "avaliacao": "=",
+   "resumo": "No fim da linha, a posição fica igual. O curso segue a partida Philippe–Edouard, Drancy 2016, 0–1.",
+   "dicas": {
+    "6. Bc4": "O bispo vai para c4.",
+    "6... Bg7": "O bispo vai para g7.",
+    "7. O-O": "Roque pequeno.",
+    "7... O-O": "Roque pequeno.",
+    "8. Re1": "A torre vai para e1.",
+    "8... Nc6": "O cavalo vai para c6 e oferece a troca dos cavalos.",
+    "9. Bb3": "O bispo vai para b3.",
+    "9... Bd7": "O bispo vai para d7.",
+    "10. Bg5": "O bispo vai para g5.",
+    "10... h6": "Avança o peão para h6 e ataca o bispo de g5.",
+    "11. Bh4": "O bispo vai para h4.",
+    "11... Nxd4": "Captura o cavalo de d4.",
+    "12. Qxd4": "Retoma em d4.",
+    "12... g5": "Avança o peão para g5 e ataca o bispo de h4.",
+    "13. Bg3": "O bispo vai para g3.",
+    "13... Nh5": "O cavalo vai para h5.",
+    "14. Qe3": "A dama vai para e3.",
+    "14... Nxg3": "Captura o bispo de g3.",
+    "15. hxg3": "Retoma em g3.",
+    "15... e6": "Avança o peão para e6."
+   }
+  },
+  {
+   "id": "c16",
+   "coluna": 16,
+   "grupo": "outras",
+   "nome": "6.Bg5 Bg7",
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Bg5 Bg7 7. Bb5+ Nbd7 8. Qe2 O-O 9. O-O-O a6 10. Bxd7 Bxd7 11. f4 Rc8 12. e5 Rxc3 13. bxc3 Nd5 14. Qf3 Qa5 15. Nb3 Qa3+ 16. Kb1 Nb6 17. Rd4 Bc6",
+   "avaliacao": "∞",
+   "resumo": "O curso anota 7...Nbd7!?. No fim da linha, a posição fica pouco clara.",
+   "dicas": {
+    "6. Bg5": "O bispo vai para g5.",
+    "6... Bg7": "O bispo vai para g7.",
+    "7. Bb5+": "O bispo vai para b5 e dá xeque.",
+    "7... Nbd7": "O cavalo vai para d7.",
+    "8. Qe2": "A dama vai para e2.",
+    "8... O-O": "Roque pequeno.",
+    "9. O-O-O": "Roque grande.",
+    "9... a6": "Avança o peão para a6 e ataca o bispo de b5.",
+    "10. Bxd7": "Captura o cavalo de d7 e oferece a troca dos bispos.",
+    "10... Bxd7": "Retoma em d7.",
+    "11. f4": "Avança o peão para f4.",
+    "11... Rc8": "A torre vai para c8.",
+    "12. e5": "Avança o peão para e5 e ataca o cavalo de f6.",
+    "12... Rxc3": "Captura o cavalo de c3.",
+    "13. bxc3": "Retoma em c3.",
+    "13... Nd5": "O cavalo vai para d5 e ataca o peão de c3.",
+    "14. Qf3": "A dama vai para f3, ataca o cavalo de d5 e defende o peão de c3.",
+    "14... Qa5": "A dama vai para a5, ataca o peão de a2 e defende o cavalo de d5.",
+    "15. Nb3": "O cavalo vai para b3 e ataca a dama de a5.",
+    "15... Qa3+": "A dama vai para a3 e dá xeque.",
+    "16. Kb1": "O rei vai para b1 e defende o peão de a2.",
+    "16... Nb6": "O cavalo vai para b6.",
+    "17. Rd4": "A torre vai para d4.",
+    "17... Bc6": "O bispo vai para c6 e ataca a dama de f3."
+   }
+  },
+  {
+   "id": "c17",
+   "coluna": 17,
+   "grupo": "outras",
+   "nome": "6.h3 Bg7",
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. h3 Bg7 7. Be3 O-O 8. Bc4 Nc6 9. Qd2 Nxe4 10. Nxe4 d5",
+   "avaliacao": "=",
+   "resumo": "No fim da linha, a posição fica igual.",
+   "dicas": {
+    "6. h3": "Avança o peão para h3.",
+    "6... Bg7": "O bispo vai para g7.",
+    "7. Be3": "O bispo vai para e3.",
+    "7... O-O": "Roque pequeno.",
+    "8. Bc4": "O bispo vai para c4.",
+    "8... Nc6": "O cavalo vai para c6 e oferece a troca dos cavalos.",
+    "9. Qd2": "A dama vai para d2.",
+    "9... Nxe4": "Captura o peão de e4, oferece a troca dos cavalos e ataca a dama de d2.",
+    "10. Nxe4": "Retoma em e4.",
+    "10... d5": "Avança o peão para d5 e ataca o bispo de c4 e o cavalo de e4."
+   }
+  }
+ ],
+ "notas": [
+  {
+   "id": "c01-a",
+   "nota": "a",
+   "rotulo": "(a)",
+   "coluna": 1,
+   "linhaBase": "c01",
+   "desvioNoLance": 15,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be2 Bg7 7. O-O O-O 8. Nb3",
+   "avaliacao": null,
+   "comentario": "8.Nb3 normalmente transpõe para outras linhas principais.",
+   "dicas": {
+    "8. Nb3": "Tira o cavalo de d4 e evita trocas."
+   }
+  },
+  {
+   "id": "c01-b",
+   "nota": "b",
+   "rotulo": "(b)",
+   "coluna": 1,
+   "linhaBase": "c01",
+   "desvioNoLance": 17,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be2 Bg7 7. O-O O-O 8. Bg5 Nc6 9. Re1 Nxd4 10. Qxd4 Be6",
+   "avaliacao": "=",
+   "comentario": "No fim da linha, a posição fica igual.",
+   "dicas": {
+    "9. Re1": "A torre vai para e1."
+   }
+  },
+  {
+   "id": "c01-c",
+   "nota": "c",
+   "rotulo": "(c)",
+   "coluna": 1,
+   "linhaBase": "c01",
+   "desvioNoLance": 18,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be2 Bg7 7. O-O O-O 8. Bg5 Nc6 9. Nb3 Be6 10. Kh1 Na5 11. f4 Nc4 12. f5 Nxb2 13. Qc1 Bc4 14. Qxb2 Bxe2 15. Nxe2 Nxe4 16. f6 Nxf6 17. c3",
+   "avaliacao": null,
+   "foraDoTreino": true,
+   "comentario": "O curso mostra esta linha sem avaliação.",
+   "dicas": {
+    "9... Be6": "Desenvolve e mira o cavalo de b3."
+   }
+  },
+  {
+   "id": "c01-c-1",
+   "nota": "c",
+   "rotulo": "(c) 1",
+   "coluna": 1,
+   "linhaBase": "c01-c",
+   "desvioNoLance": 22,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be2 Bg7 7. O-O O-O 8. Bg5 Nc6 9. Nb3 Be6 10. Kh1 Na5 11. f4 Rc8 12. f5 Bc4",
+   "avaliacao": null,
+   "foraDoTreino": true,
+   "comentario": "O curso mostra esta linha sem avaliação.",
+   "dicas": {
+    "11... Rc8": "A torre vai para c8."
+   }
+  },
+  {
+   "id": "c01-d",
+   "nota": "d",
+   "rotulo": "(d)",
+   "coluna": 1,
+   "linhaBase": "c01",
+   "desvioNoLance": 21,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be2 Bg7 7. O-O O-O 8. Bg5 Nc6 9. Nb3 a6 10. f4 b5 11. a3 Bb7",
+   "avaliacao": "=",
+   "comentario": "No fim da linha, a posição fica igual.",
+   "dicas": {
+    "11. a3": "Avança o peão para a3."
+   }
+  },
+  {
+   "id": "c01-e",
+   "nota": "e",
+   "rotulo": "(e)",
+   "coluna": 1,
+   "linhaBase": "c01",
+   "desvioNoLance": 23,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be2 Bg7 7. O-O O-O 8. Bg5 Nc6 9. Nb3 a6 10. f4 b5 11. Bf3 b4 12. e5 Qb6+ 13. Kh1 bxc3 14. exf6 exf6 15. Bh4 cxb2 16. Rb1 Be6",
+   "avaliacao": "−+",
+   "comentario": "12.e5? é um erro. No fim da linha, as pretas ganham.",
+   "dicas": {
+    "12. e5": "Avança o peão para e5 e ataca o cavalo de f6."
+   }
+  },
+  {
+   "id": "c01-f",
+   "nota": "f",
+   "rotulo": "(f)",
+   "coluna": 1,
+   "linhaBase": "c01",
+   "desvioNoLance": 23,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be2 Bg7 7. O-O O-O 8. Bg5 Nc6 9. Nb3 a6 10. f4 b5 11. Bf3 b4 12. Nd5 Nxd5 13. exd5 Na5",
+   "avaliacao": "⩱",
+   "comentario": "No fim da linha, as pretas ficam um pouco melhor.",
+   "dicas": {
+    "12. Nd5": "O cavalo vai para d5 e oferece a troca dos cavalos."
+   }
+  },
+  {
+   "id": "c01-g",
+   "nota": "g",
+   "rotulo": "(g)",
+   "coluna": 1,
+   "linhaBase": "c01",
+   "desvioNoLance": 24,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be2 Bg7 7. O-O O-O 8. Bg5 Nc6 9. Nb3 a6 10. f4 b5 11. Bf3 b4 12. Na4 Bd7",
+   "avaliacao": "∞",
+   "foraDoTreino": true,
+   "comentario": "No fim da linha, a posição fica pouco clara.",
+   "dicas": {
+    "12... Bd7": "O bispo vai para d7."
+   }
+  },
+  {
+   "id": "c01-h",
+   "nota": "h",
+   "rotulo": "(h)",
+   "coluna": 1,
+   "linhaBase": "c01",
+   "desvioNoLance": 25,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be2 Bg7 7. O-O O-O 8. Bg5 Nc6 9. Nb3 a6 10. f4 b5 11. Bf3 b4 12. Na4 Qc7 13. e5 dxe5 14. fxe5 Rd8 15. Qe2 Nd5",
+   "avaliacao": "⩱",
+   "comentario": "13.e5?! é duvidoso. No fim da linha, as pretas ficam um pouco melhor.",
+   "dicas": {
+    "13. e5": "Avança o peão para e5 e ataca o cavalo de f6."
+   }
+  },
+  {
+   "id": "c01-i",
+   "nota": "i",
+   "rotulo": "(i)",
+   "coluna": 1,
+   "linhaBase": "c01",
+   "desvioNoLance": 26,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be2 Bg7 7. O-O O-O 8. Bg5 Nc6 9. Nb3 a6 10. f4 b5 11. Bf3 b4 12. Na4 Qc7 13. c4 bxc3",
+   "avaliacao": "=",
+   "foraDoTreino": true,
+   "comentario": "13...bxc3 também é possível. No fim da linha, a posição fica igual.",
+   "dicas": {
+    "13... bxc3": "Captura o peão en passant."
+   }
+  },
+  {
+   "id": "c01-j",
+   "nota": "j",
+   "rotulo": "(j)",
+   "coluna": 1,
+   "linhaBase": "c01",
+   "desvioNoLance": 28,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be2 Bg7 7. O-O O-O 8. Bg5 Nc6 9. Nb3 a6 10. f4 b5 11. Bf3 b4 12. Na4 Qc7 13. c4 Nd7 14. Kh1 Bb7",
+   "avaliacao": "=",
+   "foraDoTreino": true,
+   "comentario": "No fim da linha, a posição fica igual.",
+   "dicas": {
+    "14... Bb7": "O bispo vai para b7."
+   }
+  },
+  {
+   "id": "c02-a",
+   "nota": "a",
+   "rotulo": "(a)",
+   "coluna": 2,
+   "linhaBase": "c02",
+   "desvioNoLance": 17,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be2 Bg7 7. O-O O-O 8. Be3 Nc6 9. Qd2 Bd7 10. f3 Rc8 11. Rad1 a6 12. Nxc6 Bxc6 13. Nd5 Nxd5 14. exd5 Ba4 15. Bd3 Qd7 16. Rb1 Bb5",
+   "avaliacao": "=",
+   "referencia": "Lujan–Felgaer, Asuncion 2011, 0–1",
+   "comentario": "No fim da linha, a posição fica igual.",
+   "dicas": {
+    "9. Qd2": "Mantém o cavalo em d4 e liga as torres."
+   }
+  },
+  {
+   "id": "c02-a-1",
+   "nota": "a",
+   "rotulo": "(a) 1",
+   "coluna": 2,
+   "linhaBase": "c02-a",
+   "desvioNoLance": 18,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be2 Bg7 7. O-O O-O 8. Be3 Nc6 9. Qd2 d5 10. Rfd1 Nxd4",
+   "avaliacao": "=",
+   "referencia": "Maze–Jones, Ajaccio 2016, ½–½",
+   "foraDoTreino": true,
+   "comentario": "No fim da linha, a posição fica igual.",
+   "dicas": {
+    "9... d5": "Libera o jogo no centro."
+   }
+  },
+  {
+   "id": "c02-a-1-a",
+   "nota": "a",
+   "rotulo": "(a) 1a",
+   "coluna": 2,
+   "linhaBase": "c02-a-1",
+   "desvioNoLance": 20,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be2 Bg7 7. O-O O-O 8. Be3 Nc6 9. Qd2 d5 10. Rfd1 dxe4 11. Nxc6 Qxd2 12. Nxe7+ Kh8 13. Rxd2",
+   "avaliacao": "+−",
+   "foraDoTreino": true,
+   "comentario": "10...dxe4?? é um erro grave. No fim da linha, as brancas ganham.",
+   "dicas": {
+    "10... dxe4": "Captura o peão de e4."
+   }
+  },
+  {
+   "id": "c02-a-2",
+   "nota": "a",
+   "rotulo": "(a) 2",
+   "coluna": 2,
+   "linhaBase": "c02-a",
+   "desvioNoLance": 19,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be2 Bg7 7. O-O O-O 8. Be3 Nc6 9. Qd2 Bd7 10. f4 Nxd4 11. Bxd4 Bc6",
+   "avaliacao": "=",
+   "comentario": "No fim da linha, a posição fica igual.",
+   "dicas": {
+    "10. f4": "Avança o peão para f4."
+   }
+  },
+  {
+   "id": "c02-a-3",
+   "nota": "a",
+   "rotulo": "(a) 3",
+   "coluna": 2,
+   "linhaBase": "c02-a",
+   "desvioNoLance": 31,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be2 Bg7 7. O-O O-O 8. Be3 Nc6 9. Qd2 Bd7 10. f3 Rc8 11. Rad1 a6 12. Nxc6 Bxc6 13. Nd5 Nxd5 14. exd5 Ba4 15. Bd3 Qd7 16. b3 Bc3",
+   "avaliacao": "=",
+   "comentario": "No fim da linha, a posição fica igual.",
+   "dicas": {
+    "16. b3": "Avança o peão para b3 e ataca o bispo de a4."
+   }
+  },
+  {
+   "id": "c02-b",
+   "nota": "b",
+   "rotulo": "(b)",
+   "coluna": 2,
+   "linhaBase": "c02",
+   "desvioNoLance": 19,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be2 Bg7 7. O-O O-O 8. Be3 Nc6 9. Nb3 a6 10. a4 Be6 11. f4 Rc8 12. f5 gxf5 13. exf5 Bxb3 14. cxb3 d5",
+   "avaliacao": "⩱",
+   "comentario": "14...d5, seguido de d4. O curso anota 12.f5?!. No fim da linha, as pretas ficam um pouco melhor.",
+   "dicas": {
+    "10. a4": "Impede ...b5."
+   }
+  },
+  {
+   "id": "c02-b-1",
+   "nota": "b",
+   "rotulo": "(b) 1",
+   "coluna": 2,
+   "linhaBase": "c02-b",
+   "desvioNoLance": 24,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be2 Bg7 7. O-O O-O 8. Be3 Nc6 9. Nb3 a6 10. a4 Be6 11. f4 Rc8 12. f5 Bxb3",
+   "avaliacao": "=",
+   "foraDoTreino": true,
+   "comentario": "No fim da linha, a posição fica igual.",
+   "dicas": {
+    "12... Bxb3": "Troca o cavalo."
+   }
+  },
+  {
+   "id": "c03-a",
+   "nota": "a",
+   "rotulo": "(a)",
+   "coluna": 3,
+   "linhaBase": "c03",
+   "desvioNoLance": 21,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be2 Bg7 7. O-O O-O 8. Re1 Nc6 9. Nb3 a6 10. Bf1 b5 11. Bg5 h6 12. Bh4 g5 13. Bg3 Bg4 14. f3 Be6 15. Bf2 d5 16. exd5 Nxd5 17. Nxd5 Qxd5",
+   "avaliacao": "=",
+   "referencia": "Aronian–Nakamura, Saint Louis 2019, ½–½",
+   "comentario": "O curso anota 15...d5!?. No fim da linha, a posição fica igual.",
+   "dicas": {
+    "11. Bg5": "O bispo vai para g5."
+   }
+  },
+  {
+   "id": "c03-a-1",
+   "nota": "a",
+   "rotulo": "(a) 1",
+   "coluna": 3,
+   "linhaBase": "c03-a",
+   "desvioNoLance": 31,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be2 Bg7 7. O-O O-O 8. Re1 Nc6 9. Nb3 a6 10. Bf1 b5 11. Bg5 h6 12. Bh4 g5 13. Bg3 Bg4 14. f3 Be6 15. Bf2 d5 16. Nc5",
+   "avaliacao": "∞",
+   "comentario": "16.Nc5!? é uma ideia interessante. No fim da linha, a posição fica pouco clara.",
+   "dicas": {
+    "16. Nc5": "O cavalo vai para c5."
+   }
+  },
+  {
+   "id": "c04-a",
+   "nota": "a",
+   "rotulo": "(a)",
+   "coluna": 4,
+   "linhaBase": "c04",
+   "desvioNoLance": 19,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be2 Bg7 7. O-O O-O 8. Kh1 Nc6 9. Nb3 a6 10. a4 Be6 11. f4 Na5",
+   "avaliacao": "=",
+   "comentario": "No fim da linha, a posição fica igual.",
+   "dicas": {
+    "10. a4": "Avança o peão para a4."
+   }
+  },
+  {
+   "id": "c04-a-1",
+   "nota": "a",
+   "rotulo": "(a) 1",
+   "coluna": 4,
+   "linhaBase": "c04-a",
+   "desvioNoLance": 22,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be2 Bg7 7. O-O O-O 8. Kh1 Nc6 9. Nb3 a6 10. a4 Be6 11. f4 Bxb3 12. cxb3 Qb6",
+   "avaliacao": "=",
+   "foraDoTreino": true,
+   "comentario": "12...Qb6 também está bem. No fim da linha, a posição fica igual.",
+   "dicas": {
+    "11... Bxb3": "Captura o cavalo de b3."
+   }
+  },
+  {
+   "id": "c05-a",
+   "nota": "a",
+   "rotulo": "(a)",
+   "coluna": 5,
+   "linhaBase": "c05",
+   "desvioNoLance": 21,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be2 Bg7 7. O-O O-O 8. Bg5 Nc6 9. Nb3 a6 10. a4 Be6 11. Qd2 Rc8",
+   "avaliacao": "=",
+   "comentario": "No fim da linha, a posição fica igual.",
+   "dicas": {
+    "11. Qd2": "A dama vai para d2."
+   }
+  },
+  {
+   "id": "c05-b",
+   "nota": "b",
+   "rotulo": "(b)",
+   "coluna": 5,
+   "linhaBase": "c05",
+   "desvioNoLance": 25,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be2 Bg7 7. O-O O-O 8. Bg5 Nc6 9. Nb3 a6 10. a4 Be6 11. Kh1 Rc8 12. f4 Na5 13. f5 Bxb3 14. cxb3 Qb6 15. Bg4",
+   "avaliacao": "∞",
+   "comentario": "No fim da linha, a posição fica pouco clara.",
+   "dicas": {
+    "13. f5": "Avança o peão para f5 e ataca o bispo de e6."
+   }
+  },
+  {
+   "id": "c05-b-1",
+   "nota": "b",
+   "rotulo": "(b) 1",
+   "coluna": 5,
+   "linhaBase": "c05-b",
+   "desvioNoLance": 28,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be2 Bg7 7. O-O O-O 8. Bg5 Nc6 9. Nb3 a6 10. a4 Be6 11. Kh1 Rc8 12. f4 Na5 13. f5 Bxb3 14. cxb3 Rxc3 15. Bxf6 Rxb3 16. Bxg7 Kxg7 17. Bc4 Rb4 18. Bd5 Qb6 19. Qd2 Qd4",
+   "avaliacao": null,
+   "referencia": "Kasimdzhanov–Kramnik, Wijk aan Zee 1999, 0–1",
+   "foraDoTreino": true,
+   "comentario": "14...Rxc3!? é uma ideia interessante. O curso anota 15.Bxf6?!. O curso segue a partida citada, que terminou com vitória das pretas.",
+   "dicas": {
+    "14... Rxc3": "Captura o cavalo de c3."
+   }
+  },
+  {
+   "id": "c05-b-1-a",
+   "nota": "b",
+   "rotulo": "(b) 1a",
+   "coluna": 5,
+   "linhaBase": "c05-b-1",
+   "desvioNoLance": 29,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be2 Bg7 7. O-O O-O 8. Bg5 Nc6 9. Nb3 a6 10. a4 Be6 11. Kh1 Rc8 12. f4 Na5 13. f5 Bxb3 14. cxb3 Rxc3 15. bxc3 Nxe4 16. Bh4 Nxc3 17. Qd3 Nxe2 18. Rae1",
+   "avaliacao": "∞",
+   "foraDoTreino": true,
+   "comentario": "O curso anota 18.Rae1!. No fim da linha, a posição fica pouco clara.",
+   "dicas": {
+    "15. bxc3": "Retoma em c3."
+   }
+  },
+  {
+   "id": "c05-c",
+   "nota": "c",
+   "rotulo": "(c)",
+   "coluna": 5,
+   "linhaBase": "c05",
+   "desvioNoLance": 29,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be2 Bg7 7. O-O O-O 8. Bg5 Nc6 9. Nb3 a6 10. a4 Be6 11. Kh1 Rc8 12. f4 Na5 13. Nxa5 Qxa5 14. Bd3 Rfe8 15. f5 Bc4",
+   "avaliacao": "=",
+   "comentario": "No fim da linha, a posição fica igual.",
+   "dicas": {
+    "15. f5": "Avança o peão para f5 e ataca o bispo de e6."
+   }
+  },
+  {
+   "id": "c06-a",
+   "nota": "a",
+   "rotulo": "(a)",
+   "coluna": 6,
+   "linhaBase": "c06",
+   "desvioNoLance": 12,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. f4 Bg7 7. e5 Nh5",
+   "avaliacao": "∞",
+   "foraDoTreino": true,
+   "comentario": "6...Bg7 é jogável, mas mais arriscado. No fim da linha, a posição fica pouco clara.",
+   "dicas": {
+    "6... Bg7": "Permite 7.e5."
+   }
+  },
+  {
+   "id": "c06-a-1",
+   "nota": "a",
+   "rotulo": "(a) 1",
+   "coluna": 6,
+   "linhaBase": "c06-a",
+   "desvioNoLance": 14,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. f4 Bg7 7. e5 Nfd7 8. e6",
+   "avaliacao": "±",
+   "foraDoTreino": true,
+   "comentario": "7...Nfd7? é um erro. No fim da linha, as brancas ficam melhor.",
+   "dicas": {
+    "7... Nfd7": "O cavalo vai para d7."
+   }
+  },
+  {
+   "id": "c06-b",
+   "nota": "b",
+   "rotulo": "(b)",
+   "coluna": 6,
+   "linhaBase": "c06",
+   "desvioNoLance": 15,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. f4 Nc6 7. Nxc6 bxc6 8. Bd3 Bg7",
+   "avaliacao": "=",
+   "comentario": "No fim da linha, a posição fica igual.",
+   "dicas": {
+    "8. Bd3": "O bispo vai para d3."
+   }
+  },
+  {
+   "id": "c06-c",
+   "nota": "c",
+   "rotulo": "(c)",
+   "coluna": 6,
+   "linhaBase": "c06",
+   "desvioNoLance": 16,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. f4 Nc6 7. Nxc6 bxc6 8. e5 dxe5 9. Qxd8+ Kxd8 10. fxe5",
+   "avaliacao": "⩲",
+   "foraDoTreino": true,
+   "comentario": "8...dxe5?! é duvidoso. No fim da linha, as brancas ficam um pouco melhor.",
+   "dicas": {
+    "8... dxe5": "Pega o peão."
+   }
+  },
+  {
+   "id": "c06-d",
+   "nota": "d",
+   "rotulo": "(d)",
+   "coluna": 6,
+   "linhaBase": "c06",
+   "desvioNoLance": 17,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. f4 Nc6 7. Nxc6 bxc6 8. e5 Nd7 9. Qf3 dxe5 10. Qxc6 Rb8",
+   "avaliacao": "=",
+   "comentario": "No fim da linha, a posição fica igual.",
+   "dicas": {
+    "9. Qf3": "Ataca o peão de c6."
+   }
+  },
+  {
+   "id": "c06-d-1",
+   "nota": "d",
+   "rotulo": "(d) 1",
+   "coluna": 6,
+   "linhaBase": "c06-d",
+   "desvioNoLance": 18,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. f4 Nc6 7. Nxc6 bxc6 8. e5 Nd7 9. Qf3 Bg7 10. Qxc6 Rb8",
+   "avaliacao": "comp.",
+   "foraDoTreino": true,
+   "comentario": "9...Bg7!? é uma ideia interessante. No fim da linha, as pretas têm compensação pelo material.",
+   "dicas": {
+    "9... Bg7": "O bispo vai para g7."
+   }
+  },
+  {
+   "id": "c06-d-1-a",
+   "nota": "d",
+   "rotulo": "(d) 1a",
+   "coluna": 6,
+   "linhaBase": "c06-d-1",
+   "desvioNoLance": 19,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. f4 Nc6 7. Nxc6 bxc6 8. e5 Nd7 9. Qf3 Bg7 10. exd6 O-O 11. Qxc6 Rb8",
+   "avaliacao": "⩱",
+   "foraDoTreino": true,
+   "comentario": "No fim da linha, as pretas ficam um pouco melhor.",
+   "dicas": {
+    "10. exd6": "Captura o peão de d6."
+   }
+  },
+  {
+   "id": "c06-e",
+   "nota": "e",
+   "rotulo": "(e)",
+   "coluna": 6,
+   "linhaBase": "c06",
+   "desvioNoLance": 19,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. f4 Nc6 7. Nxc6 bxc6 8. e5 Nd7 9. exd6 exd6 10. Qd4 Nf6",
+   "avaliacao": "=",
+   "comentario": "No fim da linha, a posição fica igual.",
+   "dicas": {
+    "10. Qd4": "A dama vai para d4."
+   }
+  },
+  {
+   "id": "c06-f",
+   "nota": "f",
+   "rotulo": "(f)",
+   "coluna": 6,
+   "linhaBase": "c06",
+   "desvioNoLance": 25,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. f4 Nc6 7. Nxc6 bxc6 8. e5 Nd7 9. exd6 exd6 10. Be3 Be7 11. Qd2 O-O 12. O-O-O d5 13. g4 Re8",
+   "avaliacao": "⩱",
+   "comentario": "No fim da linha, as pretas ficam um pouco melhor.",
+   "dicas": {
+    "13. g4": "Avança o peão para g4."
+   }
+  },
+  {
+   "id": "c06-f-1",
+   "nota": "f",
+   "rotulo": "(f) 1",
+   "coluna": 6,
+   "linhaBase": "c06-f",
+   "desvioNoLance": 26,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. f4 Nc6 7. Nxc6 bxc6 8. e5 Nd7 9. exd6 exd6 10. Be3 Be7 11. Qd2 O-O 12. O-O-O d5 13. g4 Qa5",
+   "avaliacao": "=",
+   "foraDoTreino": true,
+   "comentario": "No fim da linha, a posição fica igual.",
+   "dicas": {
+    "13... Qa5": "A dama vai para a5."
+   }
+  },
+  {
+   "id": "c07-a",
+   "nota": "a",
+   "rotulo": "(a)",
+   "coluna": 7,
+   "linhaBase": "c07",
+   "desvioNoLance": 15,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. f4 Nc6 7. Nf3 Bg7 8. e5 Nh5 9. exd6 exd6",
+   "avaliacao": "⩱",
+   "comentario": "8...Nh5: as pretas têm outros lances possíveis. No fim da linha, as pretas ficam um pouco melhor.",
+   "dicas": {
+    "8. e5": "Avança o peão para e5 e ataca o cavalo de f6."
+   }
+  },
+  {
+   "id": "c07-a-1",
+   "nota": "a",
+   "rotulo": "(a) 1",
+   "coluna": 7,
+   "linhaBase": "c07-a",
+   "desvioNoLance": 18,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. f4 Nc6 7. Nf3 Bg7 8. e5 Nh5 9. exd6 O-O 10. dxe7 Qxe7+ 11. Qe2 Qc5 12. Bd2 Bg4",
+   "avaliacao": "∓",
+   "foraDoTreino": true,
+   "comentario": "9...O-O!? é uma ideia interessante. No fim da linha, as pretas ficam melhor.",
+   "dicas": {
+    "9... O-O": "Roque pequeno."
+   }
+  },
+  {
+   "id": "c07-a-1-a",
+   "nota": "a",
+   "rotulo": "(a) 1a",
+   "coluna": 7,
+   "linhaBase": "c07-a-1",
+   "desvioNoLance": 21,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. f4 Nc6 7. Nf3 Bg7 8. e5 Nh5 9. exd6 O-O 10. dxe7 Qxe7+ 11. Be2 Re8",
+   "avaliacao": "−+",
+   "foraDoTreino": true,
+   "comentario": "No fim da linha, as pretas ganham.",
+   "dicas": {
+    "11. Be2": "O bispo vai para e2."
+   }
+  },
+  {
+   "id": "c07-a-1-b",
+   "nota": "a",
+   "rotulo": "(a) 1b",
+   "coluna": 7,
+   "linhaBase": "c07-a-1",
+   "desvioNoLance": 24,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. f4 Nc6 7. Nf3 Bg7 8. e5 Nh5 9. exd6 O-O 10. dxe7 Qxe7+ 11. Qe2 Qc5 12. Bd2 Bxc3",
+   "avaliacao": "−+",
+   "foraDoTreino": true,
+   "comentario": "12...Bxc3 também é possível. No fim da linha, as pretas ganham.",
+   "dicas": {
+    "12... Bxc3": "Captura o cavalo de c3, oferece a troca dos bispos e ataca o peão de b2."
+   }
+  },
+  {
+   "id": "c07-b",
+   "nota": "b",
+   "rotulo": "(b)",
+   "coluna": 7,
+   "linhaBase": "c07",
+   "desvioNoLance": 18,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. f4 Nc6 7. Nf3 Bg7 8. Bd3 O-O 9. O-O b5 10. Nxb5 Qb6+ 11. Kh1 Nxe4 12. Nxa7 Nc5 13. Nxc8 Rfxc8 14. Be2",
+   "avaliacao": "∓",
+   "foraDoTreino": true,
+   "comentario": "9...b5!? é possível, mas mais arriscado. O curso anota 10.Nxb5!?. No fim da linha, as pretas ficam melhor.",
+   "dicas": {
+    "9... b5": "Avança o peão para b5."
+   }
+  },
+  {
+   "id": "c07-b-1",
+   "nota": "b",
+   "rotulo": "(b) 1",
+   "coluna": 7,
+   "linhaBase": "c07-b",
+   "desvioNoLance": 19,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. f4 Nc6 7. Nf3 Bg7 8. Bd3 O-O 9. O-O b5 10. Qe1 b4 11. Nd5 Bb7 12. f5 Nxd5 13. exd5 Ne5 14. fxg6 fxg6",
+   "avaliacao": null,
+   "referencia": "Hector–Smirin, Antwerp 1994, 0–1",
+   "foraDoTreino": true,
+   "comentario": "O curso segue a partida citada, que terminou com vitória das pretas.",
+   "dicas": {
+    "10. Qe1": "A dama vai para e1."
+   }
+  },
+  {
+   "id": "c07-b-2",
+   "nota": "b",
+   "rotulo": "(b) 2",
+   "coluna": 7,
+   "linhaBase": "c07-b",
+   "desvioNoLance": 19,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. f4 Nc6 7. Nf3 Bg7 8. Bd3 O-O 9. O-O b5 10. Bxb5 Qb6+ 11. Kh1 Nxe4",
+   "avaliacao": "∓",
+   "foraDoTreino": true,
+   "comentario": "No fim da linha, as pretas ficam melhor.",
+   "dicas": {
+    "10. Bxb5": "Captura o peão de b5 e ataca o cavalo de c6."
+   }
+  },
+  {
+   "id": "c08-a",
+   "nota": "a",
+   "rotulo": "(a)",
+   "coluna": 8,
+   "linhaBase": "c08",
+   "desvioNoLance": 18,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. f4 Nc6 7. Be2 Bg7 8. Be3 O-O 9. Nb3 Be6",
+   "avaliacao": null,
+   "foraDoTreino": true,
+   "comentario": "9...Be6, seguido de Rc8.",
+   "dicas": {
+    "9... Be6": "O bispo vai para e6."
+   }
+  },
+  {
+   "id": "c09-a",
+   "nota": "a",
+   "rotulo": "(a)",
+   "coluna": 9,
+   "linhaBase": "c09",
+   "desvioNoLance": 18,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. f4 Nc6 7. Be3 Bg7 8. Be2 O-O 9. O-O Bd7",
+   "avaliacao": "=",
+   "foraDoTreino": true,
+   "comentario": "No fim da linha, a posição fica igual.",
+   "dicas": {
+    "9... Bd7": "O bispo vai para d7."
+   }
+  },
+  {
+   "id": "c10-a",
+   "nota": "a",
+   "rotulo": "(a)",
+   "coluna": 10,
+   "linhaBase": "c10",
+   "desvioNoLance": 12,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. g3 Bg7 7. Bg2 O-O 8. O-O Nc6 9. Nxc6 bxc6 10. e5 dxe5 11. Qxd8 Rxd8 12. Bxc6 Rb8",
+   "avaliacao": "∞",
+   "foraDoTreino": true,
+   "comentario": "6...Bg7 é possível, mas o autor sugere 6...Nc6. No fim da linha, a posição fica pouco clara.",
+   "dicas": {
+    "6... Bg7": "O bispo na grande diagonal."
+   }
+  },
+  {
+   "id": "c10-a-1",
+   "nota": "a",
+   "rotulo": "(a) 1",
+   "coluna": 10,
+   "linhaBase": "c10-a",
+   "desvioNoLance": 14,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. g3 Bg7 7. Bg2 Nc6 8. Nxc6 bxc6 9. e5",
+   "avaliacao": "⩲",
+   "foraDoTreino": true,
+   "comentario": "7...Nc6?! é duvidoso. No fim da linha, as brancas ficam um pouco melhor.",
+   "dicas": {
+    "7... Nc6": "O cavalo vai para c6 e oferece a troca dos cavalos."
+   }
+  },
+  {
+   "id": "c10-b",
+   "nota": "b",
+   "rotulo": "(b)",
+   "coluna": 10,
+   "linhaBase": "c10",
+   "desvioNoLance": 13,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. g3 Nc6 7. Be3 Ng4 8. Bg5 Qb6",
+   "avaliacao": "−+",
+   "comentario": "7.Be3?! é duvidoso. O curso anota 8.Bg5?. No fim da linha, as pretas ganham.",
+   "dicas": {
+    "7. Be3": "O bispo vai para e3."
+   }
+  },
+  {
+   "id": "c10-c",
+   "nota": "c",
+   "rotulo": "(c)",
+   "coluna": 10,
+   "linhaBase": "c10",
+   "desvioNoLance": 14,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. g3 Nc6 7. Nde2 Bg7",
+   "avaliacao": null,
+   "foraDoTreino": true,
+   "comentario": "7...Bg7 também é possível.",
+   "dicas": {
+    "7... Bg7": "O bispo na grande diagonal."
+   }
+  },
+  {
+   "id": "c10-d",
+   "nota": "d",
+   "rotulo": "(d)",
+   "coluna": 10,
+   "linhaBase": "c10",
+   "desvioNoLance": 16,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. g3 Nc6 7. Nde2 b6 8. Bg2 Ba6",
+   "avaliacao": null,
+   "foraDoTreino": true,
+   "comentario": "8...Ba6 é uma alternativa, que o curso não aborda.",
+   "dicas": {
+    "8... Ba6": "O bispo vai para a6."
+   }
+  },
+  {
+   "id": "c10-e",
+   "nota": "e",
+   "rotulo": "(e)",
+   "coluna": 10,
+   "linhaBase": "c10",
+   "desvioNoLance": 27,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. g3 Nc6 7. Nde2 b6 8. Bg2 Bb7 9. O-O Bg7 10. Nd5 O-O 11. Bg5 e6 12. Nxf6+ Bxf6 13. Bxf6 Qxf6 14. Qxd6 Qxb2",
+   "avaliacao": "∓",
+   "comentario": "14.Qxd6?! é duvidoso. No fim da linha, as pretas ficam melhor.",
+   "dicas": {
+    "14. Qxd6": "Captura o peão de d6."
+   }
+  },
+  {
+   "id": "c10-f",
+   "nota": "f",
+   "rotulo": "(f)",
+   "coluna": 10,
+   "linhaBase": "c10",
+   "desvioNoLance": 28,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. g3 Nc6 7. Nde2 b6 8. Bg2 Bb7 9. O-O Bg7 10. Nd5 O-O 11. Bg5 e6 12. Nxf6+ Bxf6 13. Bxf6 Qxf6 14. c3 Rfd8",
+   "avaliacao": "=",
+   "foraDoTreino": true,
+   "comentario": "No fim da linha, a posição fica igual.",
+   "dicas": {
+    "14... Rfd8": "A torre vai para d8 e defende o peão de d6."
+   }
+  },
+  {
+   "id": "c11-a",
+   "nota": "a",
+   "rotulo": "(a)",
+   "coluna": 11,
+   "linhaBase": "c11",
+   "desvioNoLance": 15,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. g3 Nc6 7. Nxc6 bxc6 8. e5 dxe5 9. Qxd8+ Kxd8 10. Bg2 Bb7 11. Bd2 Kc7 12. O-O-O Nd7",
+   "avaliacao": "comp.",
+   "referencia": "Karklins–Atalik, Philadelphia 2000, 0–1",
+   "comentario": "8.e5 é um possível sacrifício de peão das brancas. No fim da linha, as brancas têm compensação pelo material.",
+   "dicas": {
+    "8. e5": "Avança o peão para e5 e ataca o cavalo de f6."
+   }
+  },
+  {
+   "id": "c11-a-1",
+   "nota": "a",
+   "rotulo": "(a) 1",
+   "coluna": 11,
+   "linhaBase": "c11-a",
+   "desvioNoLance": 20,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. g3 Nc6 7. Nxc6 bxc6 8. e5 dxe5 9. Qxd8+ Kxd8 10. Bg2 Kc7",
+   "avaliacao": "=",
+   "foraDoTreino": true,
+   "comentario": "No fim da linha, a posição fica igual.",
+   "dicas": {
+    "10... Kc7": "O rei vai para c7 e defende o peão de c6."
+   }
+  },
+  {
+   "id": "c12-a",
+   "nota": "a",
+   "rotulo": "(a)",
+   "coluna": 12,
+   "linhaBase": "c12",
+   "desvioNoLance": 19,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. g3 Nc6 7. Bg2 Nxd4 8. Qxd4 Bg7 9. O-O O-O 10. Qb4 Qc7 11. Re1 a5 12. Qb5 Bd7",
+   "avaliacao": "=",
+   "referencia": "Wang Hao–Le Tuan Minh, Hanoi 2018, ½–½",
+   "comentario": "No fim da linha, a posição fica igual.",
+   "dicas": {
+    "10. Qb4": "A dama vai para b4."
+   }
+  },
+  {
+   "id": "c12-b",
+   "nota": "b",
+   "rotulo": "(b)",
+   "coluna": 12,
+   "linhaBase": "c12",
+   "desvioNoLance": 22,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. g3 Nc6 7. Bg2 Nxd4 8. Qxd4 Bg7 9. O-O O-O 10. Qd3 Be6 11. Nd5 Nxd5 12. exd5 Bf5",
+   "avaliacao": "=",
+   "foraDoTreino": true,
+   "comentario": "No fim da linha, a posição fica igual.",
+   "dicas": {
+    "11... Nxd5": "Captura o cavalo de d5."
+   }
+  },
+  {
+   "id": "c12-c",
+   "nota": "c",
+   "rotulo": "(c)",
+   "coluna": 12,
+   "linhaBase": "c12",
+   "desvioNoLance": 25,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. g3 Nc6 7. Bg2 Nxd4 8. Qxd4 Bg7 9. O-O O-O 10. Qd3 Be6 11. Nd5 Rc8 12. c3 Ng4 13. f4 Bxd5 14. exd5 Qb6+ 15. Kh1 Nf2+",
+   "avaliacao": "−+",
+   "comentario": "13.f4? é um erro. No fim da linha, as pretas ganham.",
+   "dicas": {
+    "13. f4": "Avança o peão para f4."
+   }
+  },
+  {
+   "id": "c13-a",
+   "nota": "a",
+   "rotulo": "(a)",
+   "coluna": 13,
+   "linhaBase": "c13",
+   "desvioNoLance": 23,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. g3 Nc6 7. Nb3 Bg7 8. Bg2 O-O 9. O-O Bg4 10. f3 Be6 11. Kh1 b5 12. Nxb5 Bc4",
+   "avaliacao": "∓",
+   "comentario": "12.Nxb5? é um erro. No fim da linha, as pretas ficam melhor.",
+   "dicas": {
+    "12. Nxb5": "Captura o peão de b5."
+   }
+  },
+  {
+   "id": "c14-a",
+   "nota": "a",
+   "rotulo": "(a)",
+   "coluna": 14,
+   "linhaBase": "c14",
+   "desvioNoLance": 11,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. f3 Bg7 7. Be3",
+   "avaliacao": null,
+   "comentario": "7.Be3 transpõe para o Ataque Iugoslavo.",
+   "dicas": {
+    "6. f3": "Avança o peão para f3."
+   }
+  },
+  {
+   "id": "c14-b",
+   "nota": "b",
+   "rotulo": "(b)",
+   "coluna": 14,
+   "linhaBase": "c14",
+   "desvioNoLance": 11,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Bb5+ Nbd7 7. Be3 a6",
+   "avaliacao": "=",
+   "comentario": "No fim da linha, a posição fica igual.",
+   "dicas": {
+    "6. Bb5+": "O bispo vai para b5 e dá xeque."
+   }
+  },
+  {
+   "id": "c14-b-1",
+   "nota": "b",
+   "rotulo": "(b) 1",
+   "coluna": 14,
+   "linhaBase": "c14-b",
+   "desvioNoLance": 12,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Bb5+ Bd7",
+   "avaliacao": "=",
+   "foraDoTreino": true,
+   "comentario": "No fim da linha, a posição fica igual.",
+   "dicas": {
+    "6... Bd7": "O bispo vai para d7 e oferece a troca dos bispos."
+   }
+  },
+  {
+   "id": "c14-c",
+   "nota": "c",
+   "rotulo": "(c)",
+   "coluna": 14,
+   "linhaBase": "c14",
+   "desvioNoLance": 11,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Bd3 Nc6",
+   "avaliacao": "=",
+   "comentario": "No fim da linha, a posição fica igual.",
+   "dicas": {
+    "6. Bd3": "O bispo vai para d3."
+   }
+  },
+  {
+   "id": "c14-d",
+   "nota": "d",
+   "rotulo": "(d)",
+   "coluna": 14,
+   "linhaBase": "c14",
+   "desvioNoLance": 17,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be3 Bg7 7. Be2 O-O 8. Qd2 Nc6 9. O-O Bd7",
+   "avaliacao": "=",
+   "comentario": "No fim da linha, a posição fica igual.",
+   "dicas": {
+    "9. O-O": "Roque pequeno."
+   }
+  },
+  {
+   "id": "c14-d-1",
+   "nota": "d",
+   "rotulo": "(d) 1",
+   "coluna": 14,
+   "linhaBase": "c14-d",
+   "desvioNoLance": 18,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be3 Bg7 7. Be2 O-O 8. Qd2 Nc6 9. O-O d5",
+   "avaliacao": "=",
+   "foraDoTreino": true,
+   "comentario": "No fim da linha, a posição fica igual.",
+   "dicas": {
+    "9... d5": "Libera o jogo no centro."
+   }
+  },
+  {
+   "id": "c14-e",
+   "nota": "e",
+   "rotulo": "(e)",
+   "coluna": 14,
+   "linhaBase": "c14",
+   "desvioNoLance": 18,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be3 Bg7 7. Be2 O-O 8. Qd2 Nc6 9. O-O-O Bd7 10. h4 h5 11. f3",
+   "avaliacao": "⩲",
+   "foraDoTreino": true,
+   "comentario": "No fim da linha, as brancas ficam um pouco melhor.",
+   "dicas": {
+    "9... Bd7": "O bispo vai para d7."
+   }
+  },
+  {
+   "id": "c14-f",
+   "nota": "f",
+   "rotulo": "(f)",
+   "coluna": 14,
+   "linhaBase": "c14",
+   "desvioNoLance": 18,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be3 Bg7 7. Be2 O-O 8. Qd2 Nc6 9. O-O-O d5",
+   "avaliacao": null,
+   "foraDoTreino": true,
+   "comentario": "9...d5 é uma alternativa, que o curso não aborda.",
+   "dicas": {
+    "9... d5": "Avança o peão para d5."
+   }
+  },
+  {
+   "id": "c14-g",
+   "nota": "g",
+   "rotulo": "(g)",
+   "coluna": 14,
+   "linhaBase": "c14",
+   "desvioNoLance": 22,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be3 Bg7 7. Be2 O-O 8. Qd2 Nc6 9. O-O-O Ng4 10. Bxg4 Bxg4 11. f3 Bd7 12. h4",
+   "avaliacao": "⩲",
+   "foraDoTreino": true,
+   "comentario": "No fim da linha, as brancas ficam um pouco melhor.",
+   "dicas": {
+    "11... Bd7": "O bispo vai para d7."
+   }
+  },
+  {
+   "id": "c14-h",
+   "nota": "h",
+   "rotulo": "(h)",
+   "coluna": 14,
+   "linhaBase": "c14",
+   "desvioNoLance": 23,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be3 Bg7 7. Be2 O-O 8. Qd2 Nc6 9. O-O-O Ng4 10. Bxg4 Bxg4 11. f3 Be6 12. Nxc6 bxc6 13. Bh6 Qa5 14. Bxg7 Kxg7 15. a3 Rab8 16. Ne2 Qe5",
+   "avaliacao": null,
+   "referencia": "Glek–Smirin, Pula 1997, ½–½",
+   "comentario": "O curso segue a partida citada, que terminou empatada.",
+   "dicas": {
+    "12. Nxc6": "Captura o cavalo de c6 e ataca a dama de d8."
+   }
+  },
+  {
+   "id": "c14-i",
+   "nota": "i",
+   "rotulo": "(i)",
+   "coluna": 14,
+   "linhaBase": "c14",
+   "desvioNoLance": 23,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be3 Bg7 7. Be2 O-O 8. Qd2 Nc6 9. O-O-O Ng4 10. Bxg4 Bxg4 11. f3 Be6 12. h4 Qa5 13. h5 Bxa2",
+   "avaliacao": "⩱",
+   "comentario": "O curso anota 13.h5?!. No fim da linha, as pretas ficam um pouco melhor.",
+   "dicas": {
+    "12. h4": "Avança o peão para h4."
+   }
+  },
+  {
+   "id": "c15-a",
+   "nota": "a",
+   "rotulo": "(a)",
+   "coluna": 15,
+   "linhaBase": "c15",
+   "desvioNoLance": 13,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Bc4 Bg7 7. h3 O-O 8. Be3 Nc6 9. Bb3 Na5 10. O-O b6 11. Qd3 Bb7 12. Bg5 Nxb3 13. axb3 a6",
+   "avaliacao": "=",
+   "referencia": "Polgar–Topalov, Novgorod 1996, 0–1",
+   "comentario": "O curso anota 9...Na5!?. No fim da linha, a posição fica igual.",
+   "dicas": {
+    "7. h3": "Avança o peão para h3."
+   }
+  },
+  {
+   "id": "c15-a-1",
+   "nota": "a",
+   "rotulo": "(a) 1",
+   "coluna": 15,
+   "linhaBase": "c15-a",
+   "desvioNoLance": 18,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Bc4 Bg7 7. h3 O-O 8. Be3 Nc6 9. Bb3 Bd7",
+   "avaliacao": "=",
+   "foraDoTreino": true,
+   "comentario": "No fim da linha, a posição fica igual.",
+   "dicas": {
+    "9... Bd7": "O bispo vai para d7."
+   }
+  },
+  {
+   "id": "c15-b",
+   "nota": "b",
+   "rotulo": "(b)",
+   "coluna": 15,
+   "linhaBase": "c15",
+   "desvioNoLance": 17,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Bc4 Bg7 7. O-O O-O 8. Re1 Nc6 9. h3 Nxd4 10. Qxd4 Bd7",
+   "avaliacao": "=",
+   "comentario": "10...Bd7, seguido de Bc6. No fim da linha, a posição fica igual.",
+   "dicas": {
+    "9. h3": "Avança o peão para h3."
+   }
+  },
+  {
+   "id": "c15-c",
+   "nota": "c",
+   "rotulo": "(c)",
+   "coluna": 15,
+   "linhaBase": "c15",
+   "desvioNoLance": 18,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Bc4 Bg7 7. O-O O-O 8. Re1 Nc6 9. Bb3 Na5",
+   "avaliacao": null,
+   "foraDoTreino": true,
+   "comentario": "O curso mostra esta linha sem avaliação.",
+   "dicas": {
+    "9... Na5": "O cavalo vai para a5."
+   }
+  },
+  {
+   "id": "c16-a",
+   "nota": "a",
+   "rotulo": "(a)",
+   "coluna": 16,
+   "linhaBase": "c16",
+   "desvioNoLance": 13,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Bg5 Bg7 7. Qd2 Nc6 8. Nb3 O-O 9. O-O-O Be6",
+   "avaliacao": "=",
+   "comentario": "No fim da linha, a posição fica igual.",
+   "dicas": {
+    "7. Qd2": "A dama vai para d2."
+   }
+  },
+  {
+   "id": "c16-b",
+   "nota": "b",
+   "rotulo": "(b)",
+   "coluna": 16,
+   "linhaBase": "c16",
+   "desvioNoLance": 13,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Bg5 Bg7 7. Be2",
+   "avaliacao": null,
+   "comentario": "7.Be2 normalmente transpõe para linhas da Variante Clássica.",
+   "dicas": {
+    "7. Be2": "O bispo vai para e2."
+   }
+  },
+  {
+   "id": "c16-c",
+   "nota": "c",
+   "rotulo": "(c)",
+   "coluna": 16,
+   "linhaBase": "c16",
+   "desvioNoLance": 14,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Bg5 Bg7 7. Bb5+ Bd7",
+   "avaliacao": "=",
+   "foraDoTreino": true,
+   "comentario": "7...Bd7 também é possível. No fim da linha, a posição fica igual.",
+   "dicas": {
+    "7... Bd7": "O bispo vai para d7 e oferece a troca dos bispos."
+   }
+  },
+  {
+   "id": "c16-d",
+   "nota": "d",
+   "rotulo": "(d)",
+   "coluna": 16,
+   "linhaBase": "c16",
+   "desvioNoLance": 19,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Bg5 Bg7 7. Bb5+ Nbd7 8. Qe2 O-O 9. O-O-O a6 10. Bc4 Re8",
+   "avaliacao": "=",
+   "comentario": "10...Re8, planejando b5. No fim da linha, a posição fica igual.",
+   "dicas": {
+    "10. Bc4": "O bispo vai para c4."
+   }
+  },
+  {
+   "id": "c16-e",
+   "nota": "e",
+   "rotulo": "(e)",
+   "coluna": 16,
+   "linhaBase": "c16",
+   "desvioNoLance": 22,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Bg5 Bg7 7. Bb5+ Nbd7 8. Qe2 O-O 9. O-O-O a6 10. Bxd7 Bxd7 11. f4 Bg4 12. Nf3",
+   "avaliacao": "=",
+   "foraDoTreino": true,
+   "comentario": "No fim da linha, a posição fica igual.",
+   "dicas": {
+    "11... Bg4": "O bispo vai para g4 e ataca a dama de e2."
+   }
+  },
+  {
+   "id": "c16-f",
+   "nota": "f",
+   "rotulo": "(f)",
+   "coluna": 16,
+   "linhaBase": "c16",
+   "desvioNoLance": 25,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Bg5 Bg7 7. Bb5+ Nbd7 8. Qe2 O-O 9. O-O-O a6 10. Bxd7 Bxd7 11. f4 Rc8 12. e5 Rxc3 13. exf6 exf6",
+   "avaliacao": "−+",
+   "comentario": "No fim da linha, as pretas ganham.",
+   "dicas": {
+    "13. exf6": "Captura o cavalo de f6 e ataca o bispo de g7."
+   }
+  },
+  {
+   "id": "c16-g",
+   "nota": "g",
+   "rotulo": "(g)",
+   "coluna": 16,
+   "linhaBase": "c16",
+   "desvioNoLance": 27,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Bg5 Bg7 7. Bb5+ Nbd7 8. Qe2 O-O 9. O-O-O a6 10. Bxd7 Bxd7 11. f4 Rc8 12. e5 Rxc3 13. bxc3 Nd5 14. exd6 Qa5",
+   "avaliacao": "−+",
+   "comentario": "No fim da linha, as pretas ganham.",
+   "dicas": {
+    "14. exd6": "Captura o peão de d6."
+   }
+  },
+  {
+   "id": "c16-h",
+   "nota": "h",
+   "rotulo": "(h)",
+   "coluna": 16,
+   "linhaBase": "c16",
+   "desvioNoLance": 34,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Bg5 Bg7 7. Bb5+ Nbd7 8. Qe2 O-O 9. O-O-O a6 10. Bxd7 Bxd7 11. f4 Rc8 12. e5 Rxc3 13. bxc3 Nd5 14. Qf3 Qa5 15. Nb3 Qa3+ 16. Kb1 Nb6 17. Rd4 dxe5",
+   "avaliacao": null,
+   "referencia": "Ivanchuk–Gashimov, Moscow 2009, 0–1",
+   "foraDoTreino": true,
+   "comentario": "17...dxe5? é um erro. O curso segue a partida citada, que terminou com vitória das pretas.",
+   "dicas": {
+    "17... dxe5": "Captura o peão de e5 e ataca a torre de d4."
+   }
+  },
+  {
+   "id": "c17-a",
+   "nota": "a",
+   "rotulo": "(a)",
+   "coluna": 17,
+   "linhaBase": "c17",
+   "desvioNoLance": 13,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. h3 Bg7 7. g4 Nc6 8. Be3 O-O 9. Bg2 Nxd4 10. Bxd4 Be6 11. O-O Qa5",
+   "avaliacao": "=",
+   "referencia": "Pichot–Iermito, Buenos Aires 2016, ½–½",
+   "comentario": "No fim da linha, a posição fica igual.",
+   "dicas": {
+    "7. g4": "Avança o peão para g4."
+   }
+  },
+  {
+   "id": "c17-b",
+   "nota": "b",
+   "rotulo": "(b)",
+   "coluna": 17,
+   "linhaBase": "c17",
+   "desvioNoLance": 13,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. h3 Bg7 7. Bc4",
+   "avaliacao": null,
+   "comentario": "7.Bc4: veja 6.Bc4.",
+   "dicas": {
+    "7. Bc4": "O bispo vai para c4."
+   }
+  },
+  {
+   "id": "c17-c",
+   "nota": "c",
+   "rotulo": "(c)",
+   "coluna": 17,
+   "linhaBase": "c17",
+   "desvioNoLance": 17,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. h3 Bg7 7. Be3 O-O 8. Bc4 Nc6 9. Bb3",
+   "avaliacao": null,
+   "comentario": "9.Bb3 foi visto em 6.Bc4.",
+   "dicas": {
+    "9. Bb3": "O bispo vai para b3."
+   }
+  },
+  {
+   "id": "c17-d",
+   "nota": "d",
+   "rotulo": "(d)",
+   "coluna": 17,
+   "linhaBase": "c17",
+   "desvioNoLance": 18,
+   "lances": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. h3 Bg7 7. Be3 O-O 8. Bc4 Nc6 9. Qd2 Bd7 10. O-O-O Rc8 11. Bb3 Na5",
+   "avaliacao": "=",
+   "foraDoTreino": true,
+   "comentario": "No fim da linha, a posição fica igual.",
+   "dicas": {
+    "9... Bd7": "O bispo vai para d7."
+   }
+  }
+ ]
+}
