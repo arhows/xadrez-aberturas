@@ -7,6 +7,7 @@
 import { createReadStream, mkdirSync, writeFileSync } from 'node:fs'
 import { createInterface } from 'node:readline'
 import { Chess } from 'chess.js'
+import { ABERTURAS as CONFIGURACOES, nomeDaVariante as nomeEmPortugues } from './aberturas.mjs'
 
 const ARQUIVO = process.argv[2]
 if (!ARQUIVO) throw new Error('Informe o caminho do lichess_db_puzzle.csv')
@@ -26,6 +27,8 @@ const RESERVATORIO = 1000
 const GRANDE_DIAGONAL_A1 = ['a1', 'b2', 'c3', 'd4', 'e5', 'f6', 'g7', 'h8']
 const GRANDE_DIAGONAL_H1 = ['h1', 'g2', 'f3', 'e4', 'd5', 'c6', 'b7', 'a8']
 const DIAGONAL_H2_B8 = ['h2', 'g3', 'f4', 'e5', 'd6', 'c7', 'b8']
+const DIAGONAL_A2_G8 = ['a2', 'b3', 'c4', 'd5', 'e6', 'f7', 'g8']
+const DIAGONAL_A7_G1 = ['a7', 'b6', 'c5', 'd4', 'e3', 'f2', 'g1']
 const coluna = (casa) => casa[0]
 
 /** Um bispo do lado anda pela diagonal capturando ou dando xeque, ou uma peça sai da frente dele nela (descoberto). */
@@ -180,6 +183,122 @@ const L = {
 /** Vários temas num conjunto só (aberturas com poucos problemas). */
 const juntos = (nome, lista, texto) => ({ nome, texto, teste: (ctx) => lista.some((t) => t.teste(ctx)) })
 
+// ---------------------------------------------------------------- temas de 1.e4 e5 e da Índia do Rei
+const xequeOuCaptura = (l) => !!l.captured || l.san.includes('+')
+const colunaE = (l) => ['r', 'q'].includes(l.piece) && coluna(l.from) === 'e' && coluna(l.to) === 'e' && xequeOuCaptura(l)
+const E = {
+  f7: {
+    nome: 'Golpes em f7 (Bxf7+, Nxf7)',
+    texto: 'O f7 é a casa mais fraca das pretas no começo da partida: só o rei a defende. O bispo de c4 e o cavalo que salta para g5 ou e5 miram nela, e um sacrifício em f7 tira o rei do roque ou ganha a dama.',
+    teste: (ctx) => algum(ctx, capturaEm('f7')),
+  },
+  f2: {
+    nome: 'Golpes em f2 (…Bxf2+, …Nxf2)',
+    texto: 'O f2 é a casa fraca das brancas: só o rei a defende. O bispo de c5 e o cavalo que salta para g4 ou e4 miram nela, e um sacrifício em f2 desloca o rei ou ganha a dama.',
+    teste: (ctx) => algum(ctx, capturaEm('f2')),
+  },
+  g5: {
+    nome: 'O salto Ng5',
+    texto: 'Com o bispo em c4, o cavalo salta para g5 e ataca f7 (às vezes h7) duas vezes. Se as pretas se descuidam, Nxf7 garfeia dama e torre ou abre o rei.',
+    teste: (ctx) => algum(ctx, (l) => l.piece === 'n' && l.to === 'g5'),
+  },
+  g4: {
+    nome: 'O salto …Ng4',
+    texto: 'O cavalo de f6 salta para g4 e, junto com o bispo de c5 ou a dama, ataca f2 e h2. Se o bispo branco for a g5 cedo, …Ng4 também ameaça trocá-lo ou ganhar tempo.',
+    teste: (ctx) => algum(ctx, (l) => l.piece === 'n' && l.to === 'g4'),
+  },
+  bispoA2: {
+    nome: 'O bispo na diagonal a2–g8',
+    texto: 'O bispo branco de c4 ou b3 aponta para f7 e g8, onde vai ficar o rei preto. Quando a diagonal se abre, ou uma peça sai da frente dele, vem o xeque descoberto ou o ganho de material.',
+    teste: (ctx) => bispoNaDiagonal(ctx, DIAGONAL_A2_G8),
+  },
+  bispoA7: {
+    nome: 'O bispo na diagonal a7–g1',
+    texto: 'O bispo preto de c5 ou b6 aponta para f2 e g1, onde fica o rei branco. Quando a diagonal se abre, vêm o xeque descoberto e os golpes em f2.',
+    teste: (ctx) => bispoNaDiagonal(ctx, DIAGONAL_A7_G1),
+  },
+  centroBrancas: {
+    nome: 'Os avanços d4–d5 e e4–e5',
+    texto: 'Com o centro c3–d4, os peões brancos avançam com ganho de tempo: d5 expulsa o cavalo de c6, e5 expulsa o de f6 e abre as linhas contra o rei preto, às vezes com garfo de peão.',
+    teste: (ctx) => chave(ctx, (l) => l.piece === 'p' && ['d5', 'e5'].includes(l.to)),
+  },
+  rupturaD5Pretas: {
+    nome: 'A ruptura …d5',
+    texto: 'O lance libertador das pretas em 1.e4 e5: …d5 abre o centro, ataca o bispo de c4 e e4 e, muitas vezes, chega com um golpe tático.',
+    teste: (ctx) => chave(ctx, (l) => l.piece === 'p' && (l.to === 'd5' || l.from === 'd5')),
+  },
+  cravadaG5: {
+    nome: 'A cravada Bg5',
+    texto: 'O bispo em g5 crava o cavalo de f6 contra a dama. Depois de Nd5 ou da troca em f6, o roque preto perde o defensor e os peões se desfazem.',
+    teste: (ctx) => algum(ctx, (l) => l.piece === 'b' && (l.to === 'g5' || l.to === 'f6' || l.to === 'h4') && (l.to !== 'h4' || !!l.captured || l.san.includes('+'))),
+  },
+  cravadaG4: {
+    nome: 'A cravada …Bg4',
+    texto: 'O bispo em g4 crava o cavalo de f3 contra a dama. Com …Nd4 ou …Bxf3, a estrutura do roque branco se desfaz e o peão de e5 fica livre.',
+    teste: (ctx) => algum(ctx, (l) => l.piece === 'b' && (l.to === 'g4' || l.to === 'f3' || l.to === 'h5') && (l.to === 'g4' || !!l.captured)),
+  },
+  trocaC6: {
+    nome: 'A troca em c6 e o peão de e5',
+    texto: 'O bispo de b5 pressiona o cavalo de c6, defensor de e5. Bxc6 seguido de Nxe5 ganha um peão, ou a cravada no c6 (com o rei em e8) prende o cavalo.',
+    teste: (ctx) => algum(ctx, (l) => l.piece === 'b' && l.to === 'c6' && !!l.captured),
+  },
+  arcaDeNoe: {
+    nome: 'A Arca de Noé: …b5 e …c4 prendem o bispo',
+    texto: 'A armadilha clássica da Ruy López: o bispo branco que recuou para b3 é preso pelos peões pretos com …a6, …b5 e …c4 (ou …c5–c4), e cai.',
+    teste: (ctx) => ctx.temas.has('trappedPiece') && algum(ctx, (l) => l.piece === 'p' && ['a4', 'c4', 'a5', 'c5', 'b5'].includes(l.to)),
+  },
+  cavaloD4: {
+    nome: 'O salto …Nd4',
+    texto: 'O cavalo preto salta para d4 e ataca o bispo de b5, c2 e o cavalo de f3. Se as brancas trocam, a coluna e ou a diagonal do bispo de c5 se abre.',
+    teste: (ctx) => algum(ctx, (l) => l.piece === 'n' && l.to === 'd4'),
+  },
+  e4Pretas: {
+    nome: 'Golpes em e4 (…Nxe4)',
+    texto: 'O peão de e4 é o alvo das pretas: quando ele perde o defensor (o cavalo de c3 cravado, a torre fora da coluna e), …Nxe4 ganha material ou abre o rei branco.',
+    teste: (ctx) => chave(ctx, capturaEm('e4')),
+  },
+  ataqueRoquePretas: {
+    nome: 'O ataque ao roque: …Qh4, …Bxh2+ e …Qh3',
+    texto: 'Com o bispo em d6 e a dama chegando a h4 ou h3, as pretas atacam o roque branco: sacrifícios em h2 e g3 e a torre entrando pela terceira fileira.',
+    teste: (ctx) => algum(ctx, (l) => (l.piece === 'q' && coluna(l.to) === 'h' && xequeOuCaptura(l)) || (['h2', 'g2', 'g3', 'h3'].includes(l.to) && !!l.captured && l.piece !== 'p')),
+  },
+  colunaEBrancas: {
+    nome: 'A coluna e: cravadas e xeques',
+    texto: 'Com o centro aberto, a coluna e liga a torre ou a dama ao rei adversário: cravadas, xeques descobertos e golpes contra a peça que bloqueia a coluna.',
+    teste: (ctx) => algum(ctx, colunaE) || (ctx.temas.has('pin') && chave(ctx, (l) => coluna(l.to) === 'e' && ['r', 'q'].includes(l.piece))),
+  },
+  cavaloE5: {
+    nome: 'O cavalo de e5 (Nxf7, Nc6, Ng6)',
+    texto: 'Quando o cavalo branco chega a e5, ele ameaça f7, c6, d7 e g6. Com a coluna e semiaberta, os saltos dele costumam vir com descoberto da torre ou da dama.',
+    teste: (ctx) => algum(ctx, (l) => l.piece === 'n' && l.from === 'e5' && xequeOuCaptura(l)),
+  },
+  avancoF4: {
+    nome: 'O ataque com …f5–f4',
+    texto: 'O plano típico da Índia do Rei: o peão f avança para f5 e f4 (às vezes até f3) e abre caminho para as peças pretas contra o roque branco.',
+    teste: (ctx) => algum(ctx, (l) => l.piece === 'p' && (['f5', 'f4', 'f3'].includes(l.to) || ['f5', 'f4', 'f3'].includes(l.from))),
+  },
+  cavaloF4: {
+    nome: 'O cavalo em f4 e em h3',
+    texto: 'O cavalo preto chega a f4 (por h5 ou por e6) e ataca g2, h3, e2 e d3; dali muitas vezes sacrifica em g2 ou h3 contra o roque.',
+    teste: (ctx) => algum(ctx, (l) => l.piece === 'n' && ['f4', 'h3', 'g2'].includes(l.to)),
+  },
+  roqueBrancoKID: {
+    nome: 'O ataque ao roque: …Qh4, …Bxh3 e …Rf6',
+    texto: 'Com o peão em f4 ou f5, as peças pretas atacam o roque branco: a dama em h4, o bispo se sacrificando em h3, a torre pela sexta fileira.',
+    teste: (ctx) => algum(ctx, (l) => (l.piece === 'q' && coluna(l.to) === 'h' && xequeOuCaptura(l)) || (['h3', 'g2', 'h2'].includes(l.to) && !!l.captured)),
+  },
+  alaDaDamaBrancas: {
+    nome: 'O ataque na ala da dama: c4–c5 e b4–b5',
+    texto: 'Enquanto as pretas atacam o rei, as brancas avançam na ala da dama: c5 e b5 abrem a coluna c e as diagonais contra c7 e d6.',
+    teste: (ctx) => algum(ctx, (l) => l.piece === 'p' && ['b5', 'c5', 'c6', 'c7', 'b6'].includes(l.to)),
+  },
+  e5Brancas: {
+    nome: 'O avanço e4–e5',
+    texto: 'O avanço e5 ataca o cavalo de f6 e abre a diagonal do bispo de g7 para as brancas fecharem ou para golpes na coluna e.',
+    teste: (ctx) => chave(ctx, (l) => l.piece === 'p' && (l.to === 'e5' || l.from === 'e5')),
+  },
+}
+
 // ---------------------------------------------------------------- aberturas
 const tags = (...lista) => lista.map((t) => `Sicilian_Defense_${t}`)
 const ABERTURAS = [
@@ -188,7 +307,7 @@ const ABERTURAS = [
     nome: 'Siciliana Dragão',
     livro: 'Temas da Siciliana Dragão, golpes típicos',
     descricao: 'da Siciliana Dragão (1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 g6)',
-    etiquetas: tags('Dragon_Variation'),
+    subetiquetas: tags('Dragon_Variation'),
     temas: {
       pretas: [T.qualidadeC3, T.bispoG7, T.colunaC, T.golpesE4],
       brancas: [T.colunaH, T.cavaloD5],
@@ -199,7 +318,7 @@ const ABERTURAS = [
     nome: 'Siciliana Aberta',
     livro: 'Temas da Siciliana Aberta, golpes típicos',
     descricao: 'da Siciliana Aberta (1.e4 c5 2.Nf3 e 3.d4 cxd4 4.Nxd4: Najdorf, Taimanov, Kan, Scheveningen, Sveshnikov, Clássica, Dragão Acelerado…)',
-    etiquetas: tags(
+    subetiquetas: tags(
       'Open', 'Najdorf_Variation', 'Taimanov_Variation', 'Kan_Variation', 'Lowenthal_Variation', 'Lasker-Pelikan_Variation',
       'Classical_Variation', 'Scheveningen_Variation', 'Kalashnikov_Variation', 'Richter-Rauzer_Variation', 'Sozin_Attack', 'Sozin',
       'Pin_Variation', 'Paulsen-Basman_Defense', 'Accelerated_Dragon', 'Hyperaccelerated_Dragon', 'Boleslavsky_Variation', 'Venice_Attack', 'Kveinis_Variation',
@@ -214,7 +333,7 @@ const ABERTURAS = [
     nome: 'Siciliana Fechada',
     livro: 'Temas da Siciliana Fechada, golpes típicos',
     descricao: 'da Siciliana Fechada (1.e4 c5 2.Nc3, com g3 e Bg2 ou com f4, o Ataque Grand Prix)',
-    etiquetas: tags('Closed', 'Grand_Prix_Attack'),
+    subetiquetas: tags('Closed', 'Grand_Prix_Attack'),
     temas: {
       brancas: [T.avancoF5, T.bispoG2, T.cavaloD5, T.colunaH],
       pretas: [T.bispoG7, T.cavaloD4, T.rupturaD5],
@@ -225,7 +344,7 @@ const ABERTURAS = [
     nome: 'Siciliana dos Quatro Cavalos',
     livro: 'Temas da Siciliana dos Quatro Cavalos, golpes típicos',
     descricao: 'da Siciliana dos Quatro Cavalos (1.e4 c5 2.Nf3 e6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 Nc6)',
-    etiquetas: tags('Four_Knights_Variation'),
+    subetiquetas: tags('Four_Knights_Variation'),
     temas: {
       // A variante quase não aparece no lichess com os filtros de qualidade: os temas vão juntos, um conjunto por lado.
       brancas: [
@@ -243,7 +362,7 @@ const ABERTURAS = [
     nome: 'Sistema Londres',
     livro: 'Temas do Sistema Londres, golpes típicos',
     descricao: 'do Sistema Londres (1.d4 com Bf4, contra ...d5 ou ...Nf6)',
-    etiquetas: ['London_System', 'London_System_with_Bd3', 'London_System_with_Be2'],
+    familias: ['London_System', 'London_System_with_Bd3', 'London_System_with_Be2'],
     subetiquetas: [
       'Queens_Pawn_Game_London_System',
       'Queens_Pawn_Game_Accelerated_London_System',
@@ -257,21 +376,83 @@ const ABERTURAS = [
   },
 ]
 
-/** A abertura do problema: Siciliana pela 2ª etiqueta; o Londres pela 1ª (família) ou pela 2ª. */
+// Abertas depois (2026-12-09): cada uma com semente própria; `config` = chave em aberturas.mjs (nomes das variantes).
+ABERTURAS.push(
+  {
+    id: 'italiana-temas',
+    config: 'italiana',
+    semente: 20261210,
+    nome: 'Italiana',
+    livro: 'Temas da Italiana, golpes típicos',
+    descricao: 'do Jogo Italiano (1.e4 e5 2.Nf3 Nc6 3.Bc4), incluindo a Defesa dos Dois Cavalos,',
+    familias: ['Italian_Game'],
+    temas: {
+      brancas: [E.f7, E.g5, E.bispoA2, E.centroBrancas, E.cravadaG5],
+      pretas: [E.f2, E.g4, E.bispoA7, E.rupturaD5Pretas, E.cravadaG4],
+    },
+  },
+  {
+    id: 'ruy-lopez-temas',
+    config: 'ruy-lopez',
+    semente: 20261211,
+    nome: 'Ruy López',
+    livro: 'Temas da Ruy López, golpes típicos',
+    descricao: 'da Ruy López (1.e4 e5 2.Nf3 Nc6 3.Bb5)',
+    familias: ['Ruy_Lopez'],
+    temas: {
+      brancas: [E.trocaC6, T.cavaloD5, E.f7, E.bispoA2, E.colunaEBrancas],
+      pretas: [E.arcaDeNoe, E.cavaloD4, E.e4Pretas, E.ataqueRoquePretas, E.cravadaG4],
+    },
+  },
+  {
+    id: 'petrov-temas',
+    config: 'petrov',
+    semente: 20261212,
+    nome: 'Petrov',
+    livro: 'Temas da Petrov, golpes típicos',
+    descricao: 'da Defesa Petrov (1.e4 e5 2.Nf3 Nf6), incluindo o Gambito Stafford,',
+    familias: ['Russian_Game', 'Petrovs_Defense'],
+    temas: {
+      pretas: [E.colunaEBrancas, E.f2, E.e4Pretas, E.bispoA7, E.cravadaG4],
+      brancas: [E.colunaEBrancas, E.f7, E.cavaloE5, E.cravadaG5, E.bispoA2],
+    },
+  },
+  {
+    id: 'india-do-rei-temas',
+    config: 'india-do-rei',
+    semente: 20261213,
+    nome: 'Índia do Rei',
+    livro: 'Temas da Índia do Rei, golpes típicos',
+    descricao: 'da Defesa Índia do Rei (1.d4 Nf6 2.c4 g6)',
+    familias: ['Kings_Indian_Defense'],
+    temas: {
+      pretas: [E.avancoF4, T.bispoG7, E.cavaloF4, E.roqueBrancoKID, E.e4Pretas],
+      brancas: [E.alaDaDamaBrancas, T.cavaloD5, E.e5Brancas, T.colunaH],
+    },
+  },
+)
+
+/** A abertura do problema: pela família (1ª etiqueta do lichess) ou pela variante (2ª). */
 function aberturaDe(etiquetas) {
   const [familia, sub] = etiquetas.split(' ')
-  return ABERTURAS.find((a) => (a.subetiquetas ? a.etiquetas.includes(familia) || a.subetiquetas.includes(sub) : a.etiquetas.includes(sub)))
+  return ABERTURAS.find((a) => a.familias?.includes(familia) || a.subetiquetas?.includes(sub))
 }
 
 // PRNG com semente (mulberry32), para a amostra ser reproduzível.
-let semente = 20261209
-const aleatorio = () => {
-  semente |= 0
-  semente = (semente + 0x6d2b79f5) | 0
-  let t = Math.imul(semente ^ (semente >>> 15), 1 | semente)
-  t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t
-  return ((t ^ (t >>> 14)) >>> 0) / 4294967296
+const gerador = (inicial) => {
+  let semente = inicial
+  return () => {
+    semente |= 0
+    semente = (semente + 0x6d2b79f5) | 0
+    let t = Math.imul(semente ^ (semente >>> 15), 1 | semente)
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296
+  }
 }
+// As 5 primeiras aberturas (publicadas em 2026-12-09) dividem um gerador; as que vieram depois têm
+// `semente` própria, para não mudar a amostra (e a numeração do progresso) das que já existiam.
+const aleatorioComum = gerador(20261209)
+for (const a of ABERTURAS) a.aleatorio = a.semente ? gerador(a.semente) : aleatorioComum
 
 // Um reservatório por abertura × lado × tema × faixa.
 const reservatorios = new Map()
@@ -322,7 +503,7 @@ for await (const linha of linhas) {
   const item = { id, fen, sans: todos.map((l) => l.san), rating: r, lance: Number(fen.split(' ')[5]) + (lado === 'pretas' ? 0 : 1), variante: etiquetas.split(' ')[1] ?? etiquetas.split(' ')[0] }
   if (res.lista.length < RESERVATORIO) res.lista.push(item)
   else {
-    const j = Math.floor(aleatorio() * res.vistos)
+    const j = Math.floor(abertura.aleatorio() * res.vistos)
     if (j < RESERVATORIO) res.lista[j] = item
   }
 }
@@ -358,7 +539,8 @@ const NOMES_DAS_VARIANTES = {
   Indian_Defense_London_System: 'Londres contra ...Nf6',
   Indian_Defense_Accelerated_London_System: 'Londres acelerado contra ...Nf6',
 }
-const nomeDaVariante = (v, abertura) => NOMES_DAS_VARIANTES[v] ?? abertura.nome
+const nomeDaVariante = (v, abertura) =>
+  abertura.config ? nomeEmPortugues(CONFIGURACOES[abertura.config], v) : (NOMES_DAS_VARIANTES[v] ?? abertura.nome)
 
 mkdirSync('data/taticas', { recursive: true })
 for (const abertura of ABERTURAS) {
@@ -377,7 +559,7 @@ for (const abertura of ABERTURAS) {
       for (const [f, faixa] of FAIXAS.entries()) {
         const candidatos = reservatorios.get(chaveDe(abertura, lado, i, f))?.lista ?? []
         for (let k = candidatos.length - 1; k > 0; k--) {
-          const j = Math.floor(aleatorio() * (k + 1))
+          const j = Math.floor(abertura.aleatorio() * (k + 1))
           ;[candidatos[k], candidatos[j]] = [candidatos[j], candidatos[k]]
         }
         for (const p of candidatos.slice(0, POR_FAIXA).sort((a, b) => a.rating - b.rating)) {

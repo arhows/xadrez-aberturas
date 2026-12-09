@@ -53,6 +53,10 @@ export const AUTORES_DOS_LIVROS: Record<string, string> = {
   'siciliana-temas-fechada': 'Temas da Siciliana Fechada',
   'siciliana-temas-quatro-cavalos': 'Temas dos Quatro Cavalos',
   'londres-temas': 'Temas do Londres',
+  'italiana-temas': 'Temas da Italiana',
+  'ruy-lopez-temas': 'Temas da Ruy López',
+  'petrov-temas': 'Temas da Petrov',
+  'india-do-rei-temas': 'Temas da Índia do Rei',
 }
 
 /** Explicação curta de cada tema, mostrada antes dos problemas. */
