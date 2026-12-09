@@ -241,9 +241,9 @@ async function principal() {
   writeFileSync(CACHE, JSON.stringify(cache))
 
   const FASES = [
-    { chave: 'abertura', arquivo: '1-abertura', nome: 'Partidas do curso: abertura (até o lance 15)' },
-    { chave: 'meio-jogo', arquivo: '2-meio-jogo', nome: 'Partidas do curso: meio-jogo' },
-    { chave: 'finais', arquivo: '3-finais', nome: 'Partidas do curso: finais' },
+    { chave: 'abertura', arquivo: '1-abertura', nome: 'Extra, das partidas do curso: abertura (até o lance 15)' },
+    { chave: 'meio-jogo', arquivo: '2-meio-jogo', nome: 'Extra, das partidas do curso: meio-jogo' },
+    { chave: 'finais', arquivo: '3-finais', nome: 'Extra, das partidas do curso: finais' },
   ]
   for (const f of FASES) {
     const lista = problemas.filter((p) => p._fase === f.chave).sort((a, b) => a._dif - b._dif)

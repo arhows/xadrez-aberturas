@@ -22,6 +22,9 @@ for (const conjunto of obterConjuntos()) {
   if (livro) livro.conjuntos.push(conjunto)
   else livros.push({ autor, titulo: titulo.join(', '), conjuntos: [conjunto] })
 }
+// Os problemas tirados das partidas de um curso (tema "<abertura>-curso") são poucos: ficam depois dos do lichess.
+const doCurso = (c: ConjuntoExercicios) => (c.tema?.endsWith('-curso') ? 1 : 0)
+for (const livro of livros) livro.conjuntos.sort((a, b) => doCurso(a) - doCurso(b))
 
 function contagem(conjuntos: ConjuntoExercicios[]) {
   const estados = conjuntos.flatMap((c) => Object.values(progresso.exercicios[c.id] ?? {}))
