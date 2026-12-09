@@ -5,6 +5,7 @@ import { useVolta } from '../lib/volta'
 import { estudosVisiveis, lerPgnDoEstudo, novoIdDeEstudo, revisoesDeEstudo, separar, type EstudoPartida, type LadoDoEstudo } from '../lib/estudoPartidas'
 import { progresso } from '../lib/progresso'
 import modelosSiciliana from '../../data/estudos/siciliana-pretas.json'
+import partidasDoCurso from '../../data/estudos/curso-dragao.json'
 
 /** Estudo de partidas: a lista, a revisão dos lances errados e as formas de pôr uma partida nova. */
 
@@ -17,20 +18,38 @@ const revisoes = computed(() => revisoesDeEstudo(progresso.cartoesEstudos, progr
 const NOME_DO_LADO: Record<LadoDoEstudo, string> = { w: 'brancas', b: 'pretas', ambos: 'os dois lados' }
 const lancesCheios = (e: EstudoPartida) => Math.ceil(separar(e.lances).length / 2)
 
-// ---------- Partidas modelo ----------
+// ---------- Partidas modelo e partidas do curso ----------
 type Modelo = (typeof modelosSiciliana)[number]
-const tituloDoModelo = (m: Modelo) => `${m.brancas} × ${m.pretas}, ${m.evento}`
-/** O estudo já criado a partir do modelo (mesmos lances, adivinhando as pretas). */
-const estudoDoModelo = (m: Modelo) => estudos.value.find((e) => e.lances === m.lances && !e.fen && e.lado === 'b')
+type PartidaDoCurso = (typeof partidasDoCurso)[number]
+type Pronta = Modelo | PartidaDoCurso
+const tituloDoModelo = (m: Pronta) => `${m.brancas} × ${m.pretas}, ${m.evento}${'resultado' in m ? ` ${m.ano}` : ''}`
+/** O estudo já criado a partir da partida pronta (mesmos lances, adivinhando as pretas). */
+const estudoDoModelo = (m: Pronta) => estudos.value.find((e) => e.lances === m.lances && !e.fen && e.lado === 'b')
 const faltam = computed(() => modelosSiciliana.filter((m) => !estudoDoModelo(m)))
 
-function criarDoModelo(m: Modelo): string {
+/** Partidas citadas no curso da Siciliana Dragão, por capítulo, na ordem do curso. */
+const capitulosDoCurso = (() => {
+  const grupos = new Map<string, { nome: string; partidas: PartidaDoCurso[] }>()
+  for (const p of partidasDoCurso) {
+    const grupo = grupos.get(p.capitulo) ?? { nome: p.capituloNome, partidas: [] }
+    grupo.partidas.push(p)
+    grupos.set(p.capitulo, grupo)
+  }
+  return [...grupos.entries()].map(([id, g]) => ({ id, ...g }))
+})()
+const faltamNoCapitulo = (partidas: PartidaDoCurso[]) => partidas.filter((p) => !estudoDoModelo(p))
+function estudarTodasDoCapitulo(partidas: PartidaDoCurso[]) {
+  for (const p of faltamNoCapitulo(partidas)) criarDoModelo(p)
+}
+const lancesDe = (m: Pronta) => Math.ceil(m.lances.split(' ').length / 2)
+
+function criarDoModelo(m: Pronta): string {
   const agora = new Date().toISOString()
   const id = novoIdDeEstudo()
   progresso.estudos[id] = { id, nome: tituloDoModelo(m), lances: m.lances, lado: 'b', criado: agora, atualizado: agora }
   return id
 }
-function estudarModelo(m: Modelo) {
+function estudarModelo(m: Pronta) {
   const id = estudoDoModelo(m)?.id ?? criarDoModelo(m)
   void router.push({ name: 'estudo-partida', params: { id } })
 }
@@ -143,7 +162,7 @@ function salvarPgn() {
         <li v-for="m in modelosSiciliana" :key="m.id">
           <div>
             <strong class="titulo-item">{{ m.brancas }} × {{ m.pretas }}, {{ m.evento }}</strong>
-            <span class="suave">{{ m.variante }} · {{ Math.ceil(m.lances.split(' ').length / 2) }} lances</span>
+            <span class="suave">{{ m.variante }} · {{ lancesDe(m) }} lances</span>
           </div>
           <button type="button" class="botao" @click="estudarModelo(m)">{{ estudoDoModelo(m) ? 'Abrir' : 'Estudar' }}</button>
         </li>
@@ -151,6 +170,32 @@ function salvarPgn() {
       <div v-if="faltam.length > 1" class="acoes">
         <button type="button" class="botao fantasma" @click="estudarTodas">Pôr todas na minha lista</button>
       </div>
+    </section>
+
+    <section class="cartao nova">
+      <strong>Partidas do curso: Siciliana Dragão</strong>
+      <span class="suave">
+        As {{ partidasDoCurso.length }} partidas citadas no curso, por capítulo: vitórias das pretas e empates. "Estudar" põe a
+        partida na sua lista para adivinhar os lances das pretas.
+      </span>
+      <details v-for="c in capitulosDoCurso" :key="c.id" class="capitulo">
+        <summary>
+          <span>{{ c.nome }}</span>
+          <span class="suave">{{ c.partidas.length }} partidas</span>
+        </summary>
+        <ul class="lista modelos">
+          <li v-for="p in c.partidas" :key="p.id">
+            <div>
+              <strong class="titulo-item">{{ p.brancas }} × {{ p.pretas }}, {{ p.evento }} {{ p.ano }}</strong>
+              <span class="suave">{{ p.variante }} · {{ p.resultado }} · {{ lancesDe(p) }} lances</span>
+            </div>
+            <button type="button" class="botao" @click="estudarModelo(p)">{{ estudoDoModelo(p) ? 'Abrir' : 'Estudar' }}</button>
+          </li>
+        </ul>
+        <div v-if="faltamNoCapitulo(c.partidas).length > 1" class="acoes">
+          <button type="button" class="botao fantasma" @click="estudarTodasDoCapitulo(c.partidas)">Pôr as deste capítulo na minha lista</button>
+        </div>
+      </details>
     </section>
 
     <ul v-if="estudos.length" class="lista">
@@ -244,5 +289,20 @@ h1 {
 }
 .lista li + li {
   border-top: 1px solid var(--borda);
+}
+.capitulo {
+  display: grid;
+  gap: var(--espaco-2);
+}
+.capitulo summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  min-height: var(--alvo-toque);
+  cursor: pointer;
+}
+.capitulo .acoes {
+  margin-top: var(--espaco-2);
 }
 </style>
