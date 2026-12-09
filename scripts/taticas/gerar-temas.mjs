@@ -292,6 +292,26 @@ const E = {
     texto: 'Enquanto as pretas atacam o rei, as brancas avançam na ala da dama: c5 e b5 abrem a coluna c e as diagonais contra c7 e d6.',
     teste: (ctx) => algum(ctx, (l) => l.piece === 'p' && ['b5', 'c5', 'c6', 'c7', 'b6'].includes(l.to)),
   },
+  cavaloD5: {
+    nome: 'O salto Nd5',
+    texto: 'O cavalo branco salta para d5, a casa central que as pretas não controlam com peões: ataca c7, e7, f6 e b6, troca o defensor do roque ou abre a coluna e quando é capturado.',
+    teste: (ctx) => chave(ctx, (l) => l.piece === 'n' && l.to === 'd5'),
+  },
+  saltosEscocesa: {
+    nome: 'Os saltos do cavalo de d4 (Nb5, Nf5, Nxc6)',
+    texto: 'Na Escocesa o cavalo branco fica em d4 cedo. Dali ele salta para b5 (contra c7), para f5 (contra g7 e a dama em e7) ou troca em c6 para o peão ir a e5.',
+    teste: (ctx) => algum(ctx, (l) => l.piece === 'n' && l.from === 'd4' && (['b5', 'f5'].includes(l.to) || (l.to === 'c6' && !!l.captured))),
+  },
+  e5Escocesa: {
+    nome: 'O avanço e4–e5',
+    texto: 'Depois de Nxc6 bxc6, o peão branco vai a e5 e expulsa o cavalo de f6, com ganho de tempo; às vezes garfeia duas peças ou abre a coluna e contra o rei preto.',
+    teste: (ctx) => chave(ctx, (l) => l.piece === 'p' && (l.to === 'e5' || l.from === 'e5')),
+  },
+  e4Escocesa: {
+    nome: 'Golpes em e4 (…Nxe4, …Qxe4+)',
+    texto: 'Com o centro aberto, o peão de e4 fica exposto: …Nxe4 ou …Qxe4+ (com o rei branco ainda na coluna e) ganham material ou abrem o rei.',
+    teste: (ctx) => chave(ctx, capturaEm('e4')),
+  },
   e5Brancas: {
     nome: 'O avanço e4–e5',
     texto: 'O avanço e5 ataca o cavalo de f6 e abre a diagonal do bispo de g7 para as brancas fecharem ou para golpes na coluna e.',
@@ -400,7 +420,7 @@ ABERTURAS.push(
     descricao: 'da Ruy López (1.e4 e5 2.Nf3 Nc6 3.Bb5)',
     familias: ['Ruy_Lopez'],
     temas: {
-      brancas: [E.trocaC6, T.cavaloD5, E.f7, E.bispoA2, E.colunaEBrancas],
+      brancas: [E.trocaC6, E.cavaloD5, E.f7, E.bispoA2, E.colunaEBrancas],
       pretas: [E.arcaDeNoe, E.cavaloD4, E.e4Pretas, E.ataqueRoquePretas, E.cravadaG4],
     },
   },
@@ -427,7 +447,33 @@ ABERTURAS.push(
     familias: ['Kings_Indian_Defense'],
     temas: {
       pretas: [E.avancoF4, T.bispoG7, E.cavaloF4, E.roqueBrancoKID, E.e4Pretas],
-      brancas: [E.alaDaDamaBrancas, T.cavaloD5, E.e5Brancas, T.colunaH],
+      brancas: [E.alaDaDamaBrancas, E.cavaloD5, E.e5Brancas, T.colunaH],
+    },
+  },
+  {
+    id: 'escocesa-temas',
+    config: 'escocesa',
+    semente: 20261214,
+    nome: 'Escocesa',
+    livro: 'Temas da Escocesa, golpes típicos',
+    descricao: 'da Abertura Escocesa (1.e4 e5 2.Nf3 Nc6 3.d4), incluindo o Gambito Escocês e o Göring,',
+    familias: ['Scotch_Game'],
+    temas: {
+      brancas: [E.f7, E.saltosEscocesa, E.e5Escocesa, E.colunaEBrancas, E.bispoA2],
+      pretas: [E.f2, E.e4Escocesa, E.bispoA7, T.cravadaC3, E.rupturaD5Pretas],
+    },
+  },
+  {
+    id: 'quatro-cavalos-temas',
+    config: 'quatro-cavalos',
+    semente: 20261215,
+    nome: 'Quatro Cavalos',
+    livro: 'Temas dos Quatro Cavalos, golpes típicos',
+    descricao: 'do Jogo dos Quatro Cavalos (1.e4 e5 2.Nf3 Nc6 3.Nc3 Nf6)',
+    familias: ['Four_Knights_Game'],
+    temas: {
+      brancas: [E.f7, E.cavaloD5, E.cravadaG5, E.trocaC6, E.colunaEBrancas],
+      pretas: [E.f2, E.cavaloD4, T.cravadaC3, E.cravadaG4, E.e4Pretas],
     },
   },
 )

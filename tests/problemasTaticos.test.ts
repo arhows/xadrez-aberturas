@@ -39,7 +39,8 @@ describe('problemas táticos', () => {
     const temas = todos.filter((c) => c.id.includes('-temas'))
     expect(new Set(temas.map((c) => c.tema))).toEqual(
       new Set(['siciliana-temas-dragao', 'siciliana-temas-aberta', 'siciliana-temas-fechada', 'siciliana-temas-quatro-cavalos', 'londres-temas',
-        'italiana-temas', 'ruy-lopez-temas', 'petrov-temas', 'india-do-rei-temas']),
+        'italiana-temas', 'ruy-lopez-temas', 'petrov-temas', 'india-do-rei-temas',
+        'escocesa-temas', 'quatro-cavalos-temas']),
     )
     for (const c of temas) {
       expect(c.explicacao).toBeTruthy()

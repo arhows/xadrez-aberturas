@@ -57,6 +57,8 @@ export const AUTORES_DOS_LIVROS: Record<string, string> = {
   'ruy-lopez-temas': 'Temas da Ruy López',
   'petrov-temas': 'Temas da Petrov',
   'india-do-rei-temas': 'Temas da Índia do Rei',
+  'escocesa-temas': 'Temas da Escocesa',
+  'quatro-cavalos-temas': 'Temas dos Quatro Cavalos',
 }
 
 /** Explicação curta de cada tema, mostrada antes dos problemas. */
