@@ -3,7 +3,7 @@ import { Chess } from 'chess.js'
 import { describe, expect, it } from 'vitest'
 import type { ConjuntoExercicios } from '../src/lib/exercicios'
 import { ORDEM_DOS_TEMAS } from '../src/lib/exercicios'
-import { conferirLanceTatico, EXPLICACOES } from '../src/lib/problemasTaticos'
+import { AUTORES_DOS_LIVROS, conferirLanceTatico, EXPLICACOES } from '../src/lib/problemasTaticos'
 
 const todos: ConjuntoExercicios[] = readdirSync('data/taticas').map((f) => JSON.parse(readFileSync(`data/taticas/${f}`, 'utf-8')))
 const conjuntos = todos.filter((c) => c.id.startsWith('tatica-'))
@@ -33,6 +33,21 @@ describe('problemas táticos', () => {
   it('um conjunto por tema, com explicação', () => {
     expect(conjuntos.map((c) => c.id.replace('tatica-', '')).sort()).toEqual([...ORDEM_DOS_TEMAS].sort())
     for (const c of conjuntos) expect(EXPLICACOES[c.tema!]).toBeTruthy()
+  })
+
+  it('temas das aberturas: explicação própria, título e um lado só por conjunto', () => {
+    const temas = todos.filter((c) => c.id.includes('-temas'))
+    expect(new Set(temas.map((c) => c.tema))).toEqual(
+      new Set(['siciliana-temas-dragao', 'siciliana-temas-aberta', 'siciliana-temas-fechada', 'siciliana-temas-quatro-cavalos', 'londres-temas']),
+    )
+    for (const c of temas) {
+      expect(c.explicacao).toBeTruthy()
+      expect(AUTORES_DOS_LIVROS[c.tema!]).toBeTruthy()
+      expect(c.problemas.length).toBeGreaterThanOrEqual(40)
+      const vez = new Set(c.problemas.map((p) => new Chess(p.fen).move(p.previo!).color))
+      expect(vez.size).toBe(1)
+      expect(c.nome.endsWith(vez.has('w') ? 'pelas pretas' : 'pelas brancas')).toBe(true)
+    }
   })
 
   it('todas as linhas são legais a partir do lance prévio', () => {

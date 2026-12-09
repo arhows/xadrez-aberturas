@@ -47,6 +47,12 @@ export const AUTORES_DOS_LIVROS: Record<string, string> = {
   'londres-curso': 'Sistema Londres',
   'gambito-escoces': 'Gambito Escocês',
   'gambito-escoces-pretas': 'Contra o Gambito Escocês',
+  // Golpes típicos de cada abertura (scripts/taticas/gerar-temas.mjs); a explicação vem no próprio conjunto.
+  'siciliana-temas-dragao': 'Temas da Dragão',
+  'siciliana-temas-aberta': 'Temas da Siciliana Aberta',
+  'siciliana-temas-fechada': 'Temas da Siciliana Fechada',
+  'siciliana-temas-quatro-cavalos': 'Temas dos Quatro Cavalos',
+  'londres-temas': 'Temas do Londres',
 }
 
 /** Explicação curta de cada tema, mostrada antes dos problemas. */

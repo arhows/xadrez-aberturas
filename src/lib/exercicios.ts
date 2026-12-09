@@ -44,6 +44,8 @@ export interface ConjuntoExercicios {
   tipo?: 'mate' | 'tatica'
   /** Tema do lichess (fork, pin…), nos conjuntos táticos. */
   tema?: string
+  /** Explicação própria do conjunto; sem ela, vale a do tema (EXPLICACOES). */
+  explicacao?: string
   problemas: Problema[]
 }
 

@@ -245,7 +245,7 @@ const contagem = computed(() => {
   }
 })
 const indiceNaFaixa = computed(() => daFaixa.value.findIndex((p) => p.n === problema.n) + 1)
-const explicacao = EXPLICACOES[conjunto.tema ?? ''] ?? ''
+const explicacao = conjunto.explicacao ?? EXPLICACOES[conjunto.tema ?? ''] ?? ''
 const autorDoLivro = AUTORES_DOS_LIVROS[conjunto.tema ?? '']
 const mostrarExplicacao = Object.keys(estados.value).length === 0
 
