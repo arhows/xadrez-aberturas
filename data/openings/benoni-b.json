@@ -1,0 +1,632 @@
+{
+ "id": "benoni-b",
+ "nome": "Benoni — Velha Linha Principal",
+ "fonte": "Modern Chess Openings — Benoni Defense, Old Main Line (pp. 655–656), colunas 7–12",
+ "base": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. Nf3 g6 7. e4 Bg7 8. Be2 O-O 9. O-O",
+ "corPadrao": "b",
+ "grupos": [
+  {
+   "id": "a6",
+   "nome": "9...a6 10.a4 Bg4",
+   "colunas": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "re8",
+   "nome": "9...Re8 10.Nd2",
+   "colunas": [
+    9,
+    10,
+    11,
+    12
+   ]
+  }
+ ],
+ "ordem": 655,
+ "linhas": [
+  {
+   "id": "c7",
+   "coluna": 7,
+   "grupo": "a6",
+   "nome": "9...a6 10.a4 Bg4 11.Bf4 Bxf3",
+   "lances": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. Nf3 g6 7. e4 Bg7 8. Be2 O-O 9. O-O a6 10. a4 Bg4 11. Bf4 Bxf3 12. Bxf3 Qe7 13. Re1 Nbd7 14. Qd2 Rfe8 15. a5 h5 16. Be2 Nh7",
+   "avaliacao": "=",
+   "resumo": "A Velha Linha Principal: as brancas desenvolvem as peças de forma clássica e preparam o avanço no centro e na ala do rei, muitas vezes com a manobra Nd2–Nc4. Com 9...a6 e 10...Bg4 as pretas trocam o bispo de casas claras e aliviam a posição apertada. Depois de 11.Bf4 Bxf3 12.Bxf3 Qe7 13.Re1 Nbd7 14.Qd2 Rfe8 15.a5 h5 16.Be2 Nh7 17.Bf1 g5 18.Be3 Qf6 19.f3 h4 o jogo fica igual.",
+   "dicas": {
+    "1. d4": "O peão da dama ocupa o centro.",
+    "1... Nf6": "O cavalo se desenvolve e impede e4.",
+    "2. c4": "O peão ganha espaço e controla d5.",
+    "2... c5": "A Benoni: o peão golpeia d4 de imediato.",
+    "3. d5": "O peão avança e ganha espaço, em vez de trocar em c5.",
+    "3... e6": "O peão ataca d5 para abrir a coluna e.",
+    "4. Nc3": "O cavalo se desenvolve e apoia d5.",
+    "4... exd5": "As pretas trocam em d5.",
+    "5. cxd5": "As brancas recapturam com o peão c: maioria no centro contra maioria preta na ala da dama.",
+    "5... d6": "O peão segura e5 e abre a diagonal do bispo de c8.",
+    "6. Nf3": "O cavalo se desenvolve e controla e5.",
+    "6... g6": "O peão prepara o fianqueto do bispo do rei.",
+    "7. e4": "O peão ocupa o centro e apoia d5.",
+    "7... Bg7": "O bispo vai para a grande diagonal.",
+    "8. Be2": "O desenvolvimento clássico: o bispo sai e o rei se prepara para rocar.",
+    "8... O-O": "O rei preto roca.",
+    "9. O-O": "O rei branco roca.",
+    "9... a6": "O peão tira a casa b5 das peças brancas e prepara ...b5.",
+    "10. a4": "O peão impede ...b5.",
+    "10... Bg4": "O bispo vai trocar-se pelo cavalo de f3, aliviando a posição apertada.",
+    "11. Bf4": "O bispo se desenvolve e pressiona o peão d6.",
+    "11... Bxf3": "As pretas trocam o bispo pelo cavalo.",
+    "12. Bxf3": "O bispo recaptura e ganha a diagonal longa.",
+    "12... Qe7": "A dama protege d6 e pressiona e4.",
+    "13. Re1": "A torre protege o peão e4.",
+    "13... Nbd7": "O cavalo se desenvolve.",
+    "14. Qd2": "A dama liga as torres e apoia o bispo de f4.",
+    "14... Rfe8": "A torre ocupa a coluna e.",
+    "15. a5": "O peão ganha espaço na ala da dama e fixa b6.",
+    "15... h5": "O peão dá espaço ao rei e prepara ...Nh7.",
+    "16. Be2": "O bispo volta para cobrir as casas claras da ala da dama.",
+    "16... Nh7": "O cavalo se reposiciona, liberando a diagonal do bispo de g7 e o peão f."
+   }
+  },
+  {
+   "id": "c8",
+   "coluna": 8,
+   "grupo": "a6",
+   "nome": "11...Re8",
+   "lances": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. Nf3 g6 7. e4 Bg7 8. Be2 O-O 9. O-O a6 10. a4 Bg4 11. Bf4 Re8 12. Nd2 Bxe2 13. Qxe2 Nh5 14. Be3 Nd7 15. g4 Nhf6 16. f3 Nb6",
+   "avaliacao": "⩲",
+   "resumo": "Com 11...Re8 as pretas pressionam e4 antes de trocar o bispo. Depois de 12.Nd2 Bxe2 13.Qxe2 Nh5 14.Be3 Nd7 15.g4 Nhf6 16.f3 Nb6 17.Kh1 Nfd7 18.a5 Nc8 19.Bf2 Ne5 20.Bg3 Na7 21.f4 as brancas ficam um pouco melhor, mas as pretas têm contrachances.",
+   "dicas": {
+    "11... Re8": "A torre pressiona e4 antes de trocar o bispo.",
+    "12. Nd2": "O cavalo sai do cravo e protege e4.",
+    "12... Bxe2": "As pretas trocam os bispos de casas claras.",
+    "13. Qxe2": "A dama recaptura e protege e4.",
+    "13... Nh5": "O cavalo ataca o bispo de f4.",
+    "14. Be3": "O bispo recua e ataca c5.",
+    "14... Nd7": "O cavalo se desenvolve e protege c5.",
+    "15. g4": "O peão expulsa o cavalo de h5.",
+    "15... Nhf6": "O cavalo volta para f6.",
+    "16. f3": "O peão consolida e4.",
+    "16... Nb6": "O cavalo ataca a4 e mira c4."
+   }
+  },
+  {
+   "id": "c9",
+   "coluna": 9,
+   "grupo": "re8",
+   "nome": "9...Re8 10.Nd2 Nbd7 11.a4 Ne5 12.Ra3",
+   "lances": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. Nf3 g6 7. e4 Bg7 8. Be2 O-O 9. O-O Re8 10. Nd2 Nbd7 11. a4 Ne5 12. Ra3 g5 13. Re1 Ng6 14. Bb5 Re7 15. Nf1 a6 16. Bc4 h6",
+   "avaliacao": "=",
+   "resumo": "Com 9...Re8 10.Nd2 Nbd7 as pretas lutam pelas casas da ala do rei e apostam num cavalo forte e centralizado em e5. Para manter o controle de e5 muitas vezes precisam enfraquecer os peões da ala do rei com ...g5, o que dá chances de ataque às brancas. Depois de 11.a4 Ne5 12.Ra3 g5 13.Re1 Ng6 14.Bb5 Re7 15.Nf1 a6 16.Bc4 h6 17.Ng3 Bd7 18.a5 Ng4 19.Be2 N4e5 o jogo fica igual.",
+   "dicas": {
+    "9... Re8": "A torre pressiona o peão e4.",
+    "10. Nd2": "O cavalo protege e4 e se dirige a c4.",
+    "10... Nbd7": "O cavalo vai a caminho de e5.",
+    "11. a4": "O peão impede ...b5 e garante a casa c4 para o cavalo.",
+    "11... Ne5": "O cavalo se instala em e5, uma casa central forte.",
+    "12. Ra3": "A torre se prepara para atuar na terceira fileira.",
+    "12... g5": "O peão controla f4 e segura o cavalo de e5, mas enfraquece a ala do rei.",
+    "13. Re1": "A torre protege o peão e4.",
+    "13... Ng6": "O cavalo vai para g6, de olho em f4.",
+    "14. Bb5": "O bispo ataca a torre de e8.",
+    "14... Re7": "A torre sai do ataque e protege a sétima fileira.",
+    "15. Nf1": "O cavalo vai para g3, de olho em f5 e h5.",
+    "15... a6": "O peão expulsa o bispo.",
+    "16. Bc4": "O bispo recua para c4, olhando f7.",
+    "16... h6": "O peão apoia g5."
+   }
+  },
+  {
+   "id": "c10",
+   "coluna": 10,
+   "grupo": "re8",
+   "nome": "12.Re1",
+   "lances": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. Nf3 g6 7. e4 Bg7 8. Be2 O-O 9. O-O Re8 10. Nd2 Nbd7 11. a4 Ne5 12. Re1 g5 13. Bb5 Re7 14. Nf1 h6 15. Ng3 Ng6 16. Bd2 Ng4",
+   "avaliacao": "⩲",
+   "resumo": "Com 12.Re1 g5 13.Bb5 Re7 14.Nf1 as pretas não têm uma continuação inteiramente satisfatória. Depois de 14...h6 15.Ng3 Ng6 16.Bd2 Ng4 17.h3 N4e5 18.Nh5 Bh8 19.f4 gxf4 20.Nxf4 as brancas têm perspectivas de ataque contra a ala do rei enfraquecida.",
+   "dicas": {
+    "12. Re1": "A torre protege o peão e4.",
+    "12... g5": "O peão controla f4 e segura o cavalo de e5.",
+    "13. Bb5": "O bispo ataca a torre de e8.",
+    "13... Re7": "A torre sai do ataque.",
+    "14. Nf1": "O cavalo vai para g3.",
+    "14... h6": "O peão apoia g5.",
+    "15. Ng3": "O cavalo chega a g3, de olho em f5 e h5.",
+    "15... Ng6": "O cavalo controla f4.",
+    "16. Bd2": "O bispo se desenvolve.",
+    "16... Ng4": "O cavalo salta para g4, de olho em e5 e f2."
+   }
+  },
+  {
+   "id": "c11",
+   "coluna": 11,
+   "grupo": "re8",
+   "nome": "10...a6",
+   "lances": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. Nf3 g6 7. e4 Bg7 8. Be2 O-O 9. O-O Re8 10. Nd2 a6 11. a4 Nbd7 12. Qc2 h5 13. h3 Qe7 14. Re1 g5 15. Qd1 Ne5 16. Bxh5 g4",
+   "avaliacao": "⩲",
+   "resumo": "Com 10...a6 11.a4 Nbd7 12.Qc2 h5 as pretas tentam o ataque na ala do rei. Depois de 13.h3 Qe7 14.Re1 g5 15.Qd1 Ne5 16.Bxh5 g4 17.hxg4 Bxg4 18.Bxg4 Nfxg4 19.Nf3 Nxf3+ 20.Qxf3 Qh4 21.Bf4 Be5 22.Nd1 as pretas têm só uma compensação parcial pelo peão.",
+   "dicas": {
+    "10... a6": "O peão prepara ...b5.",
+    "11. a4": "O peão impede ...b5.",
+    "11... Nbd7": "O cavalo se desenvolve.",
+    "12. Qc2": "A dama protege o peão e4.",
+    "12... h5": "O peão prepara o ataque na ala do rei.",
+    "13. h3": "O peão impede ...Ng4.",
+    "13... Qe7": "A dama pressiona e4.",
+    "14. Re1": "A torre protege o peão e4.",
+    "14... g5": "O peão avança contra o roque branco.",
+    "15. Qd1": "A dama volta para defender a ala do rei.",
+    "15... Ne5": "O cavalo se instala em e5.",
+    "16. Bxh5": "O bispo toma o peão de h5.",
+    "16... g4": "As pretas entregam mais um peão para abrir linhas contra o rei branco."
+   }
+  },
+  {
+   "id": "c12",
+   "coluna": 12,
+   "grupo": "re8",
+   "nome": "10...Na6",
+   "lances": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. Nf3 g6 7. e4 Bg7 8. Be2 O-O 9. O-O Re8 10. Nd2 Na6 11. f3 Nc7 12. a4 b6 13. Nc4 Ba6 14. Bg5 h6 15. Bh4 Qd7 16. Kh1 Bxc4",
+   "avaliacao": "⩲",
+   "resumo": "Com 10...Na6 e ...Nc7 as pretas se desenvolvem pensando em mobilizar a maioria da ala da dama. Depois de 11.f3 Nc7 12.a4 b6 13.Nc4 Ba6 14.Bg5 h6 15.Bh4 Qd7 16.Kh1 Bxc4 17.Bxc4 a6 18.Qd3 Nh5 19.Rfe1 Bd4 20.Qf1! g5 21.Bf2 Bxf2 22.Qxf2 b5 23.Bf1 as brancas ficam um pouco melhor.",
+   "dicas": {
+    "10... Na6": "O cavalo vai para c7, apoiando ...b5.",
+    "11. f3": "O peão consolida e4.",
+    "11... Nc7": "O cavalo chega a c7, de olho em b5.",
+    "12. a4": "O peão impede ...b5.",
+    "12... b6": "O peão prepara ...Ba6.",
+    "13. Nc4": "O cavalo chega a c4 e pressiona d6.",
+    "13... Ba6": "O bispo desafia o cavalo de c4.",
+    "14. Bg5": "O bispo crava o cavalo de f6.",
+    "14... h6": "O peão ataca o bispo.",
+    "15. Bh4": "O bispo mantém o cravo.",
+    "15... Qd7": "A dama sai do cravo e protege a ala da dama.",
+    "16. Kh1": "O rei sai da diagonal g1–a7.",
+    "16... Bxc4": "As pretas trocam o bispo pelo cavalo de c4."
+   }
+  }
+ ],
+ "notas": [
+  {
+   "id": "c7-a",
+   "nota": "a",
+   "rotulo": "(a)",
+   "coluna": 7,
+   "linhaBase": "c7",
+   "desvioNoLance": 18,
+   "lances": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. Nf3 g6 7. e4 Bg7 8. Be2 O-O 9. O-O Bg4 10. h3 Bxf3 11. Bxf3 a6 12. Bf4 b5 13. e5",
+   "avaliacao": "⩲",
+   "comentario": "O imediato 9...Bg4 é menos preciso: 10.h3 Bxf3 11.Bxf3 a6 12.Bf4! b5 13.e5 é um pouco melhor para as brancas.",
+   "dicas": {
+    "9... Bg4": "9...Bg4 imediato é menos preciso."
+   }
+  },
+  {
+   "id": "c7-b-A",
+   "nota": "b",
+   "rotulo": "(b) A",
+   "coluna": 7,
+   "linhaBase": "c7",
+   "desvioNoLance": 20,
+   "lances": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. Nf3 g6 7. e4 Bg7 8. Be2 O-O 9. O-O a6 10. a4 b6 11. Bf4 Ra7 12. Nd2 Re7 13. Bf3 Ne8 14. Nc4",
+   "avaliacao": "⩲",
+   "referencia": "Smyslov–Ragozin, URSS 1953",
+   "comentario": "10...b6 11.Bf4 Ra7 12.Nd2 Re7 13.Bf3 Ne8 14.Nc4 deixa as pretas sob pressão.",
+   "dicas": {
+    "10... b6": "10...b6 deixa as pretas sob pressão."
+   }
+  },
+  {
+   "id": "c7-b-B",
+   "nota": "b",
+   "rotulo": "(b) B",
+   "coluna": 7,
+   "linhaBase": "c7",
+   "desvioNoLance": 20,
+   "lances": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. Nf3 g6 7. e4 Bg7 8. Be2 O-O 9. O-O a6 10. a4 Nbd7 11. Bg5 h6 12. Bh4 Qe7 13. Nd2",
+   "avaliacao": "⩲",
+   "comentario": "10...Nbd7?! 11.Bg5 h6 12.Bh4 Qe7 13.Nd2 permite às brancas pôr todas as peças em boas casas.",
+   "dicas": {
+    "10... Nbd7": "10...Nbd7?! deixa as brancas pôr as peças em boas casas."
+   }
+  },
+  {
+   "id": "c7-c-A",
+   "nota": "c",
+   "rotulo": "(c) A",
+   "coluna": 7,
+   "linhaBase": "c7",
+   "desvioNoLance": 21,
+   "lances": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. Nf3 g6 7. e4 Bg7 8. Be2 O-O 9. O-O a6 10. a4 Bg4 11. h3 Bxf3 12. Bxf3 Nbd7 13. Bf4 Qe7 14. Re1 Rfe8",
+   "avaliacao": null,
+   "comentario": "As alternativas prometem pouco: 11.h3 Bxf3 12.Bxf3 Nbd7 13.Bf4 Qe7 14.Re1 Rfe8 é parecido com a coluna, mas o h3 das brancas não é imprescindível.",
+   "dicas": {
+    "11. h3": "11.h3 é parecido com a coluna."
+   }
+  },
+  {
+   "id": "c7-c-B",
+   "nota": "c",
+   "rotulo": "(c) B",
+   "coluna": 7,
+   "linhaBase": "c7",
+   "desvioNoLance": 21,
+   "lances": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. Nf3 g6 7. e4 Bg7 8. Be2 O-O 9. O-O a6 10. a4 Bg4 11. Nd2 Bxe2 12. Qxe2 Nbd7 13. Nc4 Nb6 14. Ne3 Re8 15. a5 Nc8",
+   "avaliacao": "=",
+   "comentario": "11.Nd2 Bxe2 12.Qxe2 Nbd7 13.Nc4 Nb6 14.Ne3 Re8 15.a5 Nc8! é igual.",
+   "dicas": {
+    "11. Nd2": "11.Nd2 Bxe2 é igual."
+   }
+  },
+  {
+   "id": "c7-c-C",
+   "nota": "c",
+   "rotulo": "(c) C",
+   "coluna": 7,
+   "linhaBase": "c7",
+   "desvioNoLance": 21,
+   "lances": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. Nf3 g6 7. e4 Bg7 8. Be2 O-O 9. O-O a6 10. a4 Bg4 11. Bg5 h6 12. Bh4 Bxf3 13. Bxf3 Nbd7 14. Qc2 Re8 15. Be2 Qa5",
+   "avaliacao": "=",
+   "comentario": "11.Bg5 h6 12.Bh4 Bxf3 13.Bxf3 Nbd7 14.Qc2 Re8 15.Be2 Qa5 é igual.",
+   "dicas": {
+    "11. Bg5": "11.Bg5 h6 é igual."
+   }
+  },
+  {
+   "id": "c7-d",
+   "nota": "d",
+   "rotulo": "(d)",
+   "coluna": 7,
+   "linhaBase": "c7",
+   "desvioNoLance": 24,
+   "lances": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. Nf3 g6 7. e4 Bg7 8. Be2 O-O 9. O-O a6 10. a4 Bg4 11. Bf4 Bxf3 12. Bxf3 Ne8 13. a5 Nd7 14. Qd2 Rb8 15. Be2 b5 16. axb6 Qxb6 17. Ra2",
+   "avaliacao": "⩲",
+   "referencia": "Gajewski–Friedel, Capelle-la-Grande 2007",
+   "comentario": "12...Ne8 13.a5 Nd7 14.Qd2 Rb8 15.Be2 b5 16.axb6 Qxb6 17.Ra2 é um pouco melhor para as brancas.",
+   "dicas": {
+    "12... Ne8": "12...Ne8 é um pouco melhor para as brancas."
+   }
+  },
+  {
+   "id": "c7-e",
+   "nota": "e",
+   "rotulo": "(e)",
+   "coluna": 7,
+   "linhaBase": "c7",
+   "desvioNoLance": 25,
+   "lances": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. Nf3 g6 7. e4 Bg7 8. Be2 O-O 9. O-O a6 10. a4 Bg4 11. Bf4 Bxf3 12. Bxf3 Qe7 13. e5 dxe5 14. d6 Qe6 15. Re1 Nbd7 16. Bxb7 Ra7 17. Bf3 Rb8",
+   "avaliacao": "∓",
+   "referencia": "Sherwin–Povah, 4NCL 2006",
+   "comentario": "13.e5 dxe5 14.d6 Qe6 15.Re1 Nbd7 16.Bxb7 Ra7 17.Bf3 Rb8! (ameaçando ...Rb6) é melhor para as pretas.",
+   "dicas": {
+    "13. e5": "13.e5 dxe5 14.d6 é melhor para as pretas."
+   }
+  },
+  {
+   "id": "c7-f-A",
+   "nota": "f",
+   "rotulo": "(f) 14...Ne8",
+   "coluna": 7,
+   "linhaBase": "c7",
+   "desvioNoLance": 27,
+   "lances": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. Nf3 g6 7. e4 Bg7 8. Be2 O-O 9. O-O a6 10. a4 Bg4 11. Bf4 Bxf3 12. Bxf3 Qe7 13. Re1 Nbd7 14. a5 Ne8 15. Na4 Nc7 16. Bg4 Ne5 17. Nb6 Rad8 18. Bh3",
+   "avaliacao": "±",
+   "referencia": "Ehlvest–Minasian, Nova York 1993",
+   "comentario": "Contra 14.a5 as pretas devem evitar 14...Ne8?! 15.Na4! Nc7 16.Bg4 Ne5 17.Nb6 Rad8 18.Bh3, bom para as brancas.",
+   "dicas": {
+    "14. a5": "14.a5 Ne8?! é bom para as brancas."
+   }
+  },
+  {
+   "id": "c7-f-B",
+   "nota": "f",
+   "rotulo": "(f) 14...Ne5",
+   "coluna": 7,
+   "linhaBase": "c7",
+   "desvioNoLance": 27,
+   "lances": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. Nf3 g6 7. e4 Bg7 8. Be2 O-O 9. O-O a6 10. a4 Bg4 11. Bf4 Bxf3 12. Bxf3 Qe7 13. Re1 Nbd7 14. a5 Ne5 15. Be2 Rfe8 16. Bg3 g5 17. Ra4 Nfd7",
+   "avaliacao": "=",
+   "referencia": "Barlov–de Firmian, Olimpíada de Novi Sad 1990",
+   "comentario": "O correto contra 14.a5 é 14...Ne5 15.Be2 Rfe8 16.Bg3 g5 17.Ra4 Nfd7, igual.",
+   "dicas": {
+    "14. a5": "14.a5 Ne5! é o correto: igual."
+   }
+  },
+  {
+   "id": "c7-g",
+   "nota": "g",
+   "rotulo": "(g)",
+   "coluna": 7,
+   "linhaBase": "c7",
+   "desvioNoLance": 33,
+   "lances": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. Nf3 g6 7. e4 Bg7 8. Be2 O-O 9. O-O a6 10. a4 Bg4 11. Bf4 Bxf3 12. Bxf3 Qe7 13. Re1 Nbd7 14. Qd2 Rfe8 15. a5 h5 16. Be2 Nh7 17. Bf1 g5 18. Be3 Qf6 19. f3 h4",
+   "avaliacao": "=",
+   "referencia": "Korotylev–Akopian, Aeroflot Open 2006",
+   "comentario": "17.Bf1 g5 18.Be3 Qf6 19.f3 h4 é igual.",
+   "dicas": {
+    "17. Bf1": "17.Bf1 g5 é igual."
+   }
+  },
+  {
+   "id": "c8-h",
+   "nota": "h",
+   "rotulo": "(h)",
+   "coluna": 8,
+   "linhaBase": "c8",
+   "desvioNoLance": 22,
+   "lances": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. Nf3 g6 7. e4 Bg7 8. Be2 O-O 9. O-O a6 10. a4 Bg4 11. Bf4 Qe7 12. Nd2 Bxe2 13. Qxe2 Nh5 14. Be3 Nd7 15. Rae1 b5 16. axb5 axb5 17. Nxb5 Rfb8 18. Rb1 Ra2 19. b4",
+   "avaliacao": "±",
+   "referencia": "Anand–Illescas, match 1997",
+   "comentario": "11...Qe7 12.Nd2 Bxe2 13.Qxe2 Nh5 14.Be3 Nd7 15.Rae1 b5?! 16.axb5 axb5 17.Nxb5 Rfb8 18.Rb1 Ra2 19.b4 é bom para as brancas.",
+   "dicas": {
+    "11... Qe7": "11...Qe7 é bom para as brancas."
+   }
+  },
+  {
+   "id": "c8-i",
+   "nota": "i",
+   "rotulo": "(i)",
+   "coluna": 8,
+   "linhaBase": "c8",
+   "desvioNoLance": 23,
+   "lances": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. Nf3 g6 7. e4 Bg7 8. Be2 O-O 9. O-O a6 10. a4 Bg4 11. Bf4 Re8 12. h3 Nxe4 13. Nxe4 Rxe4 14. Bg5 Qe8 15. Bd3 Bxf3 16. Qxf3 Rb4",
+   "avaliacao": "∓",
+   "referencia": "Uhlmann–Fischer, Palma de Mallorca 1970",
+   "comentario": "12.h3? Nxe4! 13.Nxe4 Rxe4 14.Bg5 Qe8 15.Bd3 Bxf3 16.Qxf3 Rb4 e as pretas ficam com um peão a mais.",
+   "dicas": {
+    "12. h3": "12.h3? Nxe4! ganha um peão."
+   }
+  },
+  {
+   "id": "c8-i-1",
+   "nota": "i",
+   "rotulo": "(i) 13.hxg4",
+   "coluna": 8,
+   "linhaBase": "c8-i",
+   "desvioNoLance": 25,
+   "lances": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. Nf3 g6 7. e4 Bg7 8. Be2 O-O 9. O-O a6 10. a4 Bg4 11. Bf4 Re8 12. h3 Nxe4 13. hxg4 Bxc3",
+   "avaliacao": null,
+   "comentario": "13.hxg4 Bxc3.",
+   "dicas": {
+    "13. hxg4": "13.hxg4 Bxc3."
+   }
+  },
+  {
+   "id": "c8-j",
+   "nota": "j",
+   "rotulo": "(j)",
+   "coluna": 8,
+   "linhaBase": "c8",
+   "desvioNoLance": 33,
+   "lances": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. Nf3 g6 7. e4 Bg7 8. Be2 O-O 9. O-O a6 10. a4 Bg4 11. Bf4 Re8 12. Nd2 Bxe2 13. Qxe2 Nh5 14. Be3 Nd7 15. g4 Nhf6 16. f3 Nb6 17. Kh1 Nfd7 18. a5 Nc8 19. Bf2 Ne5 20. Bg3 Na7 21. f4",
+   "avaliacao": "⩲",
+   "referencia": "Milos–Martinez, Itaú Cup 2004",
+   "comentario": "17.Kh1 Nfd7 18.a5 Nc8 19.Bf2 Ne5 20.Bg3 Na7 21.f4: as brancas têm uma pequena vantagem, mas as pretas têm contrachances.",
+   "dicas": {
+    "17. Kh1": "17.Kh1: as brancas têm uma pequena vantagem."
+   }
+  },
+  {
+   "id": "c9-k",
+   "nota": "k",
+   "rotulo": "(k)",
+   "coluna": 9,
+   "linhaBase": "c9",
+   "desvioNoLance": 19,
+   "lances": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. Nf3 g6 7. e4 Bg7 8. Be2 O-O 9. O-O Re8 10. Qc2 Na6",
+   "avaliacao": null,
+   "comentario": "10.Qc2 era jogado décadas atrás, mas faz pouco pela posição branca. As pretas podem responder 10...Na6, 10...Bg4 ou 10...Nbd7 com boas chances.",
+   "dicas": {
+    "10. Qc2": "10.Qc2 faz pouco pela posição branca."
+   }
+  },
+  {
+   "id": "c9-l",
+   "nota": "l",
+   "rotulo": "(l)",
+   "coluna": 9,
+   "linhaBase": "c9",
+   "desvioNoLance": 21,
+   "lances": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. Nf3 g6 7. e4 Bg7 8. Be2 O-O 9. O-O Re8 10. Nd2 Nbd7 11. h3 g5 12. Nc4 Nxe4 13. Nxe4 Rxe4 14. Nxd6 Rd4 15. Qc2 Nb6 16. Nxc8 Rxc8 17. Be3 Rb4",
+   "avaliacao": "=",
+   "referencia": "Lahav–Psakhis, 1990",
+   "comentario": "11.h3 g5 12.Nc4 Nxe4 13.Nxe4 Rxe4 14.Nxd6 Rd4 15.Qc2 Nb6 16.Nxc8 Rxc8 17.Be3 Rb4 é igual.",
+   "dicas": {
+    "11. h3": "11.h3 g5 é igual."
+   }
+  },
+  {
+   "id": "c9-m",
+   "nota": "m",
+   "rotulo": "(m)",
+   "coluna": 9,
+   "linhaBase": "c9",
+   "desvioNoLance": 24,
+   "lances": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. Nf3 g6 7. e4 Bg7 8. Be2 O-O 9. O-O Re8 10. Nd2 Nbd7 11. a4 Ne5 12. Ra3 Nh5 13. Bxh5 gxh5",
+   "avaliacao": "⩲",
+   "referencia": "Dlugy–Wedberg, Nova York 1986",
+   "comentario": "12...Nh5 13.Bxh5 gxh5 é um pouco melhor para as brancas. (O livro segue com 14.Nd1 Qh4 15.Ra3 Bd7 16.h3, impossível nesta posição.)",
+   "dicas": {
+    "12... Nh5": "12...Nh5 13.Bxh5 gxh5 é um pouco melhor para as brancas."
+   }
+  },
+  {
+   "id": "c9-n",
+   "nota": "n",
+   "rotulo": "(n)",
+   "coluna": 9,
+   "linhaBase": "c9",
+   "desvioNoLance": 33,
+   "lances": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. Nf3 g6 7. e4 Bg7 8. Be2 O-O 9. O-O Re8 10. Nd2 Nbd7 11. a4 Ne5 12. Ra3 g5 13. Re1 Ng6 14. Bb5 Re7 15. Nf1 a6 16. Bc4 h6 17. Ng3 Bd7 18. a5 Ng4 19. Be2 N4e5",
+   "avaliacao": "=",
+   "referencia": "Xu Jun–Bu Xiangzhi, Hei Bei 2001",
+   "comentario": "17.Ng3 Bd7 18.a5 Ng4 19.Be2 N4e5 é igual.",
+   "dicas": {
+    "17. Ng3": "17.Ng3 Bd7 é igual."
+   }
+  },
+  {
+   "id": "c10-o",
+   "nota": "o",
+   "rotulo": "(o)",
+   "coluna": 10,
+   "linhaBase": "c10",
+   "desvioNoLance": 23,
+   "lances": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. Nf3 g6 7. e4 Bg7 8. Be2 O-O 9. O-O Re8 10. Nd2 Nbd7 11. a4 Ne5 12. Qc2 g5 13. b3 g4 14. Bb2 Nh5 15. g3",
+   "avaliacao": "⩲",
+   "referencia": "G. Garcia–Browne, Las Palmas 1974",
+   "comentario": "As brancas também podem escolher 12.Qc2 g5 13.b3 g4 14.Bb2 Nh5 15.g3!, um pouco melhor para elas.",
+   "dicas": {
+    "12. Qc2": "12.Qc2 g5 13.b3 é um pouco melhor para as brancas."
+   }
+  },
+  {
+   "id": "c10-p-A",
+   "nota": "p",
+   "rotulo": "(p) 12...Nh5",
+   "coluna": 10,
+   "linhaBase": "c10",
+   "desvioNoLance": 24,
+   "lances": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. Nf3 g6 7. e4 Bg7 8. Be2 O-O 9. O-O Re8 10. Nd2 Nbd7 11. a4 Ne5 12. Re1 Nh5 13. Bxh5 gxh5 14. Nf1 f5 15. Ng3",
+   "avaliacao": "±",
+   "referencia": "Fominykh–Moiseev, Hatberg 1991",
+   "comentario": "As pretas não têm uma continuação inteiramente satisfatória. Contra 12...Nh5?! 13.Bxh5 gxh5 14.Nf1 f5 15.Ng3! as brancas ficam bem melhor.",
+   "dicas": {
+    "12... Nh5": "12...Nh5?! é bom para as brancas."
+   }
+  },
+  {
+   "id": "c10-p-B",
+   "nota": "p",
+   "rotulo": "(p) 12...Nfg4",
+   "coluna": 10,
+   "linhaBase": "c10",
+   "desvioNoLance": 24,
+   "lances": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. Nf3 g6 7. e4 Bg7 8. Be2 O-O 9. O-O Re8 10. Nd2 Nbd7 11. a4 Ne5 12. Re1 Nfg4 13. h3 Nxf2 14. Kxf2 Qh4+ 15. Kg1 Bxh3 16. Nf1",
+   "avaliacao": "±",
+   "comentario": "Depois de 12...Nfg4?! 13.h3 Nxf2 14.Kxf2 Qh4+ 15.Kg1 Bxh3 16.Nf1 as brancas se defendem do ataque.",
+   "dicas": {
+    "12... Nfg4": "12...Nfg4?!: as brancas se defendem do ataque."
+   }
+  },
+  {
+   "id": "c10-q",
+   "nota": "q",
+   "rotulo": "(q)",
+   "coluna": 10,
+   "linhaBase": "c10",
+   "desvioNoLance": 33,
+   "lances": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. Nf3 g6 7. e4 Bg7 8. Be2 O-O 9. O-O Re8 10. Nd2 Nbd7 11. a4 Ne5 12. Re1 g5 13. Bb5 Re7 14. Nf1 h6 15. Ng3 Ng6 16. Bd2 Ng4 17. h3 N4e5 18. Nh5 Bh8 19. f4 gxf4 20. Nxf4",
+   "avaliacao": "⩲",
+   "referencia": "Ftáčnik–Womacka, Bundesliga 1990",
+   "comentario": "17.h3 N4e5 18.Nh5 Bh8 19.f4 gxf4 20.Nxf4, com perspectivas de ataque contra a ala do rei enfraquecida das pretas.",
+   "dicas": {
+    "17. h3": "17.h3: perspectivas de ataque para as brancas."
+   }
+  },
+  {
+   "id": "c11-r",
+   "nota": "r",
+   "rotulo": "(r)",
+   "coluna": 11,
+   "linhaBase": "c11",
+   "desvioNoLance": 23,
+   "lances": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. Nf3 g6 7. e4 Bg7 8. Be2 O-O 9. O-O Re8 10. Nd2 a6 11. a4 Nbd7 12. Ra3 Rb8 13. h3 Qe7 14. a5 h6 15. f4 b5 16. axb6 Rxb6 17. Kh1",
+   "avaliacao": "⩲",
+   "referencia": "Atalik–Pantsulaia, Olimpíada de Turim 2006",
+   "comentario": "12.Ra3 Rb8 13.h3 Qe7 14.a5 h6 15.f4 b5 16.axb6 Rxb6 17.Kh1 é um pouco melhor para as brancas.",
+   "dicas": {
+    "12. Ra3": "12.Ra3 é um pouco melhor para as brancas."
+   }
+  },
+  {
+   "id": "c11-s",
+   "nota": "s",
+   "rotulo": "(s)",
+   "coluna": 11,
+   "linhaBase": "c11",
+   "desvioNoLance": 33,
+   "lances": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. Nf3 g6 7. e4 Bg7 8. Be2 O-O 9. O-O Re8 10. Nd2 a6 11. a4 Nbd7 12. Qc2 h5 13. h3 Qe7 14. Re1 g5 15. Qd1 Ne5 16. Bxh5 g4 17. hxg4 Bxg4 18. Bxg4 Nfxg4 19. Nf3 Nxf3+ 20. Qxf3 Qh4 21. Bf4 Be5 22. Nd1",
+   "avaliacao": "⩲",
+   "referencia": "Timoshenko–Gallego, Capelle-la-Grande 1998",
+   "comentario": "17.hxg4 Bxg4 18.Bxg4 Nfxg4 19.Nf3 Nxf3+ 20.Qxf3 Qh4 21.Bf4 Be5 22.Nd1 deixa às pretas só uma compensação parcial pelo peão.",
+   "dicas": {
+    "17. hxg4": "17.hxg4: compensação só parcial pelo peão."
+   }
+  },
+  {
+   "id": "c12-t-A",
+   "nota": "t",
+   "rotulo": "(t) A",
+   "coluna": 12,
+   "linhaBase": "c12",
+   "desvioNoLance": 21,
+   "lances": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. Nf3 g6 7. e4 Bg7 8. Be2 O-O 9. O-O Re8 10. Nd2 Na6 11. Bxa6 bxa6",
+   "avaliacao": "=",
+   "comentario": "11.Bxa6 bxa6 deixa as pretas pelo menos iguais: o par de bispos e a coluna b aberta dão bom jogo.",
+   "dicas": {
+    "11. Bxa6": "11.Bxa6 bxa6 deixa as pretas pelo menos iguais."
+   }
+  },
+  {
+   "id": "c12-t-B",
+   "nota": "t",
+   "rotulo": "(t) B",
+   "coluna": 12,
+   "linhaBase": "c12",
+   "desvioNoLance": 21,
+   "lances": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. Nf3 g6 7. e4 Bg7 8. Be2 O-O 9. O-O Re8 10. Nd2 Na6 11. Re1 Nc7 12. a4 b6 13. Qc2 Rb8 14. Nc4 Ba6 15. Bf4 Bxc4 16. Bxc4 Nh5 17. Be3 a6",
+   "avaliacao": "=",
+   "referencia": "Reshevsky–Tarjan, Campeonato dos EUA 1977",
+   "comentario": "11.Re1 Nc7 12.a4 b6 13.Qc2 Rb8 14.Nc4 Ba6 15.Bf4 Bxc4 16.Bxc4 Nh5 17.Be3 a6 é igual.",
+   "dicas": {
+    "11. Re1": "11.Re1 Nc7 é igual."
+   }
+  },
+  {
+   "id": "c12-u",
+   "nota": "u",
+   "rotulo": "(u)",
+   "coluna": 12,
+   "linhaBase": "c12",
+   "desvioNoLance": 24,
+   "lances": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. Nf3 g6 7. e4 Bg7 8. Be2 O-O 9. O-O Re8 10. Nd2 Na6 11. f3 Nc7 12. a4 Nd7 13. Nc4 Ne5 14. Ne3 f5 15. exf5 gxf5 16. f4 Ng6 17. Kh1 Rf8 18. Bd3 Qf6 19. Qc2 Bd7",
+   "avaliacao": "=",
+   "referencia": "Lukas–Kurman, Liga Austríaca 2001",
+   "comentario": "Não é ruim 12...Nd7 13.Nc4 Ne5 14.Ne3 f5 15.exf5 gxf5 16.f4 Ng6 (ou 16...Nf7) 17.Kh1 Rf8 18.Bd3 Qf6 19.Qc2 Bd7, com boas chances para as pretas.",
+   "dicas": {
+    "12... Nd7": "12...Nd7 dá boas chances às pretas."
+   }
+  },
+  {
+   "id": "c12-u-1",
+   "nota": "u",
+   "rotulo": "(u) 16...Nf7",
+   "coluna": 12,
+   "linhaBase": "c12-u",
+   "desvioNoLance": 32,
+   "lances": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. Nf3 g6 7. e4 Bg7 8. Be2 O-O 9. O-O Re8 10. Nd2 Na6 11. f3 Nc7 12. a4 Nd7 13. Nc4 Ne5 14. Ne3 f5 15. exf5 gxf5 16. f4 Nf7",
+   "avaliacao": null,
+   "comentario": "16...Nf7 também é possível.",
+   "dicas": {
+    "16... Nf7": "16...Nf7 também é possível."
+   }
+  },
+  {
+   "id": "c12-v",
+   "nota": "v",
+   "rotulo": "(v)",
+   "coluna": 12,
+   "linhaBase": "c12",
+   "desvioNoLance": 33,
+   "lances": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. Nf3 g6 7. e4 Bg7 8. Be2 O-O 9. O-O Re8 10. Nd2 Na6 11. f3 Nc7 12. a4 b6 13. Nc4 Ba6 14. Bg5 h6 15. Bh4 Qd7 16. Kh1 Bxc4 17. Bxc4 a6 18. Qd3 Nh5 19. Rfe1 Bd4 20. Qf1 g5 21. Bf2 Bxf2 22. Qxf2 b5 23. Bf1",
+   "avaliacao": "⩲",
+   "referencia": "Ehlvest–Shliperman, Nova York 1998",
+   "comentario": "17.Bxc4 a6 18.Qd3 Nh5 19.Rfe1 Bd4 20.Qf1! g5 21.Bf2 Bxf2 22.Qxf2 b5 23.Bf1 é um pouco melhor para as brancas.",
+   "dicas": {
+    "17. Bxc4": "17.Bxc4 é um pouco melhor para as brancas."
+   }
+  }
+ ]
+}
