@@ -13,3 +13,7 @@ Regra: ser fiel ao livro. Avaliações, sinais, linhas e partidas citadas são o
 
 Nota escrita à mão (quando o comentário do livro não encadeia sozinho na árvore): `N id|avaliação|partida|f|lances|comentário`;
 o `f` deixa a nota fora do treino, e `a-5-1` é subnota de `a-5`.
+
+Partidas completas: `node scripts/livro/partidas.mjs` (precisa de `livro.txt`) → `data/estudos/livro-londres.json`.
+Exercícios (caps. 11 e 12): `node scripts/livro/exercicios.mjs` → `data/taticas/livro-londres-{taticas,estrategia}.json`; as posições
+foram lidas dos diagramas do PDF e conferidas entre enunciado e solução.

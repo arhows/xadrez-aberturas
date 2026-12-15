@@ -62,7 +62,7 @@ module.exports = {
     "outras",
     "Blatny: 5.Nbd2 Be7 6.Bd3 Nh5 7.Qe2 d6 8.h4",
     null,
-    "A ideia do grande mestre tcheco Blatny: não jogar h3, rocar grande depressa e atacar o rei. O livro recomenda considerá-la quando se quer um jogo complicado ou é preciso arriscar para vencer; se as pretas não estiverem bem preparadas, podem cair. Partida Blatny–Jurek, Checoslováquia 1990/91 (1–0).",
+    "A ideia do grande mestre tcheco Blatny: não jogar h3, rocar grande depressa e atacar o rei. O livro recomenda considerá-la quando se quer um jogo complicado ou é preciso arriscar para vencer; se as pretas não estiverem bem preparadas, podem cair. Partida Blatny–Jurek, Tchecoslováquia 1990/91 (1–0).",
   ],
   c06: [
     "1. d4 Nf6 2. Nf3 e6 3. Bf4 Be7 4. h3 b6 5. e3 Ne4 6. Bd3 Bb7 7. Nbd2 d5 8. O-O Nd7 9. c4 Nxd2 10. Nxd2 dxc4 11. Nxc4 O-O",

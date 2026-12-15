@@ -6,6 +6,7 @@ import { estudosVisiveis, lerPgnDoEstudo, novoIdDeEstudo, revisoesDeEstudo, sepa
 import { progresso } from '../lib/progresso'
 import modelosSiciliana from '../../data/estudos/siciliana-pretas.json'
 import partidasDoCurso from '../../data/estudos/curso-dragao.json'
+import partidasDoLivro from '../../data/estudos/livro-londres.json'
 
 /** Estudo de partidas: a lista, a revisão dos lances errados e as formas de pôr uma partida nova. */
 
@@ -18,27 +19,45 @@ const revisoes = computed(() => revisoesDeEstudo(progresso.cartoesEstudos, progr
 const NOME_DO_LADO: Record<LadoDoEstudo, string> = { w: 'brancas', b: 'pretas', ambos: 'os dois lados' }
 const lancesCheios = (e: EstudoPartida) => Math.ceil(separar(e.lances).length / 2)
 
-// ---------- Partidas modelo e partidas do curso ----------
+// ---------- Partidas modelo, partidas do curso e do livro ----------
 type Modelo = (typeof modelosSiciliana)[number]
 type PartidaDoCurso = (typeof partidasDoCurso)[number]
-type Pronta = Modelo | PartidaDoCurso
+type PartidaDoLivro = (typeof partidasDoLivro)[number]
+type PorCapitulo = PartidaDoCurso | PartidaDoLivro
+type Pronta = Modelo | PorCapitulo
 const tituloDoModelo = (m: Pronta) => `${m.brancas} × ${m.pretas}, ${m.evento}${'resultado' in m ? ` ${m.ano}` : ''}`
-/** O estudo já criado a partir da partida pronta (mesmos lances, adivinhando as pretas). */
-const estudoDoModelo = (m: Pronta) => estudos.value.find((e) => e.lances === m.lances && !e.fen && e.lado === 'b')
+/** Lado a adivinhar: o da partida (livro do Londres) ou as pretas (Siciliana). */
+const ladoDe = (m: Pronta): LadoDoEstudo => ('lado' in m ? (m.lado as LadoDoEstudo) : 'b')
+/** O estudo já criado a partir da partida pronta (mesmos lances, adivinhando o mesmo lado). */
+const estudoDoModelo = (m: Pronta) => estudos.value.find((e) => e.lances === m.lances && !e.fen && e.lado === ladoDe(m))
 const faltam = computed(() => modelosSiciliana.filter((m) => !estudoDoModelo(m)))
 
-/** Partidas citadas no curso da Siciliana Dragão, por capítulo, na ordem do curso. */
-const capitulosDoCurso = (() => {
-  const grupos = new Map<string, { nome: string; partidas: PartidaDoCurso[] }>()
-  for (const p of partidasDoCurso) {
+/** Partidas agrupadas por capítulo, na ordem do curso ou do livro. */
+function porCapitulo(partidas: PorCapitulo[]) {
+  const grupos = new Map<string, { nome: string; partidas: PorCapitulo[] }>()
+  for (const p of partidas) {
     const grupo = grupos.get(p.capitulo) ?? { nome: p.capituloNome, partidas: [] }
     grupo.partidas.push(p)
     grupos.set(p.capitulo, grupo)
   }
   return [...grupos.entries()].map(([id, g]) => ({ id, ...g }))
-})()
-const faltamNoCapitulo = (partidas: PartidaDoCurso[]) => partidas.filter((p) => !estudoDoModelo(p))
-function estudarTodasDoCapitulo(partidas: PartidaDoCurso[]) {
+}
+const colecoes = [
+  {
+    id: 'curso-dragao',
+    titulo: 'Partidas do curso: Siciliana Dragão',
+    descricao: `As ${partidasDoCurso.length} partidas citadas no curso, por capítulo: vitórias das pretas e empates. "Estudar" põe a partida na sua lista para adivinhar os lances das pretas.`,
+    capitulos: porCapitulo(partidasDoCurso),
+  },
+  {
+    id: 'livro-londres',
+    titulo: 'Partidas do livro: The Agile London System',
+    descricao: `As ${partidasDoLivro.length} partidas completas do livro, por capítulo. "Estudar" põe a partida na sua lista para adivinhar os lances de quem venceu; nos empates, os das brancas, que jogam o Londres.`,
+    capitulos: porCapitulo(partidasDoLivro),
+  },
+]
+const faltamNoCapitulo = (partidas: PorCapitulo[]) => partidas.filter((p) => !estudoDoModelo(p))
+function estudarTodasDoCapitulo(partidas: PorCapitulo[]) {
   for (const p of faltamNoCapitulo(partidas)) criarDoModelo(p)
 }
 const lancesDe = (m: Pronta) => Math.ceil(m.lances.split(' ').length / 2)
@@ -46,7 +65,7 @@ const lancesDe = (m: Pronta) => Math.ceil(m.lances.split(' ').length / 2)
 function criarDoModelo(m: Pronta): string {
   const agora = new Date().toISOString()
   const id = novoIdDeEstudo()
-  progresso.estudos[id] = { id, nome: tituloDoModelo(m), lances: m.lances, lado: 'b', criado: agora, atualizado: agora }
+  progresso.estudos[id] = { id, nome: tituloDoModelo(m), lances: m.lances, lado: ladoDe(m), criado: agora, atualizado: agora }
   return id
 }
 function estudarModelo(m: Pronta) {
@@ -172,13 +191,10 @@ function salvarPgn() {
       </div>
     </section>
 
-    <section class="cartao nova">
-      <strong>Partidas do curso: Siciliana Dragão</strong>
-      <span class="suave">
-        As {{ partidasDoCurso.length }} partidas citadas no curso, por capítulo: vitórias das pretas e empates. "Estudar" põe a
-        partida na sua lista para adivinhar os lances das pretas.
-      </span>
-      <details v-for="c in capitulosDoCurso" :key="c.id" class="capitulo">
+    <section v-for="colecao in colecoes" :key="colecao.id" class="cartao nova">
+      <strong>{{ colecao.titulo }}</strong>
+      <span class="suave">{{ colecao.descricao }}</span>
+      <details v-for="c in colecao.capitulos" :key="c.id" class="capitulo">
         <summary>
           <span>{{ c.nome }}</span>
           <span class="suave">{{ c.partidas.length }} partidas</span>

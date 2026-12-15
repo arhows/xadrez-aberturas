@@ -30,6 +30,24 @@ describe('problemas táticos', () => {
     }
   })
 
+  it('exercícios do livro do Londres: 30 de tática e 30 de estratégia, com tarefa e explicação', () => {
+    const livro = todos.filter((c) => c.tema === 'livro-londres')
+    expect(livro.map((c) => c.problemas.length)).toEqual([30, 30])
+    expect(EXPLICACOES['livro-londres'] && AUTORES_DOS_LIVROS['livro-londres']).toBeTruthy()
+    for (const c of livro) for (const p of c.problemas) {
+      expect(p.tarefa && p.explicacao && p.partida).toBeTruthy()
+      for (const san of p.solucoes) expect(new Chess(p.fen).move(san).san).toBe(san)
+      expect(p.solucoes[0]).toBe(p.linha![0])
+    }
+  })
+
+  it('aceita outro primeiro lance que o livro dá como bom, só no primeiro lance', () => {
+    const p = { n: 1, fen: '', solucoes: ['Qe6', 'Rh7'], linha: ['Qe6', 'Rxc2+', 'Kxc2'] }
+    expect(conferirLanceTatico(p, 0, 'Rh7', false)).toBe('fim')
+    expect(conferirLanceTatico(p, 0, 'Qe6', false)).toBe('certo')
+    expect(conferirLanceTatico(p, 2, 'Rh7', false)).toBe('errado')
+  })
+
   it('um conjunto por tema, com explicação', () => {
     expect(conjuntos.map((c) => c.id.replace('tatica-', '')).sort()).toEqual([...ORDEM_DOS_TEMAS].sort())
     for (const c of conjuntos) expect(EXPLICACOES[c.tema!]).toBeTruthy()

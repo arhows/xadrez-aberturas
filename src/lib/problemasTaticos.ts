@@ -14,7 +14,10 @@ const semSinais = (san: string) => san.replace(/[+#]/g, '')
 export function conferirLanceTatico(problema: Problema, passo: number, san: string, deuMate: boolean): Conferencia {
   const linha = problema.linha ?? []
   if (deuMate) return 'fim'
-  if (semSinais(san) !== semSinais(linha[passo] ?? '')) return 'errado'
+  if (semSinais(san) !== semSinais(linha[passo] ?? '')) {
+    // Exercícios de livro: outro primeiro lance que o livro dá como igualmente bom também resolve.
+    return passo === 0 && problema.solucoes.some((s) => semSinais(s) === semSinais(san)) ? 'fim' : 'errado'
+  }
   return passo + 1 >= linha.length ? 'fim' : 'certo'
 }
 
@@ -28,6 +31,7 @@ export const NOMES_DAS_FAIXAS: Record<NonNullable<Problema['faixa']>, string> = 
 export const AUTORES_DOS_LIVROS: Record<string, string> = {
   koblenz: 'Koblenz',
   grooten: 'Grooten',
+  'livro-londres': 'Livro do Londres',
   siciliana: 'Siciliana',
   'siciliana-brancas': 'Contra a Siciliana',
   italiana: 'Italiana',
@@ -67,6 +71,8 @@ export const EXPLICACOES: Record<string, string> = {
     'Exercícios do livro de estratégia de Alexander Koblenz (treinador de Mikhail Tal): finais, estudos e posições de partidas de mestres. Em cada um, encontre o plano. Nos finais, muitas vezes a ideia é empatar com afogamento, oposição ou xeques pelo flanco; no meio-jogo, nem sempre há combinação: às vezes o certo é um lance de manobra que prepara o ataque.',
   grooten:
     'Exercícios de estratégia do livro de Herman Grooten, organizados pelos temas do livro (peões fracos, casas fortes, coluna aberta, par de bispos…). Quase nunca há combinação: procure o plano certo para a posição, e a linha mostra como o livro o executa.',
+  'livro-londres':
+    'Os 60 exercícios do livro The Agile London System, de Romero e De Prado: 30 de tática e 30 de estratégia, tirados de partidas com o Sistema Londres, muitas delas comentadas no livro. A dificuldade varia bastante: alguns atacam o rei, outros só ganham material. Nos de estratégia, procure o melhor lance ou plano no espírito da abertura. As explicações resumem as soluções do livro.',
   siciliana:
     'Problemas táticos de partidas reais da Defesa Siciliana jogadas no lichess, sempre pelas pretas. As brancas acabam de jogar: ache o melhor lance e siga a combinação até o fim. Estão separados pela fase da partida (abertura, saída da abertura e meio-jogo) e por dificuldade, e cada um mostra a variante e o lance em que aconteceu. Os padrões se repetem: aprenda a reconhecê-los nas suas partidas.',
   'siciliana-brancas':
