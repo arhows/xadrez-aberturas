@@ -1,0 +1,1231 @@
+{
+ "id": "livro-londres-pereyra",
+ "nome": "O Ataque Pereyra (Ne5 cedo e h4)",
+ "curso": "The Agile London System",
+ "livro": true,
+ "fonte": "Romero e De Prado, The Agile London System (New In Chess, 2016), capítulo 13",
+ "base": "1. d4",
+ "corPadrao": "w",
+ "grupos": [
+  {
+   "id": "bd6",
+   "nome": "Contra …Bd6"
+  },
+  {
+   "id": "be7",
+   "nome": "Contra …Be7"
+  },
+  {
+   "id": "g6",
+   "nome": "Contra o fianqueto"
+  }
+ ],
+ "ordem": 10,
+ "linhas": [
+  {
+   "id": "c01",
+   "coluna": 1,
+   "grupo": "bd6",
+   "nome": "1...e6 2.Nf3 Nf6 3.Bf4 d5 4.e3 Bd6 5.Ne5",
+   "lances": "1. d4 e6 2. Nf3 Nf6 3. Bf4 d5 4. e3 Bd6 5. Ne5 O-O 6. Nd2 c5 7. c3 Nc6 8. Bd3 Qc7 9. Ndf3 b6 10. h4 Bb7 11. Qe2 c4 12. Bc2 Rfe8 13. g4 b5 14. Nxc6 Bxf4 15. exf4 Bxc6",
+   "avaliacao": "±",
+   "resumo": "O sistema leva o nome do argentino Manuel Pereyra Puebla. A estrela é o bispo de d3, na diagonal b1–h7; o outro protagonista é o cavalo em e5 ou g5. O rei fica no centro o máximo possível, a torre do rei atua na coluna h e o peão h vai a h4. O conselho do livro: não decorar variantes, e sim entender as posições e as ideias. Partida Pereyra–Anaya, por correspondência, Argentina 1975 (1–0).",
+   "dicas": {
+    "5. Ne5": "Inevitavelmente, Pereyra joga o seu sistema.",
+    "9... b6": "Era possível manter a pressão em e5 com 9...Nd7!?, mas isso leva a caminhos muito perigosos.",
+    "1. d4": "Avança o peão para d4.",
+    "1... e6": "Avança o peão para e6.",
+    "2. Nf3": "O cavalo vai para f3.",
+    "2... Nf6": "O cavalo vai para f6.",
+    "3. Bf4": "O bispo vai para f4.",
+    "3... d5": "Avança o peão para d5.",
+    "4. e3": "Avança o peão para e3.",
+    "4... Bd6": "O bispo vai para d6 e oferece a troca dos bispos.",
+    "5... O-O": "Roque pequeno.",
+    "6. Nd2": "O cavalo vai para d2.",
+    "6... c5": "Avança o peão para c5.",
+    "7. c3": "Avança o peão para c3.",
+    "7... Nc6": "O cavalo vai para c6 e oferece a troca dos cavalos.",
+    "8. Bd3": "O bispo vai para d3.",
+    "8... Qc7": "A dama vai para c7.",
+    "9. Ndf3": "O cavalo vai para f3.",
+    "10. h4": "Avança o peão para h4.",
+    "10... Bb7": "O bispo vai para b7.",
+    "11. Qe2": "A dama vai para e2.",
+    "11... c4": "Avança o peão para c4 e ataca o bispo de d3.",
+    "12. Bc2": "O bispo vai para c2.",
+    "12... Rfe8": "A torre vai para e8.",
+    "13. g4": "13.g4!? — Avança o peão para g4.",
+    "13... b5": "Avança o peão para b5.",
+    "14. Nxc6": "Captura o cavalo de c6.",
+    "14... Bxf4": "Captura o bispo de f4.",
+    "15. exf4": "Retoma em f4.",
+    "15... Bxc6": "Captura o cavalo de c6."
+   }
+  },
+  {
+   "id": "c02",
+   "coluna": 2,
+   "grupo": "bd6",
+   "nome": "1...d5 2.Nf3 e6 3.Bf4 Bd6 4.e3",
+   "lances": "1. d4 d5 2. Nf3 e6 3. Bf4 Bd6 4. e3 Nd7 5. Nbd2 Qe7 6. c3 e5 7. dxe5 Nxe5 8. Nxe5 Bxe5 9. Bxe5 Qxe5 10. Qa4+ c6 11. Bd3 Nf6 12. O-O-O O-O 13. h3 Re8 14. Rhe1 b5 15. Qh4 h5",
+   "avaliacao": null,
+   "resumo": "Pereyra às vezes jogava assim, deixando às pretas a troca: para o livro, não parece bom trocar os bispos em d6. Aqui as brancas rocaram grande depois de abrir o centro. Partida Pereyra–Zaitsev, por correspondência, ICCF 1981 (1–0).",
+   "dicas": {
+    "4. e3": "Às vezes Pereyra jogava assim. Não parece bom trocar os bispos.",
+    "1... d5": "Avança o peão para d5.",
+    "2. Nf3": "O cavalo vai para f3.",
+    "2... e6": "Avança o peão para e6.",
+    "3. Bf4": "O bispo vai para f4.",
+    "3... Bd6": "O bispo vai para d6 e ataca o bispo de f4.",
+    "4... Nd7": "O cavalo vai para d7.",
+    "5. Nbd2": "O cavalo vai para d2.",
+    "5... Qe7": "A dama vai para e7.",
+    "6. c3": "Avança o peão para c3.",
+    "6... e5": "Avança o peão para e5 e ataca o bispo de f4.",
+    "7. dxe5": "Captura o peão de e5 e ataca o bispo de d6.",
+    "7... Nxe5": "Retoma em e5 e oferece a troca dos cavalos.",
+    "8. Nxe5": "Retoma em e5.",
+    "8... Bxe5": "Retoma em e5 e oferece a troca dos bispos.",
+    "9. Bxe5": "Retoma em e5 e ataca o peão de g7.",
+    "9... Qxe5": "Retoma em e5.",
+    "10. Qa4+": "A dama vai para a4 e dá xeque.",
+    "10... c6": "Avança o peão para c6.",
+    "11. Bd3": "O bispo vai para d3.",
+    "11... Nf6": "O cavalo vai para f6.",
+    "12. O-O-O": "Roque grande.",
+    "12... O-O": "Roque pequeno.",
+    "13. h3": "Avança o peão para h3.",
+    "13... Re8": "A torre vai para e8.",
+    "14. Rhe1": "A torre vai para e1.",
+    "14... b5": "Avança o peão para b5 e ataca a dama de a4.",
+    "15. Qh4": "A dama vai para h4.",
+    "15... h5": "Avança o peão para h5."
+   }
+  },
+  {
+   "id": "c03",
+   "coluna": 3,
+   "grupo": "g6",
+   "nome": "1...Nf6 2.Nf3 g6 3.Bf4 Bg7 4.Nc3 d5 5.Qd2 O-O 6.Ne5",
+   "lances": "1. d4 Nf6 2. Nf3 g6 3. Bf4 Bg7 4. Nc3 d5 5. Qd2 O-O 6. Ne5 c5 7. dxc5 d4 8. O-O-O Nh5 9. e3 g5 10. Bxg5 Bxe5 11. g4 Ng7 12. exd4 Bxg4 13. dxe5 Bxd1 14. Nd5 f6 15. Rg1 Bf3",
+   "avaliacao": null,
+   "resumo": "Para Pereyra, as defesas índias com fianqueto eram o pesadelo, e por isso ele tinha esta partida em alta conta; para o autor do capítulo, é a melhor dele. O cavalo salta a e5, as brancas rocam grande e sacrificam peça após peça. Partida Pereyra–Sande, final do XI Campeonato Mundial por correspondência, 1984 (1–0).",
+   "dicas": {
+    "5... O-O": "Agora vem a conhecida manobra do cavalo.",
+    "7... d4": "Até aqui Sande estava convencido de estar melhor, e até de ter uma posição ganha, como contou depois.",
+    "9. e3": "9.e3! — Um sacrifício interessante, segundo Nesis.",
+    "9... g5": "Sande teria preferido outro modo de conservar a vantagem, mas não encontrou.",
+    "11. g4": "11.g4!! — O primeiro de muitos lances inesperados, que, nas palavras de Sande, o atingiram golpe após golpe até o nocaute.",
+    "12... Bxg4": "Abrir a coluna g parece perigoso, mas Sande não queria cair sem lutar e achou que o lance lhe dava chances reais.",
+    "14... f6": "O lance com que Sande contava; ele esperava 15.exf6, com posição muito pouco clara.",
+    "15. Rg1": "15.Rg1!! — Com uma torre a menos, as brancas não hesitam em sacrificar mais peças. Sande conta que foi pego de surpresa.",
+    "1... Nf6": "O cavalo vai para f6.",
+    "2. Nf3": "O cavalo vai para f3.",
+    "2... g6": "Avança o peão para g6.",
+    "3. Bf4": "O bispo vai para f4.",
+    "3... Bg7": "O bispo vai para g7.",
+    "4. Nc3": "O cavalo vai para c3.",
+    "4... d5": "Avança o peão para d5.",
+    "5. Qd2": "A dama vai para d2.",
+    "6. Ne5": "O cavalo vai para e5.",
+    "6... c5": "Avança o peão para c5.",
+    "7. dxc5": "Captura o peão de c5.",
+    "8. O-O-O": "Roque grande.",
+    "8... Nh5": "O cavalo vai para h5.",
+    "10. Bxg5": "Captura o peão de g5.",
+    "10... Bxe5": "Captura o cavalo de e5.",
+    "11... Ng7": "O cavalo vai para g7.",
+    "12. exd4": "Captura o peão de d4 e ataca o bispo de e5.",
+    "13. dxe5": "Captura o bispo de e5.",
+    "13... Bxd1": "Captura a torre de d1.",
+    "14. Nd5": "14.Nd5! — O cavalo vai para d5.",
+    "15... Bf3": "O bispo vai para f3."
+   }
+  },
+  {
+   "id": "c04",
+   "coluna": 4,
+   "grupo": "be7",
+   "nome": "3...Nf6 4.e3 c5 5.Nbd2 Nc6 6.c3 Be7 7.Bd3 O-O 8.h4 Nh5 9.Bxh7+",
+   "lances": "1. d4 d5 2. Nf3 e6 3. Bf4 Nf6 4. e3 c5 5. Nbd2 Nc6 6. c3 Be7 7. Bd3 O-O 8. h4 Nh5 9. Bxh7+ Kxh7 10. Ng5+ Kg6 11. Be5 f6 12. Qc2+ f5 13. g4 Nxe5 14. gxh5+ Kh6 15. dxe5",
+   "avaliacao": null,
+   "resumo": "O sacrifício em h7 com o bispo preso em h5 pelo cavalo: a chave é 11.Be5!, sem o qual não funcionaria. O autor lembra que o sistema também é questão de atitude: quem o joga deve estar convencido dele. Partida Pereyra–Albertoni, por correspondência, 1979 (1–0).",
+   "dicas": {
+    "8... Nh5": "É melhor 8...cxd4.",
+    "9. Bxh7+": "9.Bxh7+!! — A diferença em relação às ideias das notas é um lance-chave mais adiante, sem o qual o sacrifício não funcionaria.",
+    "11. Be5": "11.Be5! — A chave!",
+    "11... f6": "11...f6? — Uma defesa melhor era 11...f5, ou primeiro 11...cxd4, com a troca em e5 e depois …f5.",
+    "3... Nf6": "O cavalo vai para f6.",
+    "4. e3": "Avança o peão para e3.",
+    "4... c5": "Avança o peão para c5.",
+    "5. Nbd2": "O cavalo vai para d2.",
+    "5... Nc6": "O cavalo vai para c6.",
+    "6. c3": "Avança o peão para c3.",
+    "6... Be7": "O bispo vai para e7.",
+    "7. Bd3": "O bispo vai para d3.",
+    "7... O-O": "Roque pequeno.",
+    "8. h4": "Avança o peão para h4.",
+    "9... Kxh7": "Retoma em h7.",
+    "10. Ng5+": "O cavalo vai para g5 e dá xeque.",
+    "10... Kg6": "O rei vai para g6 e defende o cavalo de h5.",
+    "12. Qc2+": "12.Qc2+! — A dama vai para c2 e dá xeque.",
+    "12... f5": "Avança o peão para f5.",
+    "13. g4": "Avança o peão para g4 e ataca o cavalo de h5.",
+    "13... Nxe5": "Captura o bispo de e5 e ataca o peão de g4.",
+    "14. gxh5+": "Captura o cavalo de h5 e dá xeque.",
+    "14... Kh6": "O rei vai para h6.",
+    "15. dxe5": "Captura o cavalo de e5."
+   }
+  },
+  {
+   "id": "c05",
+   "coluna": 5,
+   "grupo": "be7",
+   "nome": "4.e3 Be7 5.Nbd2 O-O 6.Bd3 b6 7.Ne5 Bb7 8.Qf3 Nbd7 9.h4",
+   "lances": "1. d4 d5 2. Nf3 e6 3. Bf4 Nf6 4. e3 Be7 5. Nbd2 O-O 6. Bd3 b6 7. Ne5 Bb7 8. Qf3 Nbd7 9. h4 Nxe5 10. dxe5 Nd7 11. O-O-O Nc5 12. Bxh7+ Kxh7 13. Qh5+ Kg8 14. Nf3 f6 15. Ng5 fxg5",
+   "avaliacao": null,
+   "resumo": "A dama em f3, o peão em h4 e o roque grande: tudo mira o rei. Vêm o sacrifício em h7 e depois o do cavalo em g5, para abrir a coluna h. O livro mostra que o sacrifício já podia ser examinado um lance antes. Uma partida maravilhosa, na avaliação do autor. Partida Kovacevic–O'Donnell, Toronto 1990 (1–0).",
+   "dicas": {
+    "11. O-O-O": "Aqui já valia examinar o sacrifício 11.Bxh7+, que os comentaristas deixaram passar.",
+    "14... f6": "14...g6? é inútil: 15.Qh6 e 16.Ng5.",
+    "4... Be7": "O bispo vai para e7.",
+    "5. Nbd2": "O cavalo vai para d2.",
+    "5... O-O": "Roque pequeno.",
+    "6. Bd3": "O bispo vai para d3.",
+    "6... b6": "Avança o peão para b6.",
+    "7. Ne5": "O cavalo vai para e5.",
+    "7... Bb7": "O bispo vai para b7.",
+    "8. Qf3": "A dama vai para f3.",
+    "8... Nbd7": "O cavalo vai para d7 e oferece a troca dos cavalos.",
+    "9. h4": "Avança o peão para h4.",
+    "9... Nxe5": "Captura o cavalo de e5 e ataca a dama de f3.",
+    "10. dxe5": "Retoma em e5 e ataca o cavalo de f6.",
+    "10... Nd7": "O cavalo vai para d7.",
+    "11... Nc5": "O cavalo vai para c5.",
+    "12. Bxh7+": "12.Bxh7+!? — Captura o peão de h7 e dá xeque.",
+    "12... Kxh7": "Retoma em h7.",
+    "13. Qh5+": "A dama vai para h5 e dá xeque.",
+    "13... Kg8": "O rei vai para g8.",
+    "14. Nf3": "O cavalo vai para f3.",
+    "15. Ng5": "15.Ng5! — O cavalo vai para g5.",
+    "15... fxg5": "Captura o cavalo de g5 e ataca o bispo de f4."
+   }
+  },
+  {
+   "id": "c06",
+   "coluna": 6,
+   "grupo": "be7",
+   "nome": "4.e3 Be7 5.Nbd2 Nbd7 6.Bd3 O-O 7.Ne5 Re8 8.Qf3 Nf8 9.g4",
+   "lances": "1. d4 d5 2. Nf3 e6 3. Bf4 Nf6 4. e3 Be7 5. Nbd2 Nbd7 6. Bd3 O-O 7. Ne5 Re8 8. Qf3 Nf8 9. g4 Ng6 10. g5 Nxe5 11. Bxe5 Nd7 12. Bxh7+ Kxh7 13. Qxf7 Nxe5 14. Qh5+ Kg8 15. dxe5 Bc5",
+   "avaliacao": null,
+   "resumo": "Com f7 mal defendido, g4–g5 já é uma ameaça. Depois vem uma variação original do tema: 12.Bxh7+!! e 13.Qxf7. Partida Brameyer–Dietze, Strausberg 1971 (1–0).",
+   "dicas": {
+    "7... Re8": "Talvez 7...Ne8!?. As pretas não parecem perceber as ameaças.",
+    "9. g4": "9.g4! — Ameaça g5: repare que f7 está insuficientemente protegida.",
+    "9... Ng6": "As pretas acumulam peças no setor ameaçado, mas em vão.",
+    "10... Nxe5": "Forçado.",
+    "12. Bxh7+": "12.Bxh7+!! — Uma variação original do tema.",
+    "13. Qxf7": "As brancas sacrificaram material e há ameaças por todos os lados: vem um ataque muito forte.",
+    "13... Nxe5": "Parece forçado.",
+    "15. dxe5": "Ameaça g6.",
+    "15... Bc5": "Abre caminho para o rei.",
+    "5... Nbd7": "O cavalo vai para d7.",
+    "6. Bd3": "O bispo vai para d3.",
+    "6... O-O": "Roque pequeno.",
+    "7. Ne5": "7.Ne5! — O cavalo vai para e5 e oferece a troca dos cavalos.",
+    "8. Qf3": "A dama vai para f3.",
+    "8... Nf8": "O cavalo vai para f8.",
+    "10. g5": "Avança o peão para g5 e ataca o cavalo de f6.",
+    "11. Bxe5": "Retoma em e5.",
+    "11... Nd7": "O cavalo vai para d7.",
+    "12... Kxh7": "Retoma em h7.",
+    "14. Qh5+": "14.Qh5+! — A dama vai para h5, dá xeque e defende o peão de g5.",
+    "14... Kg8": "O rei vai para g8."
+   }
+  },
+  {
+   "id": "c07",
+   "coluna": 7,
+   "grupo": "bd6",
+   "nome": "3.Bf4 e6 4.e3 c5 5.Nbd2 Nc6 6.c3 Bd6 7.Ne5",
+   "lances": "1. Nf3 Nf6 2. d4 d5 3. Bf4 e6 4. e3 c5 5. Nbd2 Nc6 6. c3 Bd6 7. Ne5 O-O 8. Bd3 Qc7 9. Ndf3 Ne4 10. Bg3 g6 11. Bxe4 dxe4 12. Nd2 cxd4 13. Nxc6 dxe3 14. Nxe4 Bxg3 15. hxg3 Qxc6",
+   "avaliacao": null,
+   "resumo": "No estilo de Pereyra contra …Bd6. As pretas precisam ocupar e4. Com 11.Bxe4 as brancas abandonam o ataque ao rei para chegar a um final de cavalo contra o bispo da dama ruim das pretas. Estas erraram com 15...Qxc6, sem ver o 20º lance das brancas. Partida Needleman–Vega, Buenos Aires 1996 (1–0).",
+   "dicas": {
+    "7. Ne5": "No estilo de Pereyra.",
+    "9... Ne4": "9...Ne4! — As pretas precisam ocupar e4.",
+    "10... g6": "Obriga as brancas a fazer algo contra a ameaça …Nxg3 e …Nxe5, que ganha um peão.",
+    "11. Bxe4": "11.Bxe4!? — As brancas deixam o espírito de combinação e de ataque ao rei para chegar a um final de cavalo contra o bispo da dama ruim das pretas, explica Needleman.",
+    "13. Nxc6": "Uma tentativa de criar problemas.",
+    "15... Qxc6": "15...Qxc6? — Um favor às brancas: na verdade, as pretas não viram o 20º lance do adversário. Precisavam de 15...exf2+!.",
+    "1. Nf3": "O cavalo vai para f3.",
+    "1... Nf6": "O cavalo vai para f6.",
+    "2. d4": "Avança o peão para d4.",
+    "2... d5": "Avança o peão para d5.",
+    "3. Bf4": "O bispo vai para f4.",
+    "3... e6": "Avança o peão para e6.",
+    "4. e3": "Avança o peão para e3.",
+    "4... c5": "Avança o peão para c5.",
+    "5. Nbd2": "O cavalo vai para d2.",
+    "5... Nc6": "O cavalo vai para c6.",
+    "6. c3": "Avança o peão para c3.",
+    "6... Bd6": "O bispo vai para d6 e oferece a troca dos bispos.",
+    "7... O-O": "Roque pequeno.",
+    "8. Bd3": "O bispo vai para d3.",
+    "8... Qc7": "A dama vai para c7.",
+    "9. Ndf3": "O cavalo vai para f3.",
+    "10. Bg3": "O bispo vai para g3.",
+    "11... dxe4": "Retoma em e4 e ataca o cavalo de f3.",
+    "12. Nd2": "O cavalo vai para d2 e ataca o peão de e4.",
+    "12... cxd4": "12...cxd4! — Captura o peão de d4.",
+    "13... dxe3": "Captura o peão de e3 e ataca o cavalo de d2.",
+    "14. Nxe4": "Captura o peão de e4.",
+    "14... Bxg3": "Captura o bispo de g3.",
+    "15. hxg3": "Retoma em g3."
+   }
+  },
+  {
+   "id": "c08",
+   "coluna": 8,
+   "grupo": "be7",
+   "nome": "2.Bf4 Nf6 3.e3 e6 4.Nd2 Be7 5.Bd3 O-O 6.Ngf3 c5 7.c3 b6 8.Ne5 Bb7 9.Qf3 Nc6 10.Qh3",
+   "lances": "1. d4 d5 2. Bf4 Nf6 3. e3 e6 4. Nd2 Be7 5. Bd3 O-O 6. Ngf3 c5 7. c3 b6 8. Ne5 Bb7 9. Qf3 Nc6 10. Qh3 g6 11. Bh6 Re8 12. f4 Nd7 13. O-O f5 14. Ndf3 Ncxe5 15. fxe5 Bf8",
+   "avaliacao": "±",
+   "resumo": "Uma Stonewall com o bispo da dama fora da cadeia de peões. As pretas respondem com a contra-Stonewall, …f5, e as brancas precisam atacar avançando g4 no momento certo. No fim as pretas ficam com o bispo mau, e as brancas com o bom. Partida Pribyl–Penrose, Nice 1974 (1–0).",
+   "dicas": {
+    "12. f4": "Chega-se a uma posição conhecida.",
+    "15. fxe5": "Uma Stonewall com o bispo da dama fora da cadeia de peões. A conhecida contra-Stonewall das pretas, …f5, obriga as brancas a atacar com o avanço g4 no momento oportuno.",
+    "15... Bf8": "A defesa obriga as pretas a esta troca, mas agora elas ficam com o bispo mau, enquanto as brancas ainda têm o bom.",
+    "2. Bf4": "O bispo vai para f4.",
+    "2... Nf6": "O cavalo vai para f6.",
+    "3. e3": "Avança o peão para e3.",
+    "3... e6": "Avança o peão para e6.",
+    "4. Nd2": "O cavalo vai para d2.",
+    "4... Be7": "O bispo vai para e7.",
+    "5. Bd3": "O bispo vai para d3.",
+    "5... O-O": "Roque pequeno.",
+    "6. Ngf3": "O cavalo vai para f3.",
+    "6... c5": "Avança o peão para c5.",
+    "7. c3": "Avança o peão para c3.",
+    "7... b6": "Avança o peão para b6.",
+    "8. Ne5": "O cavalo vai para e5.",
+    "8... Bb7": "O bispo vai para b7.",
+    "9. Qf3": "A dama vai para f3.",
+    "9... Nc6": "O cavalo vai para c6 e oferece a troca dos cavalos.",
+    "10. Qh3": "A dama vai para h3.",
+    "10... g6": "Avança o peão para g6.",
+    "11. Bh6": "O bispo vai para h6 e ataca a torre de f8.",
+    "11... Re8": "A torre vai para e8.",
+    "12... Nd7": "O cavalo vai para d7 e oferece a troca dos cavalos.",
+    "13. O-O": "Roque pequeno.",
+    "13... f5": "13...f5!? — Avança o peão para f5.",
+    "14. Ndf3": "O cavalo vai para f3.",
+    "14... Ncxe5": "Captura o cavalo de e5, oferece a troca dos cavalos e ataca o bispo de d3."
+   }
+  }
+ ],
+ "notas": [
+  {
+   "id": "c01-a",
+   "nota": "a",
+   "rotulo": "(a)",
+   "coluna": 1,
+   "linhaBase": "c01",
+   "desvioNoLance": 13,
+   "lances": "1. d4 e6 2. Nf3 Nf6 3. Bf4 d5 4. e3 Bd6 5. Ne5 O-O 6. Nd2 c5 7. Bg3",
+   "avaliacao": null,
+   "foraDoTreino": true,
+   "comentario": "Também é possível. O livro anota 7.Bg3!?.",
+   "dicas": {
+    "7. Bg3": "O bispo vai para g3."
+   }
+  },
+  {
+   "id": "c01-b",
+   "nota": "b",
+   "rotulo": "(b)",
+   "coluna": 1,
+   "linhaBase": "c01",
+   "desvioNoLance": 18,
+   "lances": "1. d4 e6 2. Nf3 Nf6 3. Bf4 d5 4. e3 Bd6 5. Ne5 O-O 6. Nd2 c5 7. c3 Nc6 8. Bd3 Qc7 9. Ndf3 Nd7 10. Bxh7+ Kxh7 11. Nxd7 Qxd7 12. Ng5+ Kg6 13. Qg4 Bxf4 14. exf4 Re8 15. dxc5 f6 16. Ne4+ Kh7 17. O-O-O",
+   "avaliacao": "∞",
+   "comentario": "Mantém a pressão em e5, mas entra em caminhos muito perigosos: 10.Bxh7+!? ou 10.Ng5!. O livro anota 9...Nd7!?. Também: 11...Bxf4 12.Nxf8+.",
+   "dicas": {
+    "9... Nd7": "O cavalo vai para d7 e oferece a troca dos cavalos."
+   }
+  },
+  {
+   "id": "c01-b-1",
+   "nota": "b",
+   "rotulo": "(b) 1",
+   "coluna": 1,
+   "linhaBase": "c01-b",
+   "desvioNoLance": 19,
+   "lances": "1. d4 e6 2. Nf3 Nf6 3. Bf4 d5 4. e3 Bd6 5. Ne5 O-O 6. Nd2 c5 7. c3 Nc6 8. Bd3 Qc7 9. Ndf3 Nd7 10. Ng5 Nf6 11. Ng4",
+   "avaliacao": null,
+   "foraDoTreino": true,
+   "comentario": "O livro dá clara vantagem às brancas. O livro anota 10.Ng5!.",
+   "dicas": {
+    "10. Ng5": "O cavalo vai para g5."
+   }
+  },
+  {
+   "id": "c01-b-2",
+   "nota": "b",
+   "rotulo": "(b) 2",
+   "coluna": 1,
+   "linhaBase": "c01-b",
+   "desvioNoLance": 21,
+   "lances": "1. d4 e6 2. Nf3 Nf6 3. Bf4 d5 4. e3 Bd6 5. Ne5 O-O 6. Nd2 c5 7. c3 Nc6 8. Bd3 Qc7 9. Ndf3 Nd7 10. Bxh7+ Kxh7 11. Ng5+ Kg8 12. Nxd7 Bxf4 13. exf4 Qxd7 14. Qh5 Re8 15. dxc5 e5 16. Qh7+ Kf8 17. Qh8+ Ke7 18. Qxg7 Qf5 19. h4 Qxf4 20. Rd1 Bg4 21. f3 Bh5",
+   "avaliacao": null,
+   "foraDoTreino": true,
+   "comentario": "Variante que o livro mostra sem avaliação.",
+   "dicas": {
+    "11. Ng5+": "O cavalo vai para g5 e dá xeque."
+   }
+  },
+  {
+   "id": "c01-b-4",
+   "nota": "b",
+   "rotulo": "(b) 4",
+   "coluna": 1,
+   "linhaBase": "c01-b",
+   "desvioNoLance": 30,
+   "lances": "1. d4 e6 2. Nf3 Nf6 3. Bf4 d5 4. e3 Bd6 5. Ne5 O-O 6. Nd2 c5 7. c3 Nc6 8. Bd3 Qc7 9. Ndf3 Nd7 10. Bxh7+ Kxh7 11. Nxd7 Qxd7 12. Ng5+ Kg6 13. Qg4 Bxf4 14. exf4 Re8 15. dxc5 e5 16. Ne6+ Kf6 17. Qg5+ Kxe6 18. f5#",
+   "avaliacao": null,
+   "comentario": "Variante que o livro mostra sem avaliação.",
+   "dicas": {
+    "15... e5": "Avança o peão para e5."
+   }
+  },
+  {
+   "id": "c01-c",
+   "nota": "c",
+   "rotulo": "(c)",
+   "coluna": 1,
+   "linhaBase": "c01",
+   "desvioNoLance": 21,
+   "lances": "1. d4 e6 2. Nf3 Nf6 3. Bf4 d5 4. e3 Bd6 5. Ne5 O-O 6. Nd2 c5 7. c3 Nc6 8. Bd3 Qc7 9. Ndf3 b6 10. h4 Bb7 11. Ng5 h6",
+   "avaliacao": null,
+   "foraDoTreino": true,
+   "comentario": "Duvidoso, por causa de …h6. O livro anota 11.Ng5?!.",
+   "dicas": {
+    "11. Ng5": "O cavalo vai para g5."
+   }
+  },
+  {
+   "id": "c01-d",
+   "nota": "d",
+   "rotulo": "(d)",
+   "coluna": 1,
+   "linhaBase": "c01",
+   "desvioNoLance": 25,
+   "lances": "1. d4 e6 2. Nf3 Nf6 3. Bf4 d5 4. e3 Bd6 5. Ne5 O-O 6. Nd2 c5 7. c3 Nc6 8. Bd3 Qc7 9. Ndf3 b6 10. h4 Bb7 11. Qe2 c4 12. Bc2 Rfe8 13. Rh3",
+   "avaliacao": null,
+   "foraDoTreino": true,
+   "comentario": "Também possível.",
+   "dicas": {
+    "13. Rh3": "A torre vai para h3."
+   }
+  },
+  {
+   "id": "c01-e",
+   "nota": "e",
+   "rotulo": "(e)",
+   "coluna": 1,
+   "linhaBase": "c01",
+   "desvioNoLance": 26,
+   "lances": "1. d4 e6 2. Nf3 Nf6 3. Bf4 d5 4. e3 Bd6 5. Ne5 O-O 6. Nd2 c5 7. c3 Nc6 8. Bd3 Qc7 9. Ndf3 b6 10. h4 Bb7 11. Qe2 c4 12. Bc2 Rfe8 13. g4 Bxe5 14. Nxe5 Nxe5 15. Bxe5 Qe7 16. g5",
+   "avaliacao": "⩲",
+   "comentario": "As brancas retomam em e5 e avançam g5, um pouco melhor. Também: 14.dxe5 Nd7.",
+   "dicas": {
+    "13... Bxe5": "Captura o cavalo de e5 e oferece a troca dos bispos."
+   }
+  },
+  {
+   "id": "c02-a",
+   "nota": "a",
+   "rotulo": "(a)",
+   "coluna": 2,
+   "linhaBase": "c02",
+   "desvioNoLance": 7,
+   "lances": "1. d4 d5 2. Nf3 e6 3. Bf4 Bd6 4. Bxd6 Qxd6 5. c3 c5 6. e3 Nf6 7. Nbd2 Nc6 8. Bd3 O-O 9. O-O Bd7 10. a3 a6 11. b4 cxd4 12. cxd4 Na7 13. Qb3 Rfc8 14. Rfc1 Rxc1+",
+   "avaliacao": null,
+   "foraDoTreino": true,
+   "comentario": "Não parece bom trocar os bispos.",
+   "dicas": {
+    "4. Bxd6": "Captura o bispo de d6."
+   }
+  },
+  {
+   "id": "c02-a-1",
+   "nota": "a",
+   "rotulo": "(a) 1",
+   "coluna": 2,
+   "linhaBase": "c02-a",
+   "desvioNoLance": 8,
+   "lances": "1. d4 d5 2. Nf3 e6 3. Bf4 Bd6 4. Bxd6 cxd6 5. c3 Nf6 6. Nbd2 O-O 7. Qc2 Nc6 8. e3 e5 9. dxe5 dxe5 10. e4 d4 11. Bb5",
+   "avaliacao": "=",
+   "referencia": "Michaud–Constantineau, Quebec 2001",
+   "foraDoTreino": true,
+   "comentario": "Variante do livro: a posição fica igual.",
+   "dicas": {
+    "4... cxd6": "Retoma em d6."
+   }
+  },
+  {
+   "id": "c02-a-2",
+   "nota": "a",
+   "rotulo": "(a) 2",
+   "coluna": 2,
+   "linhaBase": "c02-a",
+   "desvioNoLance": 15,
+   "lances": "1. d4 d5 2. Nf3 e6 3. Bf4 Bd6 4. Bxd6 Qxd6 5. c3 c5 6. e3 Nf6 7. Nbd2 Nc6 8. Bb5 O-O 9. O-O Ne7 10. Ne5 a6 11. Bd3",
+   "avaliacao": "⩲",
+   "referencia": "Ipek–Kose, Istanbul 2001",
+   "foraDoTreino": true,
+   "comentario": "Variante do livro: as brancas ficam um pouco melhor.",
+   "dicas": {
+    "8. Bb5": "O bispo vai para b5."
+   }
+  },
+  {
+   "id": "c02-b",
+   "nota": "b",
+   "rotulo": "(b)",
+   "coluna": 2,
+   "linhaBase": "c02",
+   "desvioNoLance": 8,
+   "lances": "1. d4 d5 2. Nf3 e6 3. Bf4 Bd6 4. e3 Bxf4 5. exf4 c5 6. c3 cxd4 7. Nxd4 Nc6 8. Nxc6 bxc6 9. Nd2 Qb6 10. b3 Nf6 11. Bd3 Ba6",
+   "avaliacao": "=",
+   "referencia": "Diehl–Schröder, Senden 1999",
+   "comentario": "Uma alternativa. O livro anota 6...cxd4?!.",
+   "dicas": {
+    "4... Bxf4": "Captura o bispo de f4."
+   }
+  },
+  {
+   "id": "c02-b-1",
+   "nota": "b",
+   "rotulo": "(b) 1",
+   "coluna": 2,
+   "linhaBase": "c02-b",
+   "desvioNoLance": 10,
+   "lances": "1. d4 d5 2. Nf3 e6 3. Bf4 Bd6 4. e3 Bxf4 5. exf4 Nf6 6. Bd3 Qd6 7. Qc1 c5 8. dxc5 Qxc5 9. O-O O-O 10. Nbd2 Nc6 11. Nb3 Qd6 12. c3",
+   "avaliacao": "=",
+   "referencia": "Montenegro Monteiro–Gomes Brandao, Fortaleza 1999",
+   "comentario": "Variante do livro: a posição fica igual.",
+   "dicas": {
+    "5... Nf6": "O cavalo vai para f6."
+   }
+  },
+  {
+   "id": "c02-b-2",
+   "nota": "b",
+   "rotulo": "(b) 2",
+   "coluna": 2,
+   "linhaBase": "c02-b",
+   "desvioNoLance": 10,
+   "lances": "1. d4 d5 2. Nf3 e6 3. Bf4 Bd6 4. e3 Bxf4 5. exf4 Qd6 6. Qc1 Nd7 7. Bd3 c5 8. O-O Ngf6 9. c3 O-O 10. Re1 Re8 11. Ne5 Nf8",
+   "avaliacao": "⩲",
+   "referencia": "Alekhine–Rivier, Berne 1932",
+   "comentario": "Variante do livro: as brancas ficam um pouco melhor. O livro anota 11.Ne5!?.",
+   "dicas": {
+    "5... Qd6": "A dama vai para d6 e ataca o peão de f4."
+   }
+  },
+  {
+   "id": "c02-b-2-1",
+   "nota": "b",
+   "rotulo": "(b) 2.1",
+   "coluna": 2,
+   "linhaBase": "c02-b-2",
+   "desvioNoLance": 11,
+   "lances": "1. d4 d5 2. Nf3 e6 3. Bf4 Bd6 4. e3 Bxf4 5. exf4 Qd6 6. Qd2 Ne7 7. Bd3 c5 8. dxc5 Qxc5",
+   "avaliacao": "⩲",
+   "referencia": "Del Bosco–Marques, Sao Paulo 1999",
+   "foraDoTreino": true,
+   "comentario": "Variante do livro: as brancas ficam um pouco melhor.",
+   "dicas": {
+    "6. Qd2": "A dama vai para d2 e defende o peão de f4."
+   }
+  },
+  {
+   "id": "c02-b-3",
+   "nota": "b",
+   "rotulo": "(b) 3",
+   "coluna": 2,
+   "linhaBase": "c02-b",
+   "desvioNoLance": 11,
+   "lances": "1. d4 d5 2. Nf3 e6 3. Bf4 Bd6 4. e3 Bxf4 5. exf4 c5 6. dxc5 Qa5+ 7. c3 Qxc5 8. Bd3 Nf6 9. O-O O-O",
+   "avaliacao": "=",
+   "referencia": "Bogoljubow–Marshall, New York 1924",
+   "foraDoTreino": true,
+   "comentario": "Variante do livro: a posição fica igual.",
+   "dicas": {
+    "6. dxc5": "Captura o peão de c5."
+   }
+  },
+  {
+   "id": "c02-b-4",
+   "nota": "b",
+   "rotulo": "(b) 4",
+   "coluna": 2,
+   "linhaBase": "c02-b",
+   "desvioNoLance": 13,
+   "lances": "1. d4 d5 2. Nf3 e6 3. Bf4 Bd6 4. e3 Bxf4 5. exf4 c5 6. c3 cxd4 7. Qxd4 Nf6 8. Na3 Nc6 9. Bb5 Bd7 10. Qe3",
+   "avaliacao": "=",
+   "referencia": "Köhler–Drent, Soest 1999",
+   "foraDoTreino": true,
+   "comentario": "Variante do livro: a posição fica igual.",
+   "dicas": {
+    "7. Qxd4": "Retoma em d4 e ataca o peão de g7."
+   }
+  },
+  {
+   "id": "c02-c",
+   "nota": "c",
+   "rotulo": "(c)",
+   "coluna": 2,
+   "linhaBase": "c02",
+   "desvioNoLance": 8,
+   "lances": "1. d4 d5 2. Nf3 e6 3. Bf4 Bd6 4. e3 Nf6 5. Bg5 Nbd7 6. Nbd2 e5 7. e4 exd4 8. Nxd4 h6",
+   "avaliacao": null,
+   "referencia": "Graf-Stevenson–Mora Iturralde, Buenos Aires 1939",
+   "comentario": "Outra alternativa.",
+   "dicas": {
+    "4... Nf6": "O cavalo vai para f6."
+   }
+  },
+  {
+   "id": "c02-c-1",
+   "nota": "c",
+   "rotulo": "(c) 1",
+   "coluna": 2,
+   "linhaBase": "c02-c",
+   "desvioNoLance": 9,
+   "lances": "1. d4 d5 2. Nf3 e6 3. Bf4 Bd6 4. e3 Nf6 5. Bd3 c5 6. dxc5 Bxc5 7. O-O Nc6 8. Nbd2 O-O 9. e4",
+   "avaliacao": "=",
+   "referencia": "Wohl–Pecorelli Garcia, Santa Clara 2001",
+   "foraDoTreino": true,
+   "comentario": "Variante do livro: a posição fica igual.",
+   "dicas": {
+    "5. Bd3": "O bispo vai para d3."
+   }
+  },
+  {
+   "id": "c02-d",
+   "nota": "d",
+   "rotulo": "(d)",
+   "coluna": 2,
+   "linhaBase": "c02",
+   "desvioNoLance": 8,
+   "lances": "1. d4 d5 2. Nf3 e6 3. Bf4 Bd6 4. e3 c5 5. Nc3 Bxf4 6. exf4 Qa5 7. Bb5+ Bd7 8. Qe2 cxd4 9. Nxd4 Nf6",
+   "avaliacao": "⩲",
+   "referencia": "Schlechter–Johner, Bad Pistyan 1912",
+   "comentario": "Outra alternativa.",
+   "dicas": {
+    "4... c5": "Avança o peão para c5."
+   }
+  },
+  {
+   "id": "c02-e",
+   "nota": "e",
+   "rotulo": "(e)",
+   "coluna": 2,
+   "linhaBase": "c02",
+   "desvioNoLance": 17,
+   "lances": "1. d4 d5 2. Nf3 e6 3. Bf4 Bd6 4. e3 Nd7 5. Nbd2 Qe7 6. c3 e5 7. dxe5 Nxe5 8. Nxe5 Bxe5 9. Bd3 Bxf4 10. Qa4+ c6 11. Qxf4",
+   "avaliacao": "⩲",
+   "foraDoTreino": true,
+   "comentario": "Também podia ser considerado.",
+   "dicas": {
+    "9. Bd3": "O bispo vai para d3."
+   }
+  },
+  {
+   "id": "c03-a",
+   "nota": "a",
+   "rotulo": "(a)",
+   "coluna": 3,
+   "linhaBase": "c03",
+   "desvioNoLance": 10,
+   "lances": "1. d4 Nf6 2. Nf3 g6 3. Bf4 Bg7 4. Nc3 d5 5. Qd2 Ne4 6. Nxe4 dxe4 7. Ne5 g5 8. Bxg5 f6 9. Bh6 Bxh6 10. Qxh6 fxe5 11. Qh5+",
+   "avaliacao": null,
+   "comentario": "As brancas têm grande iniciativa, segundo Gennady Nesis.",
+   "dicas": {
+    "5... Ne4": "O cavalo vai para e4, oferece a troca dos cavalos e ataca a dama de d2."
+   }
+  },
+  {
+   "id": "c03-b",
+   "nota": "b",
+   "rotulo": "(b)",
+   "coluna": 3,
+   "linhaBase": "c03",
+   "desvioNoLance": 17,
+   "lances": "1. d4 Nf6 2. Nf3 g6 3. Bf4 Bg7 4. Nc3 d5 5. Qd2 O-O 6. Ne5 c5 7. dxc5 d4 8. O-O-O Nh5 9. Nf3 Nxf4 10. Qxf4 dxc3 11. Rxd8 cxb2+ 12. Kb1 Rxd8 13. Ne5 Be6 14. Nd3 Rd4 15. e4 Bxa2+",
+   "avaliacao": null,
+   "foraDoTreino": true,
+   "comentario": "As pretas respondem 9...Nxf4 e 10...dxc3!. O livro anota 15...Bxa2+!.",
+   "dicas": {
+    "9. Nf3": "O cavalo vai para f3."
+   }
+  },
+  {
+   "id": "c03-c",
+   "nota": "c",
+   "rotulo": "(c)",
+   "coluna": 3,
+   "linhaBase": "c03",
+   "desvioNoLance": 18,
+   "lances": "1. d4 Nf6 2. Nf3 g6 3. Bf4 Bg7 4. Nc3 d5 5. Qd2 O-O 6. Ne5 c5 7. dxc5 d4 8. O-O-O Nh5 9. e3 Nxf4 10. exf4 Nc6 11. Nxc6 bxc6 12. Na4",
+   "avaliacao": "⩲",
+   "comentario": "Daria às pretas compensação muito pequena pelo peão perdido, segundo Sande.",
+   "dicas": {
+    "9... Nxf4": "Captura o bispo de f4."
+   }
+  },
+  {
+   "id": "c03-d",
+   "nota": "d",
+   "rotulo": "(d)",
+   "coluna": 3,
+   "linhaBase": "c03",
+   "desvioNoLance": 22,
+   "lances": "1. d4 Nf6 2. Nf3 g6 3. Bf4 Bg7 4. Nc3 d5 5. Qd2 O-O 6. Ne5 c5 7. dxc5 d4 8. O-O-O Nh5 9. e3 g5 10. Bxg5 Bxe5 11. g4 Bxg4 12. Rg1 Bxd1 13. Bxe7+ Kh8 14. Bxd8",
+   "avaliacao": null,
+   "comentario": "As brancas ganham. Também: 12...Qd7 13.exd4.",
+   "dicas": {
+    "11... Bxg4": "Captura o peão de g4 e ataca a torre de d1."
+   }
+  },
+  {
+   "id": "c03-e",
+   "nota": "e",
+   "rotulo": "(e)",
+   "coluna": 3,
+   "linhaBase": "c03",
+   "desvioNoLance": 24,
+   "lances": "1. d4 Nf6 2. Nf3 g6 3. Bf4 Bg7 4. Nc3 d5 5. Qd2 O-O 6. Ne5 c5 7. dxc5 d4 8. O-O-O Nh5 9. e3 g5 10. Bxg5 Bxe5 11. g4 Ng7 12. exd4 Bf6 13. Bxf6 exf6 14. h3",
+   "avaliacao": null,
+   "comentario": "Resposta indicada por Nesis.",
+   "dicas": {
+    "12... Bf6": "O bispo vai para f6 e oferece a troca dos bispos."
+   }
+  },
+  {
+   "id": "c03-f",
+   "nota": "f",
+   "rotulo": "(f)",
+   "coluna": 3,
+   "linhaBase": "c03",
+   "desvioNoLance": 24,
+   "lances": "1. d4 Nf6 2. Nf3 g6 3. Bf4 Bg7 4. Nc3 d5 5. Qd2 O-O 6. Ne5 c5 7. dxc5 d4 8. O-O-O Nh5 9. e3 g5 10. Bxg5 Bxe5 11. g4 Ng7 12. exd4 Bc7 13. Bh6",
+   "avaliacao": null,
+   "comentario": "Resposta indicada por Nesis.",
+   "dicas": {
+    "12... Bc7": "O bispo vai para c7."
+   }
+  },
+  {
+   "id": "c03-g",
+   "nota": "g",
+   "rotulo": "(g)",
+   "coluna": 3,
+   "linhaBase": "c03",
+   "desvioNoLance": 28,
+   "lances": "1. d4 Nf6 2. Nf3 g6 3. Bf4 Bg7 4. Nc3 d5 5. Qd2 O-O 6. Ne5 c5 7. dxc5 d4 8. O-O-O Nh5 9. e3 g5 10. Bxg5 Bxe5 11. g4 Ng7 12. exd4 Bxg4 13. dxe5 Bxd1 14. Nd5 Bf3 15. Nxe7+ Kh8 16. Bd3 Bxh1 17. Bf6",
+   "avaliacao": null,
+   "comentario": "Ruim para as pretas. O livro anota 16.Bd3!.",
+   "dicas": {
+    "14... Bf3": "O bispo vai para f3 e ataca a torre de h1."
+   }
+  },
+  {
+   "id": "c03-h",
+   "nota": "h",
+   "rotulo": "(h)",
+   "coluna": 3,
+   "linhaBase": "c03",
+   "desvioNoLance": 29,
+   "lances": "1. d4 Nf6 2. Nf3 g6 3. Bf4 Bg7 4. Nc3 d5 5. Qd2 O-O 6. Ne5 c5 7. dxc5 d4 8. O-O-O Nh5 9. e3 g5 10. Bxg5 Bxe5 11. g4 Ng7 12. exd4 Bxg4 13. dxe5 Bxd1 14. Nd5 f6 15. exf6",
+   "avaliacao": null,
+   "foraDoTreino": true,
+   "comentario": "O lance que Sande esperava, com posição muito pouco clara.",
+   "dicas": {
+    "15. exf6": "Captura o peão de f6 e ataca o cavalo de g7."
+   }
+  },
+  {
+   "id": "c03-i",
+   "nota": "i",
+   "rotulo": "(i)",
+   "coluna": 3,
+   "linhaBase": "c03",
+   "desvioNoLance": 30,
+   "lances": "1. d4 Nf6 2. Nf3 g6 3. Bf4 Bg7 4. Nc3 d5 5. Qd2 O-O 6. Ne5 c5 7. dxc5 d4 8. O-O-O Nh5 9. e3 g5 10. Bxg5 Bxe5 11. g4 Ng7 12. exd4 Bxg4 13. dxe5 Bxd1 14. Nd5 f6 15. Rg1 fxg5 16. Qxg5 Rf7 17. e6 Qf8 18. exf7+ Qxf7 19. Bc4",
+   "avaliacao": null,
+   "comentario": "As brancas ganham material e mantêm o ataque.",
+   "dicas": {
+    "15... fxg5": "Captura o bispo de g5."
+   }
+  },
+  {
+   "id": "c03-j",
+   "nota": "j",
+   "rotulo": "(j)",
+   "coluna": 3,
+   "linhaBase": "c03",
+   "desvioNoLance": 30,
+   "lances": "1. d4 Nf6 2. Nf3 g6 3. Bf4 Bg7 4. Nc3 d5 5. Qd2 O-O 6. Ne5 c5 7. dxc5 d4 8. O-O-O Nh5 9. e3 g5 10. Bxg5 Bxe5 11. g4 Ng7 12. exd4 Bxg4 13. dxe5 Bxd1 14. Nd5 f6 15. Rg1 Kh8 16. Bh6 Rg8 17. Qxd1",
+   "avaliacao": null,
+   "comentario": "A dama toma o bispo em d1.",
+   "dicas": {
+    "15... Kh8": "O rei vai para h8."
+   }
+  },
+  {
+   "id": "c04-b",
+   "nota": "b",
+   "rotulo": "(b)",
+   "coluna": 4,
+   "linhaBase": "c04",
+   "desvioNoLance": 16,
+   "lances": "1. d4 d5 2. Nf3 e6 3. Bf4 Nf6 4. e3 c5 5. Nbd2 Nc6 6. c3 Be7 7. Bd3 O-O 8. h4 cxd4 9. exd4 Re8 10. Qe2 Bd6 11. Ne5 Bxe5 12. dxe5 Nd7 13. Nf3 Nf8 14. h5 d4 15. c4 Nb4 16. a3 Nxd3+ 17. Qxd3 b5",
+   "avaliacao": null,
+   "comentario": "O melhor. O livro anota 17...b5!?. Também: 16.O-O.",
+   "dicas": {
+    "8... cxd4": "Captura o peão de d4."
+   }
+  },
+  {
+   "id": "c04-c",
+   "nota": "c",
+   "rotulo": "(c)",
+   "coluna": 4,
+   "linhaBase": "c04",
+   "desvioNoLance": 16,
+   "lances": "1. d4 d5 2. Nf3 e6 3. Bf4 Nf6 4. e3 c5 5. Nbd2 Nc6 6. c3 Be7 7. Bd3 O-O 8. h4 Bd6 9. Ne5 cxd4 10. exd4 Qc7 11. Ndf3 Nh5 12. Bxh7+",
+   "avaliacao": "+−",
+   "comentario": "Também jogado. O livro anota 11...Nh5?.",
+   "dicas": {
+    "8... Bd6": "O bispo vai para d6 e oferece a troca dos bispos."
+   }
+  },
+  {
+   "id": "c04-c-1",
+   "nota": "c",
+   "rotulo": "(c) 1",
+   "coluna": 4,
+   "linhaBase": "c04-c",
+   "desvioNoLance": 18,
+   "lances": "1. d4 d5 2. Nf3 e6 3. Bf4 Nf6 4. e3 c5 5. Nbd2 Nc6 6. c3 Be7 7. Bd3 O-O 8. h4 Bd6 9. Ne5 Qc7 10. Ndf3 Ne4",
+   "avaliacao": null,
+   "comentario": "Variante que o livro mostra sem avaliação. O livro anota 9...Qc7!?.",
+   "dicas": {
+    "9... Qc7": "A dama vai para c7."
+   }
+  },
+  {
+   "id": "c04-d",
+   "nota": "d",
+   "rotulo": "(d)",
+   "coluna": 4,
+   "linhaBase": "c04",
+   "desvioNoLance": 16,
+   "lances": "1. d4 d5 2. Nf3 e6 3. Bf4 Nf6 4. e3 c5 5. Nbd2 Nc6 6. c3 Be7 7. Bd3 O-O 8. h4 h6 9. Ne5 cxd4 10. exd4 Nxe5 11. dxe5 Nd7 12. Qh5 f5 13. g4 Nc5 14. Bc2 Qe8 15. Qxe8 Rxe8 16. gxf5 exf5 17. O-O-O",
+   "avaliacao": "±",
+   "comentario": "Ruim. O livro anota 8...h6?.",
+   "dicas": {
+    "8... h6": "Avança o peão para h6."
+   }
+  },
+  {
+   "id": "c04-e",
+   "nota": "e",
+   "rotulo": "(e)",
+   "coluna": 4,
+   "linhaBase": "c04",
+   "desvioNoLance": 16,
+   "lances": "1. d4 d5 2. Nf3 e6 3. Bf4 Nf6 4. e3 c5 5. Nbd2 Nc6 6. c3 Be7 7. Bd3 O-O 8. h4 b6 9. Ng5 Bd6 10. Bxd6 Qxd6 11. f4",
+   "avaliacao": "⩱",
+   "referencia": "Linden–Luosto, Helsinki 1998",
+   "comentario": "Também jogado.",
+   "dicas": {
+    "8... b6": "Avança o peão para b6."
+   }
+  },
+  {
+   "id": "c04-f",
+   "nota": "f",
+   "rotulo": "(f)",
+   "coluna": 4,
+   "linhaBase": "c04",
+   "desvioNoLance": 22,
+   "lances": "1. d4 d5 2. Nf3 e6 3. Bf4 Nf6 4. e3 c5 5. Nbd2 Nc6 6. c3 Be7 7. Bd3 O-O 8. h4 Nh5 9. Bxh7+ Kxh7 10. Ng5+ Kg6 11. Be5 f5",
+   "avaliacao": null,
+   "comentario": "Uma defesa melhor.",
+   "dicas": {
+    "11... f5": "Avança o peão para f5."
+   }
+  },
+  {
+   "id": "c04-g",
+   "nota": "g",
+   "rotulo": "(g)",
+   "coluna": 4,
+   "linhaBase": "c04",
+   "desvioNoLance": 22,
+   "lances": "1. d4 d5 2. Nf3 e6 3. Bf4 Nf6 4. e3 c5 5. Nbd2 Nc6 6. c3 Be7 7. Bd3 O-O 8. h4 Nh5 9. Bxh7+ Kxh7 10. Ng5+ Kg6 11. Be5 cxd4",
+   "avaliacao": null,
+   "comentario": "Também melhor: trocar em e5 e depois …f5.",
+   "dicas": {
+    "11... cxd4": "Captura o peão de d4."
+   }
+  },
+  {
+   "id": "c04-h",
+   "nota": "h",
+   "rotulo": "(h)",
+   "coluna": 4,
+   "linhaBase": "c04",
+   "desvioNoLance": 26,
+   "lances": "1. d4 d5 2. Nf3 e6 3. Bf4 Nf6 4. e3 c5 5. Nbd2 Nc6 6. c3 Be7 7. Bd3 O-O 8. h4 Nh5 9. Bxh7+ Kxh7 10. Ng5+ Kg6 11. Be5 f6 12. Qc2+ f5 13. g4 Nf6 14. h5+ Kh6 15. Bf4 Qa5 16. Nxe6+ Kh7 17. Qxf5+ Kg8 18. h6 Rf7 19. g5",
+   "avaliacao": null,
+   "comentario": "As brancas ganham.",
+   "dicas": {
+    "13... Nf6": "O cavalo vai para f6 e ataca o peão de g4."
+   }
+  },
+  {
+   "id": "c04-i",
+   "nota": "i",
+   "rotulo": "(i)",
+   "coluna": 4,
+   "linhaBase": "c04",
+   "desvioNoLance": 28,
+   "lances": "1. d4 d5 2. Nf3 e6 3. Bf4 Nf6 4. e3 c5 5. Nbd2 Nc6 6. c3 Be7 7. Bd3 O-O 8. h4 Nh5 9. Bxh7+ Kxh7 10. Ng5+ Kg6 11. Be5 f6 12. Qc2+ f5 13. g4 Nxe5 14. gxh5+ Kxh5 15. dxe5",
+   "avaliacao": null,
+   "comentario": "As brancas tomam em e5.",
+   "dicas": {
+    "14... Kxh5": "Retoma em h5."
+   }
+  },
+  {
+   "id": "c05-a",
+   "nota": "a",
+   "rotulo": "(a)",
+   "coluna": 5,
+   "linhaBase": "c05",
+   "desvioNoLance": 18,
+   "lances": "1. d4 d5 2. Nf3 e6 3. Bf4 Nf6 4. e3 Be7 5. Nbd2 O-O 6. Bd3 b6 7. Ne5 Bb7 8. Qf3 Nbd7 9. h4 c5 10. O-O-O Rc8 11. g4",
+   "avaliacao": null,
+   "comentario": "As brancas rocam grande e avançam g4.",
+   "dicas": {
+    "9... c5": "Avança o peão para c5."
+   }
+  },
+  {
+   "id": "c05-b",
+   "nota": "b",
+   "rotulo": "(b)",
+   "coluna": 5,
+   "linhaBase": "c05",
+   "desvioNoLance": 21,
+   "lances": "1. d4 d5 2. Nf3 e6 3. Bf4 Nf6 4. e3 Be7 5. Nbd2 O-O 6. Bd3 b6 7. Ne5 Bb7 8. Qf3 Nbd7 9. h4 Nxe5 10. dxe5 Nd7 11. Bxh7+ Kxh7 12. Qh5+ Kg8 13. Nf3 f6 14. Ng5 fxg5 15. hxg5 Rf5 16. Qh7+ Kf7 17. g6+ Ke8 18. Qxg7 Bb4+ 19. c3 Bf8 20. Qh8 Rg5 21. Qg8 Nxe5 22. Bxe5 Kd7 23. Rh7+ Be7",
+   "avaliacao": null,
+   "foraDoTreino": true,
+   "comentario": "O sacrifício já aqui, com jogo muito interessante.",
+   "dicas": {
+    "11. Bxh7+": "Captura o peão de h7 e dá xeque."
+   }
+  },
+  {
+   "id": "c05-c",
+   "nota": "c",
+   "rotulo": "(c)",
+   "coluna": 5,
+   "linhaBase": "c05",
+   "desvioNoLance": 28,
+   "lances": "1. d4 d5 2. Nf3 e6 3. Bf4 Nf6 4. e3 Be7 5. Nbd2 O-O 6. Bd3 b6 7. Ne5 Bb7 8. Qf3 Nbd7 9. h4 Nxe5 10. dxe5 Nd7 11. O-O-O Nc5 12. Bxh7+ Kxh7 13. Qh5+ Kg8 14. Nf3 g6 15. Qh6 Re8 16. Ng5",
+   "avaliacao": null,
+   "comentario": "Inútil: 15.Qh6 e depois 16.Ng5. O livro anota 14...g6?.",
+   "dicas": {
+    "14... g6": "Avança o peão para g6 e ataca a dama de h5."
+   }
+  },
+  {
+   "id": "c06-a",
+   "nota": "a",
+   "rotulo": "(a)",
+   "coluna": 6,
+   "linhaBase": "c06",
+   "desvioNoLance": 14,
+   "lances": "1. d4 d5 2. Nf3 e6 3. Bf4 Nf6 4. e3 Be7 5. Nbd2 Nbd7 6. Bd3 O-O 7. Ne5 Ne8",
+   "avaliacao": null,
+   "comentario": "Talvez fosse melhor. O livro anota 7...Ne8!?.",
+   "dicas": {
+    "7... Ne8": "O cavalo vai para e8."
+   }
+  },
+  {
+   "id": "c06-b",
+   "nota": "b",
+   "rotulo": "(b)",
+   "coluna": 6,
+   "linhaBase": "c06",
+   "desvioNoLance": 20,
+   "lances": "1. d4 d5 2. Nf3 e6 3. Bf4 Nf6 4. e3 Be7 5. Nbd2 Nbd7 6. Bd3 O-O 7. Ne5 Re8 8. Qf3 Nf8 9. g4 Ng6 10. g5 Nd7 11. Nxf7 Kxf7 12. Bxc7+",
+   "avaliacao": null,
+   "comentario": "As brancas ganham a dama. O livro anota 11.Nxf7!.",
+   "dicas": {
+    "10... Nd7": "O cavalo vai para d7 e oferece a troca dos cavalos."
+   }
+  },
+  {
+   "id": "c06-c",
+   "nota": "c",
+   "rotulo": "(c)",
+   "coluna": 6,
+   "linhaBase": "c06",
+   "desvioNoLance": 26,
+   "lances": "1. d4 d5 2. Nf3 e6 3. Bf4 Nf6 4. e3 Be7 5. Nbd2 Nbd7 6. Bd3 O-O 7. Ne5 Re8 8. Qf3 Nf8 9. g4 Ng6 10. g5 Nxe5 11. Bxe5 Nd7 12. Bxh7+ Kxh7 13. Qxf7 Bf8 14. Qh5+ Kg8 15. g6",
+   "avaliacao": null,
+   "comentario": "As brancas ganham. O livro anota 15.g6!.",
+   "dicas": {
+    "13... Bf8": "O bispo vai para f8."
+   }
+  },
+  {
+   "id": "c06-d",
+   "nota": "d",
+   "rotulo": "(d)",
+   "coluna": 6,
+   "linhaBase": "c06",
+   "desvioNoLance": 30,
+   "lances": "1. d4 d5 2. Nf3 e6 3. Bf4 Nf6 4. e3 Be7 5. Nbd2 Nbd7 6. Bd3 O-O 7. Ne5 Re8 8. Qf3 Nf8 9. g4 Ng6 10. g5 Nxe5 11. Bxe5 Nd7 12. Bxh7+ Kxh7 13. Qxf7 Nxe5 14. Qh5+ Kg8 15. dxe5 Bxg5 16. Rg1 Be7 17. Rxg7+ Kxg7 18. O-O-O Rg8 19. Rg1+ Kf8 20. Qh6+ Kf7 21. Qh7+",
+   "avaliacao": "+−",
+   "comentario": "Falha: as brancas sacrificam a torre em g7 e ganham. O livro anota 17.Rxg7+!.",
+   "dicas": {
+    "15... Bxg5": "Captura o peão de g5."
+   }
+  },
+  {
+   "id": "c07-a",
+   "nota": "a",
+   "rotulo": "(a)",
+   "coluna": 7,
+   "linhaBase": "c07",
+   "desvioNoLance": 20,
+   "lances": "1. Nf3 Nf6 2. d4 d5 3. Bf4 e6 4. e3 c5 5. Nbd2 Nc6 6. c3 Bd6 7. Ne5 O-O 8. Bd3 Qc7 9. Ndf3 Ne4 10. Bg3 Nxg3 11. Bxh7+ Kxh7 12. hxg3+ Kg8 13. Ng5 g6 14. Ng4 f6 15. Qc2 f5 16. dxc5 fxg4 17. cxd6 Qg7 18. f4 gxf3 19. gxf3 Rf5 20. f4 Rxg5 21. fxg5 Ne5 22. Rf1 Bd7",
+   "avaliacao": null,
+   "comentario": "As brancas sacrificam em h7. Também: 19...e5 20.Qb3.",
+   "dicas": {
+    "10... Nxg3": "Captura o bispo de g3 e ataca a torre de h1."
+   }
+  },
+  {
+   "id": "c07-a-1",
+   "nota": "a",
+   "rotulo": "(a) 1",
+   "coluna": 7,
+   "linhaBase": "c07-a",
+   "desvioNoLance": 27,
+   "lances": "1. Nf3 Nf6 2. d4 d5 3. Bf4 e6 4. e3 c5 5. Nbd2 Nc6 6. c3 Bd6 7. Ne5 O-O 8. Bd3 Qc7 9. Ndf3 Ne4 10. Bg3 Nxg3 11. Bxh7+ Kxh7 12. hxg3+ Kg8 13. Ng5 g6 14. Qg4 f6 15. Nxe6 Nxe5 16. dxe5 Qg7 17. exd6 Kf7 18. Ng5+ Kg8 19. Ne6",
+   "avaliacao": null,
+   "foraDoTreino": true,
+   "comentario": "Variante que o livro mostra sem avaliação. O livro anota 14.Qg4!?.",
+   "dicas": {
+    "14. Qg4": "A dama vai para g4."
+   }
+  },
+  {
+   "id": "c07-a-2",
+   "nota": "a",
+   "rotulo": "(a) 2",
+   "coluna": 7,
+   "linhaBase": "c07-a",
+   "desvioNoLance": 30,
+   "lances": "1. Nf3 Nf6 2. d4 d5 3. Bf4 e6 4. e3 c5 5. Nbd2 Nc6 6. c3 Bd6 7. Ne5 O-O 8. Bd3 Qc7 9. Ndf3 Ne4 10. Bg3 Nxg3 11. Bxh7+ Kxh7 12. hxg3+ Kg8 13. Ng5 g6 14. Ng4 f6 15. Qc2 Ne7 16. Nh7 f5 17. Ngf6+ Kf7 18. Nxf8 Kxf6 19. Nh7+ Kg7 20. Ng5",
+   "avaliacao": "±",
+   "comentario": "Variante do livro: as brancas ficam melhor.",
+   "dicas": {
+    "15... Ne7": "O cavalo vai para e7 e defende o peão de g6."
+   }
+  },
+  {
+   "id": "c07-a-3",
+   "nota": "a",
+   "rotulo": "(a) 3",
+   "coluna": 7,
+   "linhaBase": "c07-a",
+   "desvioNoLance": 32,
+   "lances": "1. Nf3 Nf6 2. d4 d5 3. Bf4 e6 4. e3 c5 5. Nbd2 Nc6 6. c3 Bd6 7. Ne5 O-O 8. Bd3 Qc7 9. Ndf3 Ne4 10. Bg3 Nxg3 11. Bxh7+ Kxh7 12. hxg3+ Kg8 13. Ng5 g6 14. Ng4 f6 15. Qc2 f5 16. dxc5 Bxc5 17. Nh6+ Kg7 18. Nxf5+",
+   "avaliacao": null,
+   "comentario": "Variante que o livro mostra sem avaliação. O livro anota 16...Bxc5? e 18.Nxf5+!.",
+   "dicas": {
+    "16... Bxc5": "Retoma em c5."
+   }
+  },
+  {
+   "id": "c07-b",
+   "nota": "b",
+   "rotulo": "(b)",
+   "coluna": 7,
+   "linhaBase": "c07",
+   "desvioNoLance": 23,
+   "lances": "1. Nf3 Nf6 2. d4 d5 3. Bf4 e6 4. e3 c5 5. Nbd2 Nc6 6. c3 Bd6 7. Ne5 O-O 8. Bd3 Qc7 9. Ndf3 Ne4 10. Bg3 g6 11. Bxe4 dxe4 12. Ng5 f5 13. Nxc6 Qxc6 14. Bxd6 Qxd6 15. h4 cxd4 16. Qxd4 Qxd4 17. cxd4",
+   "avaliacao": "∞",
+   "foraDoTreino": true,
+   "comentario": "Parece muito interessante. O livro anota 12.Ng5!?. Também: 12...Nxe5 13.Nxe4 (⩲).",
+   "dicas": {
+    "12. Ng5": "O cavalo vai para g5 e ataca o peão de e4."
+   }
+  },
+  {
+   "id": "c07-b-2",
+   "nota": "b",
+   "rotulo": "(b) 2",
+   "coluna": 7,
+   "linhaBase": "c07-b",
+   "desvioNoLance": 25,
+   "lances": "1. Nf3 Nf6 2. d4 d5 3. Bf4 e6 4. e3 c5 5. Nbd2 Nc6 6. c3 Bd6 7. Ne5 O-O 8. Bd3 Qc7 9. Ndf3 Ne4 10. Bg3 g6 11. Bxe4 dxe4 12. Ng5 f5 13. Nc4",
+   "avaliacao": null,
+   "foraDoTreino": true,
+   "comentario": "Também jogável, com vantagem.",
+   "dicas": {
+    "13. Nc4": "O cavalo vai para c4."
+   }
+  },
+  {
+   "id": "c07-c",
+   "nota": "c",
+   "rotulo": "(c)",
+   "coluna": 7,
+   "linhaBase": "c07",
+   "desvioNoLance": 24,
+   "lances": "1. Nf3 Nf6 2. d4 d5 3. Bf4 e6 4. e3 c5 5. Nbd2 Nc6 6. c3 Bd6 7. Ne5 O-O 8. Bd3 Qc7 9. Ndf3 Ne4 10. Bg3 g6 11. Bxe4 dxe4 12. Nd2 Nxe5 13. dxe5 Bxe5 14. Nxe4",
+   "avaliacao": null,
+   "comentario": "As casas escuras fracas podem ser exploradas pelo cavalo.",
+   "dicas": {
+    "12... Nxe5": "Captura o cavalo de e5."
+   }
+  },
+  {
+   "id": "c07-d",
+   "nota": "d",
+   "rotulo": "(d)",
+   "coluna": 7,
+   "linhaBase": "c07",
+   "desvioNoLance": 25,
+   "lances": "1. Nf3 Nf6 2. d4 d5 3. Bf4 e6 4. e3 c5 5. Nbd2 Nc6 6. c3 Bd6 7. Ne5 O-O 8. Bd3 Qc7 9. Ndf3 Ne4 10. Bg3 g6 11. Bxe4 dxe4 12. Nd2 cxd4 13. exd4 Nxe5 14. dxe5 Bxe5 15. Nxe4 f5",
+   "avaliacao": null,
+   "foraDoTreino": true,
+   "comentario": "Parecido com a nota anterior, mas aqui tudo depende do avanço 15...f5. O livro anota 13.exd4!?.",
+   "dicas": {
+    "13. exd4": "Retoma em d4."
+   }
+  },
+  {
+   "id": "c07-e",
+   "nota": "e",
+   "rotulo": "(e)",
+   "coluna": 7,
+   "linhaBase": "c07",
+   "desvioNoLance": 26,
+   "lances": "1. Nf3 Nf6 2. d4 d5 3. Bf4 e6 4. e3 c5 5. Nbd2 Nc6 6. c3 Bd6 7. Ne5 O-O 8. Bd3 Qc7 9. Ndf3 Ne4 10. Bg3 g6 11. Bxe4 dxe4 12. Nd2 cxd4 13. Nxc6 Qxc6 14. Bxd6 Qxd6 15. Nxe4",
+   "avaliacao": null,
+   "comentario": "Favorece as brancas.",
+   "dicas": {
+    "13... Qxc6": "Retoma em c6 e defende o peão de e4."
+   }
+  },
+  {
+   "id": "c07-f",
+   "nota": "f",
+   "rotulo": "(f)",
+   "coluna": 7,
+   "linhaBase": "c07",
+   "desvioNoLance": 30,
+   "lances": "1. Nf3 Nf6 2. d4 d5 3. Bf4 e6 4. e3 c5 5. Nbd2 Nc6 6. c3 Bd6 7. Ne5 O-O 8. Bd3 Qc7 9. Ndf3 Ne4 10. Bg3 g6 11. Bxe4 dxe4 12. Nd2 cxd4 13. Nxc6 dxe3 14. Nxe4 Bxg3 15. hxg3 exf2+ 16. Kxf2 Qxc6 17. Nf6+ Kg7 18. Nxh7 Qc5+ 19. Qd4+ Qxd4+ 20. cxd4 Rh8 21. Ng5 Bd7 22. Rxh8 Rxh8 23. Rc1 Bc6",
+   "avaliacao": "⩱",
+   "comentario": "O que as pretas precisavam jogar. O livro anota 15...exf2+!.",
+   "dicas": {
+    "15... exf2+": "Captura o peão de f2 e dá xeque."
+   }
+  },
+  {
+   "id": "c07-f-1",
+   "nota": "f",
+   "rotulo": "(f) 1",
+   "coluna": 7,
+   "linhaBase": "c07-f",
+   "desvioNoLance": 43,
+   "lances": "1. Nf3 Nf6 2. d4 d5 3. Bf4 e6 4. e3 c5 5. Nbd2 Nc6 6. c3 Bd6 7. Ne5 O-O 8. Bd3 Qc7 9. Ndf3 Ne4 10. Bg3 g6 11. Bxe4 dxe4 12. Nd2 cxd4 13. Nxc6 dxe3 14. Nxe4 Bxg3 15. hxg3 exf2+ 16. Kxf2 Qxc6 17. Nf6+ Kg7 18. Nxh7 Qc5+ 19. Qd4+ Qxd4+ 20. cxd4 Rh8 21. Ng5 Bd7 22. Rac1 Rxh1 23. Rxh1 Rf8",
+   "avaliacao": null,
+   "foraDoTreino": true,
+   "comentario": "Variante que o livro mostra sem avaliação.",
+   "dicas": {
+    "22. Rac1": "A torre vai para c1."
+   }
+  },
+  {
+   "id": "c08-a",
+   "nota": "a",
+   "rotulo": "(a)",
+   "coluna": 8,
+   "linhaBase": "c08",
+   "desvioNoLance": 2,
+   "lances": "1. d4 Nf6 2. Nf3 e6 3. Bg5 d5 4. e3 Be7 5. Nbd2 O-O 6. Bd3 c5 7. c3 Nc6 8. Ne5 Ne8 9. Bf4 Bd7 10. h4 Rc8 11. Ndf3 cxd4 12. exd4 Nf6 13. Ng5 Be8 14. Rh3 Qa5 15. Kf1 b5 16. a3 Qb6 17. Rg3 g6 18. h5 Nd8 19. Nxh7 Nxh7 20. hxg6 fxg6 21. Nxg6 Bxg6 22. Rxg6+ Kh8 23. Rh6 Rxf4",
+   "avaliacao": null,
+   "comentario": "“Não há nada de novo sob o sol”, diz o livro: Petrosian já seguia esta ideia contra Chukaev, Vilnius 1951.",
+   "dicas": {
+    "1... Nf6": "O cavalo vai para f6."
+   }
+  },
+  {
+   "id": "c08-c",
+   "nota": "c",
+   "rotulo": "(c)",
+   "coluna": 8,
+   "linhaBase": "c08",
+   "desvioNoLance": 20,
+   "lances": "1. d4 d5 2. Bf4 Nf6 3. e3 e6 4. Nd2 Be7 5. Bd3 O-O 6. Ngf3 c5 7. c3 b6 8. Ne5 Bb7 9. Qf3 Nc6 10. Qh3 h6 11. Nxc6 Bxc6 12. g4 Ne4 13. f3 Nxd2 14. Kxd2 cxd4 15. Bxh6 dxc3+ 16. bxc3 g6 17. Bxf8 Qxf8",
+   "avaliacao": "∞",
+   "comentario": "O cavalo toma em c6 e as brancas avançam g4. O livro anota 11.Nxc6!?.",
+   "dicas": {
+    "10... h6": "Avança o peão para h6."
+   }
+  },
+  {
+   "id": "c08-d",
+   "nota": "d",
+   "rotulo": "(d)",
+   "coluna": 8,
+   "linhaBase": "c08",
+   "desvioNoLance": 24,
+   "lances": "1. d4 d5 2. Bf4 Nf6 3. e3 e6 4. Nd2 Be7 5. Bd3 O-O 6. Ngf3 c5 7. c3 b6 8. Ne5 Bb7 9. Qf3 Nc6 10. Qh3 g6 11. Bh6 Re8 12. f4 Nxe5 13. fxe5 Ne4 14. Bxe4 dxe4 15. O-O Bg5 16. Bxg5 Qxg5 17. Rxf7",
+   "avaliacao": "+−",
+   "comentario": "As brancas ganham. 13...Nd7 parece mais tenaz, embora igualmente insuficiente. Também: 13...Nd7.",
+   "dicas": {
+    "12... Nxe5": "Captura o cavalo de e5 e ataca o bispo de d3."
+   }
+  },
+  {
+   "id": "c08-e",
+   "nota": "e",
+   "rotulo": "(e)",
+   "coluna": 8,
+   "linhaBase": "c08",
+   "desvioNoLance": 28,
+   "lances": "1. d4 d5 2. Bf4 Nf6 3. e3 e6 4. Nd2 Be7 5. Bd3 O-O 6. Ngf3 c5 7. c3 b6 8. Ne5 Bb7 9. Qf3 Nc6 10. Qh3 g6 11. Bh6 Re8 12. f4 Nd7 13. O-O f5 14. Ndf3 Nf6 15. Ng5",
+   "avaliacao": null,
+   "comentario": "As brancas seguem com Ng5. O livro anota 14...Nf6?.",
+   "dicas": {
+    "14... Nf6": "O cavalo vai para f6."
+   }
+  }
+ ]
+}

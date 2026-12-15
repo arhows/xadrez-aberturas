@@ -3,6 +3,7 @@
 //   dos lances (!, ?, ?! ...), a avaliação do fim da linha e o resultado da partida citada;
 // - dicas lance a lance (<capitulo>-dicas.cjs): as do MCO para a mesma posição e o mesmo lance, quando há;
 //   senão uma descrição do que o lance faz no tabuleiro (captura, xeque, ataque, troca oferecida, defesa).
+// Os capítulos livro-* (The Agile London System) já chegam com os textos prontos: aqui só ganham as dicas que faltam.
 // Uso: node scripts/curso/redigir.mjs <capitulo>
 // Só preenche o que ainda está por fazer (textos entre [[ ]] e dicas que faltam): edições à mão ficam.
 import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs'
@@ -153,7 +154,7 @@ function descrever(antes, lance, anterior) {
 const reuso = new Map()
 const pastaAberturas = new URL('../../data/openings/', import.meta.url)
 for (const f of readdirSync(pastaAberturas)) {
-  if (f.startsWith('curso-')) continue
+  if (f.startsWith('curso-') || f.startsWith('livro-')) continue
   const d = JSON.parse(readFileSync(new URL(f, pastaAberturas), 'utf8'))
   for (const l of [...d.linhas, ...(d.notas ?? [])]) {
     if (!l.dicas) continue
@@ -166,7 +167,10 @@ for (const f of readdirSync(pastaAberturas)) {
     })
   }
 }
-const dicaDe = (antes, lance, anterior) => reuso.get(fenCurto(antes.fen()) + '|' + lance.san) ?? descrever(antes, lance, anterior)
+// Nos capítulos de livro (livro-*) não entra texto do MCO: só o que o livro diz ou o que o lance faz.
+const ehLivro = nome.startsWith('livro-')
+const dicaDe = (antes, lance, anterior) =>
+  (ehLivro ? null : reuso.get(fenCurto(antes.fen()) + '|' + lance.san)) ?? descrever(antes, lance, anterior)
 
 // ---------- aplicar ----------
 const dicas = existsSync(arquivoDicas) ? require(`./${nome}-dicas.cjs`) : { linhas: {}, notas: {} }
@@ -191,7 +195,8 @@ for (const [id, [lances, , , avaliacao, resumo]] of Object.entries(colunas)) {
     const prefixo = sans.slice(0, i + 1).join(' ')
     const antes = new Chess(c.fen())
     const lance = c.move(san)
-    if (!proprias[k] && !cobertas.has(prefixo)) proprias[k] = dicaDe(antes, lance, anterior)
+    const marca = dicas.marcas?.[id]?.[k] // sinal do livro num lance que ele não comenta
+    if (!proprias[k] && (marca || !cobertas.has(prefixo))) proprias[k] = `${marca ? `${lanceTexto(k)}${marca} — ` : ''}${dicaDe(antes, lance, anterior)}`
     if (proprias[k]) cobertas.add(prefixo)
     anterior = lance
   })

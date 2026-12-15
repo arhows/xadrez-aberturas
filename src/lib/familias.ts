@@ -38,13 +38,13 @@ export function familiaDaAbertura(base: string): Familia {
 }
 
 /** Família de um capítulo: a do curso de onde ele vem ou, nos do MCO, a dos primeiros lances. */
-export function familiaDoCapitulo(capitulo: Pick<Capitulo, 'base' | 'curso'>): Familia {
-  if (capitulo.curso) return { id: `curso:${capitulo.curso}`, nome: `Curso: ${capitulo.curso}`, lances: '' }
+export function familiaDoCapitulo(capitulo: Pick<Capitulo, 'base' | 'curso' | 'livro'>): Familia {
+  if (capitulo.curso) return { id: `curso:${capitulo.curso}`, nome: `${capitulo.livro ? 'Livro' : 'Curso'}: ${capitulo.curso}`, lances: '' }
   return familiaDaAbertura(capitulo.base)
 }
 
 /** Famílias na ordem da tela: primeiro os cursos (na ordem em que aparecem), depois as do MCO. */
-export function familiasDosCapitulos(capitulos: Pick<Capitulo, 'base' | 'curso'>[]): Familia[] {
+export function familiasDosCapitulos(capitulos: Pick<Capitulo, 'base' | 'curso' | 'livro'>[]): Familia[] {
   const cursos = new Map<string, Familia>()
   for (const capitulo of capitulos) {
     if (capitulo.curso && !cursos.has(capitulo.curso)) cursos.set(capitulo.curso, familiaDoCapitulo(capitulo))

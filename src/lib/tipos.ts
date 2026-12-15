@@ -82,6 +82,8 @@ export interface Capitulo {
   ordem?: number
   /** Nome do curso de repertório de onde o capítulo vem; sem ele, o capítulo é do MCO. */
   curso?: string
+  /** O "curso" é um livro de repertório (muda só o nome na tela: "Livro: …"). */
+  livro?: boolean
   /** Cor sugerida no Treino; sem ela, o capítulo treina as duas cores. */
   corPadrao?: EscolhaCor
   grupos: Grupo[]

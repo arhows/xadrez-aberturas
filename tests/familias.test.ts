@@ -17,6 +17,7 @@ describe('famílias de aberturas (divisão do MCO)', () => {
   it('capítulos de curso ficam na família do curso, antes das do MCO', () => {
     const curso = { base: '1. e4 c5', curso: 'Siciliana Dragão' }
     expect(familiaDoCapitulo(curso).nome).toBe('Curso: Siciliana Dragão')
+    expect(familiaDoCapitulo({ base: '1. d4', curso: 'The Agile London System', livro: true }).nome).toBe('Livro: The Agile London System')
     expect(familiaDoCapitulo({ base: '1. e4 c5' }).id).toBe('semiabertos')
     const ids = familiasDosCapitulos([{ base: '1. d4 d5' }, curso, curso]).map((f) => f.id)
     expect(ids).toEqual(['curso:Siciliana Dragão', 'abertos', 'semiabertos', 'fechados', 'indianos', 'flanco'])

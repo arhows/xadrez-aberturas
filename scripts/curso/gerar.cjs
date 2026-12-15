@@ -103,7 +103,7 @@ const saidaNotas = []
 for (const [base, sufixo, texto, o] of notas) {
   const id = `${base}-${sufixo}`
   const [, letra, ...resto] = id.split('-')
-  const rotulo = `(${letra})${resto.length ? ' ' + resto.join('') : ''}`
+  const rotulo = `(${letra})${resto.length ? ' ' + resto.join('.') : ''}`
   if (!sequencias[base]) {
     erros.push(`${id}: base ${base} não existe (ou veio depois)`)
     continue

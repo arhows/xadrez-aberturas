@@ -167,6 +167,9 @@ describe('dicas das notas', () => {
       const arestas = [...cap.arvore.nos.values()].flatMap((no) => no.saidas)
       const nota = cap.capitulo.notas![0]
       const desvio = arestas.find((a) => a.selos.some((s) => s.id === nota.id))
+      // Se o lance do desvio também está noutra linha (transposição), vale a dica da linha.
+      const outraLinha = cap.capitulo.linhas.find((l) => desvio?.linhas.includes(l.id))
+      if (outraLinha) continue
       expect(desvio?.dica, nota.id).toBe(Object.values(nota.dicas!)[0])
     }
   })

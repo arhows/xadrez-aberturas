@@ -324,14 +324,14 @@ const NOME_DA_MARCA: Record<string, string> = { '?!': 'duvidoso', '?': 'um erro'
 const textoInferior = computed(() => {
   const r = inferior.value
   if (!r) return ''
-  const livro = capitulo.capitulo.curso ? 'o curso' : 'o MCO'
+  const livro = capitulo.capitulo.livro ? 'o livro' : capitulo.capitulo.curso ? 'o curso' : 'o MCO'
   const melhores = r.melhores.map((a) => fmtLance(plyAtual.value + 1, a.san)).join(' ou ')
   if (r.motivo === FORA_DO_REPERTORIO) {
-    return `${fmtLance(plyAtual.value + 1, r.san)} está no curso, mas não é o lance do repertório. Recomendado: ${melhores}. Tente de novo.`
+    return `${fmtLance(plyAtual.value + 1, r.san)} está n${livro}, mas não é o lance do repertório. Recomendado: ${melhores}. Tente de novo.`
   }
   const porque = NOME_DA_MARCA[r.motivo]
     ? `${livro} marca o lance como ${NOME_DA_MARCA[r.motivo]} (${r.motivo})`
-    : `a avaliação d${capitulo.capitulo.curso ? 'o curso' : 'o MCO'} é ${r.motivo}, pior para você`
+    : `a avaliação d${livro} é ${r.motivo}, pior para você`
   return `${fmtLance(plyAtual.value + 1, r.san)} está no livro, mas é inferior: ${porque}. Recomendado: ${melhores}. Tente de novo.`
 })
 const escondido = computed(() => progresso.config.adivinhar && !revelado.value && continuacoes.value.length > 0)
@@ -536,7 +536,7 @@ if (!caminho.value.length && !foraDoLivro.value) responderSeForAVez()
         </p>
       </CartaoDica>
       <PlanoMeioJogo v-if="!foraDoLivro" :plano="planosNoFim.get(noAtual)" />
-      <SeloQualidade v-if="ultima" :marca="marcaDe(ultima)" :motor="motorDe(ultima)" :fonte="capitulo.capitulo.curso ? 'Curso' : 'MCO'" />
+      <SeloQualidade v-if="ultima" :marca="marcaDe(ultima)" :motor="motorDe(ultima)" :fonte="capitulo.capitulo.livro ? 'Livro' : capitulo.capitulo.curso ? 'Curso' : 'MCO'" />
       <MinhaNota
         v-if="ultima"
         :chave="chaveDaNota(capitulo.capitulo.id, ultima.id)"
