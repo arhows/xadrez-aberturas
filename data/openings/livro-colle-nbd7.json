@@ -1,0 +1,167 @@
+{
+ "id": "livro-colle-nbd7",
+ "nome": "Colle: …Nbd7 com …Be7 ou …Bd6",
+ "curso": "Ten ways to play with the Colle System",
+ "livro": true,
+ "fonte": "David Regis, Ten ways to play with the Colle System (Dawlish), capítulos 6 e 7 (e a partida Kashdan–Steiner do capítulo 2)",
+ "base": "1. d4",
+ "corPadrao": "w",
+ "grupos": [
+  {
+   "id": "be7",
+   "nome": "O caminho menos percorrido: …Nbd7 e …Be7"
+  },
+  {
+   "id": "bd6",
+   "nome": "Um pouco de cada: …Nbd7 e …Bd6"
+  }
+ ],
+ "ordem": 13,
+ "linhas": [
+  {
+   "id": "c01",
+   "coluna": 1,
+   "grupo": "be7",
+   "nome": "…Nbd7 e …Be7: 8.Qe2, 9.e4 e 11.Rd1",
+   "lances": "1. d4 d5 2. Nf3 Nf6 3. e3 e6 4. Bd3 c5 5. c3 Nbd7 6. Nbd2 Be7 7. O-O O-O 8. Qe2 b6 9. e4 dxe4 10. Nxe4 Bb7 11. Rd1 Qc7 12. Bg5 Rfe8 13. dxc5 Bxe4 14. Bxe4 Nxe4 15. Qxe4 Nxc5 16. Qc4 Bxg5 17. Nxg5",
+   "avaliacao": "=",
+   "resumo": "Uma ideia inteligente das pretas: com o cavalo em d7, a grande diagonal fica aberta e o bispo de c8 vai feliz para b7. O plano de antes (dxc5 e e4) não funciona tão bem, porque depois de …Nxc5 as pretas controlam bem e4 e podem pegar o importante bispo de casas claras das brancas. Então o plano muda: as brancas seguem com e3-e4, mas aceitam que podem ficar com um peão isolado, e a melhor preparação é Qe2 e Rd1. Depois de 13.dxc5, 13...Bxe4! troca todas as peças menores menos um par, com jogo mais ou menos igual. Com outra ordem de lances, foi o que aconteceu em Kashdan–Steiner (Pasadena 1932): depois das trocas aparecem as maiorias rivais, e Kashdan mostrou como a maioria das brancas na ala da dama vira um peão passado no final: c4-c5, Nd6, um peão entregue para desfazer o bloqueio e o peão c coroando o ataque (1–0).",
+   "dicas": {
+    "3. e3": "As brancas trancam o bispo de c1, mas preparam Bd3 e a ruptura e3-e4.",
+    "4. Bd3": "O bispo mira h7 e cobre e4.",
+    "5. c3": "O triângulo do Colle: o peão c apoia d4.",
+    "5... Nbd7": "Uma ideia inteligente: com o cavalo em d7 a grande diagonal fica aberta, e o bispo de c8 pode ir feliz para b7. Se as brancas tomarem em c5, …Nxc5 controla e4 e ameaça pegar o bispo de d3.",
+    "6... Be7": "O caminho menos percorrido.",
+    "8. Qe2": "O plano agora é outro: seguir com e3-e4 aceitando que pode surgir um peão isolado. A melhor preparação é Qe2 e Rd1.",
+    "8... b6": "O bispo vai para b7, na grande diagonal.",
+    "9. e4": "A ruptura, com a dama já em e2.",
+    "11. Rd1": "A torre vai para a coluna d, atrás do peão de d4.",
+    "13. dxc5": "Agora as brancas tomam em c5, e a resposta certa das pretas é 13...Bxe4!.",
+    "13... Bxe4": "13...Bxe4! — Troca todas as peças menores, menos um par, com jogo mais ou menos igual.",
+    "16... Bxg5": "Depois de mais uma troca, aparecem as maiorias rivais: as brancas têm 3 contra 2 na ala da dama, e as pretas têm 4 contra 3 na ala do rei.",
+    "17. Nxg5": "Em Kashdan–Steiner, Kashdan transformou a maioria da ala da dama num peão passado em c5 e ganhou o final.",
+    "1. d4": "Avança o peão para d4.",
+    "1... d5": "Avança o peão para d5.",
+    "2. Nf3": "O cavalo vai para f3.",
+    "2... Nf6": "O cavalo vai para f6.",
+    "3... e6": "Avança o peão para e6.",
+    "4... c5": "Avança o peão para c5.",
+    "6. Nbd2": "O cavalo vai para d2.",
+    "7. O-O": "Roque pequeno.",
+    "7... O-O": "Roque pequeno.",
+    "9... dxe4": "Captura o peão de e4 e ataca o bispo de d3 e o cavalo de f3.",
+    "10. Nxe4": "Retoma em e4 e oferece a troca dos cavalos.",
+    "10... Bb7": "O bispo vai para b7.",
+    "11... Qc7": "A dama vai para c7.",
+    "12. Bg5": "O bispo vai para g5.",
+    "12... Rfe8": "A torre vai para e8.",
+    "14. Bxe4": "Retoma em e4 e ataca a torre de a8.",
+    "14... Nxe4": "Retoma em e4 e ataca o peão de c5.",
+    "15. Qxe4": "Retoma em e4.",
+    "15... Nxc5": "Captura o peão de c5 e ataca a dama de e4.",
+    "16. Qc4": "A dama vai para c4."
+   }
+  },
+  {
+   "id": "c02",
+   "coluna": 2,
+   "grupo": "bd6",
+   "nome": "…Nbd7 e …Bd6: 8.Re1! e5?!",
+   "lances": "1. d4 d5 2. Nf3 Nf6 3. e3 e6 4. Bd3 c5 5. c3 Nbd7 6. Nbd2 Bd6 7. O-O O-O 8. Re1 e5 9. e4 cxd4 10. cxd4 dxe4 11. Nxe4 Nxe4 12. Rxe4 f5 13. Rh4 Be7 14. Rh3 e4 15. Bc4+ Kh8 16. Ne5 Qe8 17. Bf7 Rxf7 18. Ng6+ Kg8 19. Rxh7 Rf8 20. Qh5",
+   "avaliacao": "+−",
+   "resumo": "De novo dxc5 seguido de …Nxc5 não serve às brancas, então elas aceitam o peão isolado. A torre vai para e1 apoiar a ruptura e4. Com 8...e5?! as pretas tentam igualar rápido demais; o melhor provavelmente é 8...b6, quando as brancas simplesmente continuam com 9.e4. Na partida a torre chega a e4 e, ajudada por 12...f5?!, passa para h4 e h3; o bispo e o cavalo entram nas casas claras e 17.Bf7! e 18.Ng6+! abrem a coluna h. Esta partida foi jogada duas vezes, lance por lance: Piantoni–Popa, Verona 2002, e Piantoni–Berni, Bratto 2002 (1–0). Se as pretas combinarem …Nc6 com …Be7, não há ideias novas: jogue como de costume.",
+   "dicas": {
+    "5... Nbd7": "De novo o cavalo vai para d7: se as brancas tomarem em c5, …Nxc5 é bom para as pretas.",
+    "6... Bd6": "Um pouco de cada: o cavalo em d7 e o bispo em d6. Como dxc5 e …Nxc5 não serve, as brancas aceitam o peão isolado.",
+    "8. Re1": "8.Re1! — A torre apoia a ruptura e4.",
+    "8... e5": "8...e5?! — As pretas tentam igualar rápido demais. O melhor é provavelmente 8...b6, e as brancas continuam com 9.e4.",
+    "12. Rxe4": "12.Rxe4! — A torre retoma e fica pronta para ir à ala do rei pela quarta fileira.",
+    "12... f5": "12...f5?! — Só ajuda a torre a seguir seu caminho.",
+    "13. Rh4": "A torre vai para a coluna h, contra o rei preto.",
+    "14... e4": "14...e4?! — O peão expulsa o cavalo de f3, mas larga as casas claras.",
+    "15. Bc4+": "O bispo entra na diagonal a2-g8 com xeque.",
+    "16... Qe8": "As pretas tentam cobrir algumas casas claras.",
+    "17. Bf7": "17.Bf7! — O bispo se oferece para desviar a torre de f8.",
+    "17... Rxf7": "Agora as casas claras estão sem defesa.",
+    "18. Ng6+": "18.Ng6+! — O cavalo dá xeque e abre caminho para a torre.",
+    "19. Rxh7": "19.Rxh7! — Se 19...Kxh7, 20.Qh5+ e mate.",
+    "20. Qh5": "As pretas abandonaram (1–0): não há como parar o mate na coluna h.",
+    "7. O-O": "Roque pequeno.",
+    "7... O-O": "Roque pequeno.",
+    "9. e4": "Avança o peão para e4.",
+    "9... cxd4": "Captura o peão de d4.",
+    "10. cxd4": "Retoma em d4.",
+    "10... dxe4": "Captura o peão de e4 e ataca o bispo de d3 e o cavalo de f3.",
+    "11. Nxe4": "Retoma em e4, oferece a troca dos cavalos e ataca o bispo de d6.",
+    "11... Nxe4": "Retoma em e4.",
+    "13... Be7": "O bispo vai para e7 e ataca a torre de h4.",
+    "14. Rh3": "A torre vai para h3.",
+    "15... Kh8": "O rei vai para h8.",
+    "16. Ne5": "O cavalo vai para e5 e oferece a troca dos cavalos.",
+    "18... Kg8": "O rei vai para g8.",
+    "19... Rf8": "A torre vai para f8."
+   }
+  }
+ ],
+ "notas": [
+  {
+   "id": "c01-a",
+   "nota": "a",
+   "rotulo": "(a)",
+   "coluna": 1,
+   "linhaBase": "c01",
+   "desvioNoLance": 15,
+   "lances": "1. d4 d5 2. Nf3 Nf6 3. e3 e6 4. Bd3 c5 5. c3 Nbd7 6. Nbd2 Be7 7. O-O O-O 8. Ne5 Qc7 9. f4",
+   "avaliacao": null,
+   "foraDoTreino": true,
+   "comentario": "Richard Palliser, que escreveu um livro completo sobre o Colle, oferece uma alternativa a este plano: montar um Ataque Stonewall com Ne5 e f4, como em 8.Ne5 Qc7 9.f4 (veja San Marco–Biro, no primeiro capítulo).",
+   "dicas": {
+    "8. Ne5": "A alternativa de Palliser: montar um Stonewall com Ne5 e f4."
+   }
+  },
+  {
+   "id": "c01-b",
+   "nota": "b",
+   "rotulo": "(b)",
+   "coluna": 1,
+   "linhaBase": "c01",
+   "desvioNoLance": 26,
+   "lances": "1. d4 d5 2. Nf3 Nf6 3. e3 e6 4. Bd3 c5 5. c3 Nbd7 6. Nbd2 Be7 7. O-O O-O 8. Qe2 b6 9. e4 dxe4 10. Nxe4 Bb7 11. Rd1 Qc7 12. Bg5 Rfe8 13. dxc5 Nxc5 14. Nxc5 Qxc5 15. Ne5 Nd7 16. Bxh7+ Kxh7 17. Qh5+ Kg8 18. Qxf7+ Kh8 19. Ng6+ Kh7 20. Bxe7 Qc6 21. f3 e5 22. Rd6",
+   "avaliacao": "+−",
+   "referencia": "Dubleumortier–Hasler, por correspondência 1991",
+   "comentario": "Em vez de 13...Bxe4!, 13...Nxc5?! deixa o bispo de d3 vivo. Em Dubleumortier–Hasler (correspondência, ICCF 1991) seguiu 14.Nxc5 Qxc5 15.Ne5! Nd7? 16.Bxh7+! Kxh7 17.Qh5+ Kg8 18.Qxf7+ Kh8 19.Ng6+ Kh7 20.Bxe7, com vitória das brancas. Depois de 20...Qc6 21.f3 e5?!, 22.Rd6 teria ganhado mais rápido.",
+   "dicas": {
+    "13... Nxc5": "13...Nxc5?! — O cavalo retoma, mas deixa vivo o bispo de d3."
+   }
+  },
+  {
+   "id": "c02-a",
+   "nota": "a",
+   "rotulo": "(a)",
+   "coluna": 2,
+   "linhaBase": "c02",
+   "desvioNoLance": 16,
+   "lances": "1. d4 d5 2. Nf3 Nf6 3. e3 e6 4. Bd3 c5 5. c3 Nbd7 6. Nbd2 Bd6 7. O-O O-O 8. Re1 b6 9. e4 dxe4 10. Nxe4 Be7 11. Qe2 cxd4 12. Nxd4 Bb7 13. Bg5 Bxe4 14. Bxe4 Nxe4 15. Nc6",
+   "avaliacao": "+−",
+   "referencia": "Marjanovic–Popovic, Novi Sad 1985",
+   "comentario": "O melhor para as pretas é provavelmente 8...b6, e as brancas simplesmente continuam com 9.e4. Em Marjanovic–Popovic (campeonato iugoslavo, Novi Sad 1985), com outra ordem de lances, seguiu 9...dxe4 10.Nxe4 Be7 11.Qe2 cxd4 12.Nxd4 Bb7 13.Bg5 Bxe4 14.Bxe4 Nxe4, e aqui não 15.Qxe4, mas 15.Nc6!, que ganha uma peça (exercício do livro).",
+   "dicas": {
+    "8... b6": "O melhor, segundo o livro: o bispo vai para b7, e as brancas continuam com 9.e4."
+   }
+  },
+  {
+   "id": "c02-b",
+   "nota": "b",
+   "rotulo": "(b)",
+   "coluna": 2,
+   "linhaBase": "c02",
+   "desvioNoLance": 38,
+   "lances": "1. d4 d5 2. Nf3 Nf6 3. e3 e6 4. Bd3 c5 5. c3 Nbd7 6. Nbd2 Bd6 7. O-O O-O 8. Re1 e5 9. e4 cxd4 10. cxd4 dxe4 11. Nxe4 Nxe4 12. Rxe4 f5 13. Rh4 Be7 14. Rh3 e4 15. Bc4+ Kh8 16. Ne5 Qe8 17. Bf7 Rxf7 18. Ng6+ Kg8 19. Rxh7 Kxh7 20. Qh5+",
+   "avaliacao": "+−",
+   "comentario": "Se 19...Kxh7, 20.Qh5+ e mate.",
+   "dicas": {
+    "19... Kxh7": "O rei toma a torre, mas a dama entra com xeque."
+   }
+  }
+ ]
+}

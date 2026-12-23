@@ -336,6 +336,26 @@ ABERTURAS['gambito-escoces'] = {
   livro: { brancas: 'Gambito Escocês, táticas pelas brancas', pretas: 'Contra o Gambito Escocês, táticas pelas pretas' },
 }
 
+ABERTURAS.colle = {
+  // O lichess põe o Colle como variante do Queen's Pawn Game (1.d4 d5 2.Nf3 Nf6 3.e3) ou da Indian Defense
+  // (1.d4 Nf6 2.Nf3 e6 3.e3); a família Colle_System quase não tem problemas. O Ataque Stonewall entra junto,
+  // porque é uma das "armas secretas" do livro do Colle (Ne5 e f4).
+  etiqueta: 'Colle_System',
+  subetiquetas: ['Queens_Pawn_Game_Colle_System', 'Indian_Defense_Colle_System', 'Queens_Pawn_Game_Stonewall_Attack'],
+  nome: 'Sistema Colle',
+  fases: [12, 17],
+  porFaixa: 300,
+  variantes: {
+    Queens_Pawn_Game_Colle_System: 'Colle contra ...d5',
+    Indian_Defense_Colle_System: 'Colle contra ...Nf6 e ...e6',
+    Queens_Pawn_Game_Stonewall_Attack: 'Ataque Stonewall',
+    Colle_System_Rhamphorhynchus_Variation: 'Sistema Colle',
+  },
+  tema: { brancas: 'colle', pretas: 'colle-pretas' },
+  fonte: 'partidas do Sistema Colle e do Ataque Stonewall',
+  livro: { brancas: 'Sistema Colle, táticas pelas brancas', pretas: 'Contra o Sistema Colle, táticas pelas pretas' },
+}
+
 /** Nome em português da variante; sem tradução, tira o prefixo e os "_" ("Sicilian_Defense_Foo_Variation" → "Foo"). */
 export function nomeDaVariante(config, etiqueta) {
   const prefixos = [config.etiqueta].flat()

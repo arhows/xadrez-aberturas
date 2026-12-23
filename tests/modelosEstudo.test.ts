@@ -3,6 +3,7 @@ import { describe, expect, it } from 'vitest'
 import modelos from '../data/estudos/siciliana-pretas.json'
 import partidasDoCurso from '../data/estudos/curso-dragao.json'
 import partidasDoLivro from '../data/estudos/livro-londres.json'
+import partidasDoColle from '../data/estudos/livro-colle.json'
 
 describe('partidas modelo da Siciliana', () => {
   it('são 10 partidas legais que começam com 1.e4 c5', () => {
@@ -57,5 +58,20 @@ describe('partidas do livro The Agile London System', () => {
   it('vêm dos dez capítulos do livro, mais as históricas', () => {
     const capitulos = new Set(Object.keys(import.meta.glob('../data/openings/livro-londres-*.json')).map((f) => f.replace(/^.*\/(.*)\.json$/, '$1')))
     expect(new Set(partidasDoLivro.map((p) => p.capitulo))).toEqual(new Set([...capitulos, 'livro-londres-historicas']))
+  })
+})
+
+describe('partidas do livro Ten ways to play with the Colle System', () => {
+  it('são as 7 partidas completas do livro, legais, vencidas pelas brancas', () => {
+    expect(partidasDoColle).toHaveLength(7)
+    const capitulos = Object.keys(import.meta.glob('../data/openings/livro-colle-*.json')).map((f) => f.replace(/^.*\/(.*)\.json$/, '$1'))
+    for (const p of partidasDoColle) {
+      const jogo = new Chess()
+      for (const san of p.lances.split(' ')) expect(jogo.move(san).san).toBe(san)
+      expect(p.resultado).toBe('1–0')
+      expect(p.lado).toBe('w')
+      expect(capitulos).toContain(p.capitulo)
+    }
+    expect(new Set(partidasDoColle.map((p) => p.lances)).size).toBe(7)
   })
 })

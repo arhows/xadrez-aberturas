@@ -180,6 +180,35 @@ const L = {
   },
 }
 
+// ---------------------------------------------------------------- temas do Sistema Colle
+const C = {
+  h7: {
+    nome: 'Golpes em h7 (Bxh7+, Qxh7)',
+    texto: 'O golpe que mais aparece no Colle: o bispo de d3 (ou c2) mira h7 desde o começo, e quando a ruptura e4-e5 expulsa o cavalo de f6, o sacrifício Bxh7+ funciona, sobretudo se a dama chega a h5 ou g4 e mais uma peça entra no ataque (o cavalo em g5, a torre pela terceira fileira).',
+    teste: (ctx) => algum(ctx, capturaEm('h7')),
+  },
+  cavalo: {
+    nome: 'O cavalo em e5 e g5',
+    texto: 'Depois da ruptura e4, ou no Stonewall com f4, o cavalo de f3 salta para e5 ou g5: ataca f7, h7 e e6, troca o defensor de f6 e abre caminho para a dama.',
+    teste: (ctx) => algum(ctx, (l) => l.piece === 'n' && (l.from === 'e5' || l.to === 'e5' || l.to === 'g5')),
+  },
+  centro: {
+    nome: 'As rupturas no centro: e4, e5 e d5',
+    texto: 'O Colle é uma caixa de surpresas: as peças ficam enfileiradas atrás do peão e, e a ruptura e3-e4 as libera. Depois o peão vai a e5 e corta o tabuleiro em dois; com o peão isolado em d4, o avanço d5 abre as linhas contra o rei.',
+    teste: (ctx) => algum(ctx, (l) => l.piece === 'p' && ['e4', 'e5', 'e6', 'd5'].includes(l.to)),
+  },
+  roque: {
+    nome: 'A dama e as torres contra o roque',
+    texto: 'O ataque típico do Colle chega rápido à ala do rei: a dama em h5, h7 ou g4, e as torres pela terceira fileira (Re3, Rf3) até a coluna h ou g.',
+    teste: (ctx) => algum(ctx, (l) => (l.piece === 'q' && ['h', 'g'].includes(l.to[0])) || (l.piece === 'r' && (['h', 'g'].includes(l.to[0]) || l.to[1] === '3') && (!!l.captured || l.san.includes('+')))),
+  },
+  bispoB2: {
+    nome: 'O bispo de b2 na grande diagonal (Colle-Zukertort)',
+    texto: 'No Colle-Zukertort, com b3 e Bb2, o bispo da dama mira g7 pela grande diagonal. Quando o centro se abre (dxc5, e5 que sai da frente ou um cavalo que salta de e5), ele entra no ataque, às vezes com o duplo sacrifício Bxh7+ e Bxg7.',
+    teste: (ctx) => bispoNaDiagonal(ctx, GRANDE_DIAGONAL_A1),
+  },
+}
+
 /** Vários temas num conjunto só (aberturas com poucos problemas). */
 const juntos = (nome, lista, texto) => ({ nome, texto, teste: (ctx) => lista.some((t) => t.teste(ctx)) })
 
@@ -474,6 +503,20 @@ ABERTURAS.push(
     temas: {
       brancas: [E.f7, E.cavaloD5, E.cravadaG5, E.trocaC6, E.colunaEBrancas],
       pretas: [E.f2, E.cavaloD4, T.cravadaC3, E.cravadaG4, E.e4Pretas],
+    },
+  },
+  // Aberta em 2026-12-22, junto com o livro do Colle.
+  {
+    id: 'colle-temas',
+    config: 'colle',
+    semente: 20261222,
+    nome: 'Sistema Colle',
+    livro: 'Temas do Sistema Colle, golpes típicos',
+    descricao: 'do Sistema Colle (1.d4, Nf3, e3, Bd3 e c3) e do Ataque Stonewall',
+    familias: ['Colle_System'],
+    subetiquetas: ['Queens_Pawn_Game_Colle_System', 'Indian_Defense_Colle_System', 'Queens_Pawn_Game_Stonewall_Attack'],
+    temas: {
+      brancas: [C.h7, C.cavalo, C.centro, C.roque, C.bispoB2],
     },
   },
 )

@@ -32,6 +32,7 @@ export const AUTORES_DOS_LIVROS: Record<string, string> = {
   koblenz: 'Koblenz',
   grooten: 'Grooten',
   'livro-londres': 'Livro do Londres',
+  'livro-colle': 'Livro do Colle',
   siciliana: 'Siciliana',
   'siciliana-brancas': 'Contra a Siciliana',
   italiana: 'Italiana',
@@ -51,6 +52,8 @@ export const AUTORES_DOS_LIVROS: Record<string, string> = {
   'londres-curso': 'Sistema Londres',
   'gambito-escoces': 'Gambito Escocês',
   'gambito-escoces-pretas': 'Contra o Gambito Escocês',
+  colle: 'Sistema Colle',
+  'colle-pretas': 'Contra o Sistema Colle',
   // Golpes típicos de cada abertura (scripts/taticas/gerar-temas.mjs); a explicação vem no próprio conjunto.
   'siciliana-temas-dragao': 'Temas da Dragão',
   'siciliana-temas-aberta': 'Temas da Siciliana Aberta',
@@ -63,6 +66,7 @@ export const AUTORES_DOS_LIVROS: Record<string, string> = {
   'india-do-rei-temas': 'Temas da Índia do Rei',
   'escocesa-temas': 'Temas da Escocesa',
   'quatro-cavalos-temas': 'Temas dos Quatro Cavalos',
+  'colle-temas': 'Temas do Colle',
 }
 
 /** Explicação curta de cada tema, mostrada antes dos problemas. */
@@ -71,6 +75,8 @@ export const EXPLICACOES: Record<string, string> = {
     'Exercícios do livro de estratégia de Alexander Koblenz (treinador de Mikhail Tal): finais, estudos e posições de partidas de mestres. Em cada um, encontre o plano. Nos finais, muitas vezes a ideia é empatar com afogamento, oposição ou xeques pelo flanco; no meio-jogo, nem sempre há combinação: às vezes o certo é um lance de manobra que prepara o ataque.',
   grooten:
     'Exercícios de estratégia do livro de Herman Grooten, organizados pelos temas do livro (peões fracos, casas fortes, coluna aberta, par de bispos…). Quase nunca há combinação: procure o plano certo para a posição, e a linha mostra como o livro o executa.',
+  'livro-colle':
+    'Os exercícios do livro Ten ways to play with the Colle System, de David Regis: o quiz do capítulo 3 e os golpes que o livro destaca nas partidas e variantes. Quase todos são ataques ao rei típicos do Colle: o sacrifício em h7, o cavalo em e5 ou g5, a dama em h5 ou e4 e a torre que chega pela terceira ou quarta fileira. As explicações resumem as do livro; onde ele deixa a solução como desafio, a linha é do Stockfish, e a explicação avisa.',
   'livro-londres':
     'Os 60 exercícios do livro The Agile London System, de Romero e De Prado: 30 de tática e 30 de estratégia, tirados de partidas com o Sistema Londres, muitas delas comentadas no livro. A dificuldade varia bastante: alguns atacam o rei, outros só ganham material. Nos de estratégia, procure o melhor lance ou plano no espírito da abertura. As explicações resumem as soluções do livro.',
   siciliana:
@@ -109,6 +115,10 @@ export const EXPLICACOES: Record<string, string> = {
     'Problemas táticos das partidas históricas do Sistema Londres do material do curso (1.d4, Nf3 e Bf4 contra ...d5 e ...e6), sempre pelas brancas. O Stockfish percorreu cada partida e marcou os momentos em que só um lance ganhava, e em todos o mestre encontrou o lance. O adversário acaba de jogar: ache o lance e siga a combinação até o fim. Repare nos padrões típicos do Londres: o sacrifício em h7, a dama em h5, o cavalo em e5 e g5, as torres pela coluna h. Estão separados por fase (abertura, meio-jogo e finais) e por dificuldade.',
   'gambito-escoces':
     'Problemas táticos de partidas reais do Gambito Escocês (1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.Bc4, ou a mesma ideia pela Italiana, com 3.Bc4 e d4) jogadas no lichess, sempre pelas brancas. As pretas acabam de jogar: ache o melhor lance e siga a combinação até o fim. Estão separados pela fase da partida e por dificuldade, e cada um mostra a variante e o lance em que aconteceu. É um gambito de desenvolvimento rápido: procure os golpes em f7, as cravadas na coluna e e os ataques ao rei que ficou no centro.',
+  colle:
+    'Problemas táticos de partidas reais do Sistema Colle (1.d4, Nf3, e3, Bd3 e c3, contra ...d5 ou ...Nf6 e ...e6) e do Ataque Stonewall jogadas no lichess, sempre pelas brancas. As pretas acabam de jogar: ache o melhor lance e siga a combinação até o fim. Estão separados pela fase da partida e por dificuldade, e cada um mostra a variante e o lance em que aconteceu. Procure os golpes do livro: Bxh7+, o cavalo em e5 ou g5, a ruptura e4 e a dama em h5.',
+  'colle-pretas':
+    'Problemas táticos de partidas reais contra o Sistema Colle e o Ataque Stonewall jogadas no lichess, sempre pelas pretas. As brancas acabam de jogar: ache o melhor lance e siga a combinação até o fim. Estão separados pela fase da partida e por dificuldade, e cada um mostra a variante e o lance em que aconteceu.',
   'gambito-escoces-pretas':
     'Problemas táticos de partidas reais contra o Gambito Escocês (1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.Bc4, ou pela Italiana, com 3.Bc4 e d4) jogadas no lichess, sempre pelas pretas. As brancas acabam de jogar: ache o melhor lance e siga a combinação até o fim. Estão separados pela fase da partida e por dificuldade, e cada um mostra a variante e o lance em que aconteceu. Mostram tanto como punir um ataque precipitado das brancas quanto os golpes que você precisa evitar.',
   hangingPiece:

@@ -1,0 +1,256 @@
+{
+ "id": "livro-colle-outras",
+ "nome": "Colle contra o fianqueto da dama, 3…c5 e 3…Bg4",
+ "curso": "Ten ways to play with the Colle System",
+ "livro": true,
+ "fonte": "David Regis, Ten ways to play with the Colle System (Dawlish), capítulos 8 e 10",
+ "base": "1. d4",
+ "corPadrao": "w",
+ "grupos": [
+  {
+   "id": "b6",
+   "nome": "As pretas fazem o fianqueto da dama (…b6)"
+  },
+  {
+   "id": "c5",
+   "nome": "Gambito da Dama Aceito invertido: 3…c5"
+  },
+  {
+   "id": "bg4",
+   "nome": "O \"Errot\": 3…Bg4"
+  }
+ ],
+ "ordem": 15,
+ "linhas": [
+  {
+   "id": "c01",
+   "coluna": 1,
+   "grupo": "b6",
+   "nome": "3…b6 4.Bd3 Bb7 5.O-O d5 6.b3",
+   "lances": "1. d4 Nf6 2. Nf3 e6 3. e3 b6 4. Bd3 Bb7 5. O-O d5 6. b3 Nbd7 7. Bb2 Bd6 8. Ne5 O-O 9. Nd2 Ne4 10. f3 Nxd2 11. Qxd2 c5 12. Rad1 f6",
+   "avaliacao": "=",
+   "resumo": "As pretas cuidam do desenvolvimento da sua peça problemática, o bispo de c8. Em b7 ele fica na grande diagonal; em a6 pode trocar o bom bispo de d3 das brancas. É um dos melhores planos das pretas, e pode aparecer dentro das linhas dos outros capítulos. Contra ele o livro mostra 6.b3, à moda de Zukertort, que leva a uma posição mais ou menos igual. Com 6.c4 entra-se na Índia da Dama, e com 6...dxc4!? no Gambito da Dama Aceito. Dica do livro: as variantes com …d5 e …e6 são as grandes estradas do Colle; se as pretas não jogam …e6, fica mais difícil mostrar algum ataque com as ideias de sempre, e por isso nas outras defesas o livro sugere sistemas com c2-c4, embora já não sejam o Colle propriamente dito.",
+   "dicas": {
+    "3... b6": "As pretas cuidam do bispo de c8, a sua peça problemática: em b7 fica na grande diagonal, em a6 pode trocar o bom bispo de d3 das brancas.",
+    "4. Bd3": "O bispo de sempre no Colle, mirando h7.",
+    "5... d5": "Agora a posição pode cair em linhas dos outros capítulos.",
+    "6. b3": "À moda de Zukertort: o bispo de c1 vai para b2.",
+    "8. Ne5": "O cavalo ocupa e5, como no plano de Zukertort.",
+    "9... Ne4": "As pretas também ocupam a casa central.",
+    "10. f3": "O peão expulsa o cavalo de e4.",
+    "12... f6": "Mais ou menos igual, segundo o livro.",
+    "1. d4": "Avança o peão para d4.",
+    "1... Nf6": "O cavalo vai para f6.",
+    "2. Nf3": "O cavalo vai para f3.",
+    "2... e6": "Avança o peão para e6.",
+    "3. e3": "Avança o peão para e3.",
+    "4... Bb7": "O bispo vai para b7.",
+    "5. O-O": "Roque pequeno.",
+    "6... Nbd7": "O cavalo vai para d7.",
+    "7. Bb2": "O bispo vai para b2.",
+    "7... Bd6": "O bispo vai para d6.",
+    "8... O-O": "Roque pequeno.",
+    "9. Nd2": "O cavalo vai para d2.",
+    "10... Nxd2": "Captura o cavalo de d2 e ataca a torre de f1.",
+    "11. Qxd2": "Retoma em d2.",
+    "11... c5": "Avança o peão para c5.",
+    "12. Rad1": "A torre vai para d1."
+   }
+  },
+  {
+   "id": "c02",
+   "coluna": 2,
+   "grupo": "c5",
+   "nome": "3…c5 4.dxc5 Qa5+ 5.Nbd2 Nc6",
+   "lances": "1. d4 d5 2. Nf3 Nf6 3. e3 c5 4. dxc5 Qa5+ 5. Nbd2 Nc6 6. a3 Bg4 7. Be2 Qxc5 8. b4 Qb6 9. O-O Rd8 10. Bb2 e6 11. Nd4 Bxe2 12. Qxe2 Bd6 13. c4 dxc4",
+   "avaliacao": "⩲",
+   "resumo": "As pretas cutucam o centro antes de fazer qualquer outra coisa: é um Gambito da Dama Aceito com as cores invertidas. Agora 4.Bd3 é respondido por 4...c4, então as brancas precisam tentar outra coisa, e 4.dxc5 é o mais comum. As pretas têm um pouco de trabalho para recuperar o peão com 4...Qa5+ 5.Nbd2. Depois de 5...Nc6, 13.c4 ameaça 14.c5, que ganha uma peça; por isso 13...dxc4, e a posição se abre para os bispos brancos.",
+   "dicas": {
+    "3... c5": "As pretas cutucam o centro antes de fazer qualquer outra coisa: um Gambito da Dama Aceito com as cores invertidas.",
+    "4. dxc5": "O mais comum, porque 4.Bd3 é respondido por 4...c4.",
+    "4... Qa5+": "As pretas têm um pouco de trabalho para recuperar o peão.",
+    "5. Nbd2": "O cavalo tapa o xeque.",
+    "6. a3": "O peão prepara b4, que defende c5 ou expulsa a dama.",
+    "8. b4": "Com ganho de tempo sobre a dama.",
+    "13. c4": "Ameaça 14.c5, que ganha uma peça: o peão garfaria a dama de b6 e o bispo de d6.",
+    "13... dxc4": "Obrigatório, e a posição se abre para os bispos brancos.",
+    "1... d5": "Avança o peão para d5.",
+    "2. Nf3": "O cavalo vai para f3.",
+    "2... Nf6": "O cavalo vai para f6.",
+    "3. e3": "Avança o peão para e3.",
+    "5... Nc6": "O cavalo vai para c6.",
+    "6... Bg4": "O bispo vai para g4.",
+    "7. Be2": "O bispo vai para e2.",
+    "7... Qxc5": "Captura o peão de c5.",
+    "8... Qb6": "A dama vai para b6.",
+    "9. O-O": "Roque pequeno.",
+    "9... Rd8": "A torre vai para d8.",
+    "10. Bb2": "O bispo vai para b2.",
+    "10... e6": "Avança o peão para e6.",
+    "11. Nd4": "O cavalo vai para d4 e oferece a troca dos cavalos.",
+    "11... Bxe2": "Captura o bispo de e2 e ataca a dama de d1 e a torre de f1.",
+    "12. Qxe2": "Retoma em e2.",
+    "12... Bd6": "O bispo vai para d6."
+   }
+  },
+  {
+   "id": "c03",
+   "coluna": 3,
+   "grupo": "bg4",
+   "nome": "3…Bg4 4.c4! c6 5.cxd5 Bxf3!",
+   "lances": "1. d4 d5 2. Nf3 Nf6 3. e3 Bg4 4. c4 c6 5. cxd5 Bxf3 6. Qxf3 cxd5 7. Nc3 Nc6 8. Bd2 e6 9. Bd3 Be7 10. O-O O-O",
+   "avaliacao": null,
+   "resumo": "As pretas de novo tiram primeiro o bispo da dama, desta vez para g4. Como na variante anterior, o melhor plano das brancas é 4.c4!, com ideias parecidas às da Eslava lenta, inclusive Qb3. Com 4...c6 surge uma Eslava de verdade, que parece um Ataque Torre invertido: o estudioso inglês James Vigus a chama de \"Errot\" (Torre ao contrário). As brancas jogam como na Eslava lenta, 5.cxd5; o melhor das pretas é 5...Bxf3!, e depois de 10...O-O o par de bispos brancos está um pouco quieto. As brancas podem tentar organizar e4 ou lançar o peão f. A outra linha crítica é 5.h3.",
+   "dicas": {
+    "3... Bg4": "As pretas de novo tiram primeiro o bispo da dama, desta vez para g4.",
+    "4. c4": "4.c4! — Como na variante anterior, é o melhor plano das brancas, com ideias parecidas às da Eslava lenta, inclusive Qb3.",
+    "4... c6": "Uma Eslava de verdade, que parece um Ataque Torre invertido: James Vigus a chama de \"Errot\".",
+    "5. cxd5": "As brancas jogam como na Eslava lenta.",
+    "5... Bxf3": "5...Bxf3! — O melhor: as pretas trocam o bispo antes de Qb3.",
+    "10... O-O": "O par de bispos brancos está um pouco quieto: as brancas podem tentar organizar e4 ou lançar o peão f.",
+    "6. Qxf3": "Retoma em f3 e defende o peão de d5.",
+    "6... cxd5": "Captura o peão de d5.",
+    "7. Nc3": "O cavalo vai para c3.",
+    "7... Nc6": "O cavalo vai para c6.",
+    "8. Bd2": "O bispo vai para d2.",
+    "8... e6": "Avança o peão para e6.",
+    "9. Bd3": "O bispo vai para d3.",
+    "9... Be7": "O bispo vai para e7.",
+    "10. O-O": "Roque pequeno."
+   }
+  }
+ ],
+ "notas": [
+  {
+   "id": "c01-a",
+   "nota": "a",
+   "rotulo": "(a)",
+   "coluna": 1,
+   "linhaBase": "c01",
+   "desvioNoLance": 11,
+   "lances": "1. d4 Nf6 2. Nf3 e6 3. e3 b6 4. Bd3 Bb7 5. O-O d5 6. c4",
+   "avaliacao": null,
+   "foraDoTreino": true,
+   "comentario": "Com 6.c4 entra-se numa linha da Índia da Dama, que em geral é boa para as pretas, mas não é fácil para nenhum dos lados!",
+   "dicas": {
+    "6. c4": "Uma linha da Índia da Dama, difícil para os dois lados."
+   }
+  },
+  {
+   "id": "c01-a-1",
+   "nota": "a",
+   "rotulo": "(a) 1",
+   "coluna": 1,
+   "linhaBase": "c01-a",
+   "desvioNoLance": 12,
+   "lances": "1. d4 Nf6 2. Nf3 e6 3. e3 b6 4. Bd3 Bb7 5. O-O d5 6. c4 dxc4",
+   "avaliacao": null,
+   "comentario": "Também aqui, 6...dxc4!? leva a mais uma abertura, uma linha do Gambito da Dama Aceito, que também é boa para as pretas.",
+   "dicas": {
+    "6... dxc4": "6...dxc4!? — Leva ao Gambito da Dama Aceito."
+   }
+  },
+  {
+   "id": "c02-a",
+   "nota": "a",
+   "rotulo": "(a)",
+   "coluna": 2,
+   "linhaBase": "c02",
+   "desvioNoLance": 7,
+   "lances": "1. d4 d5 2. Nf3 Nf6 3. e3 c5 4. Bd3 c4",
+   "avaliacao": null,
+   "foraDoTreino": true,
+   "comentario": "Agora 4.Bd3 é respondido por 4...c4, que expulsa o bispo; por isso as brancas precisam tentar outra coisa.",
+   "dicas": {
+    "4. Bd3": "O bispo sai para d3, mas é expulso por 4...c4."
+   }
+  },
+  {
+   "id": "c02-b",
+   "nota": "b",
+   "rotulo": "(b)",
+   "coluna": 2,
+   "linhaBase": "c02",
+   "desvioNoLance": 10,
+   "lances": "1. d4 d5 2. Nf3 Nf6 3. e3 c5 4. dxc5 Qa5+ 5. Nbd2 Qxc5 6. a3 g6 7. b4 Qc3 8. Rb1 Bg7 9. Bb2 Qc7 10. c4 dxc4 11. Bxc4 O-O 12. Rc1 Qd8 13. Qb3 e6 14. O-O Nbd7 15. Rfd1",
+   "avaliacao": "⩲",
+   "comentario": "Se 5...Qxc5, as brancas ganham tempo atacando a dama com a3 e b4: depois de 15.Rfd1 elas têm uma boa vantagem, embora as pretas estejam sólidas.",
+   "dicas": {
+    "5... Qxc5": "A dama retoma o peão na hora."
+   }
+  },
+  {
+   "id": "c02-c",
+   "nota": "c",
+   "rotulo": "(c)",
+   "coluna": 2,
+   "linhaBase": "c02",
+   "desvioNoLance": 8,
+   "lances": "1. d4 d5 2. Nf3 Nf6 3. e3 c5 4. dxc5 e6 5. b4 a5 6. c3 axb4 7. cxb4 b6 8. Bb5+ Bd7 9. Bxd7+ Nbxd7 10. a4 bxc5 11. b5",
+   "avaliacao": null,
+   "comentario": "Há uma linha ótima se as pretas jogam 4...e6, para quem gosta: 5.b4! a5 6.c3 axb4 7.cxb4 b6 8.Bb5+! Bd7 9.Bxd7+ Nbxd7 10.a4 bxc5 11.b5!. Agora é só empurrar os peões passados sempre que puder. Se as pretas conseguirem …e5, garanta que pode responder com e4, para não ser atropelado no centro. É outra ideia da Semieslava, a Variante Abrahams-Noteboom, com as cores invertidas.",
+   "dicas": {
+    "4... e6": "As pretas deixam o peão de c5 para depois."
+   }
+  },
+  {
+   "id": "c02-d",
+   "nota": "d",
+   "rotulo": "(d)",
+   "coluna": 2,
+   "linhaBase": "c02",
+   "desvioNoLance": 7,
+   "lances": "1. d4 d5 2. Nf3 Nf6 3. e3 c5 4. c3 Bg4 5. Nbd2 Nc6 6. Qa4 Qb6 7. Ne5 e6 8. Nxg4 Nxg4 9. dxc5 Bxc5 10. Qxg4",
+   "avaliacao": "+−",
+   "referencia": "Lucio–Schneider, Avoine 2003",
+   "foraDoTreino": true,
+   "comentario": "Em Lucio–Schneider (Avoine 2003) as brancas jogaram 4.c3, e depois de 4...Bg4 5.Nbd2 Nc6 6.Qa4 Qb6 7.Ne5 e6 veio o golpe 8.Nxg4! Nxg4 9.dxc5 Bxc5 10.Qxg4, e as pretas abandonaram: com 9.dxc5 a quarta fileira se abriu, e a dama de a4 alcançou o cavalo de g4 (exercício do livro).",
+   "dicas": {
+    "4. c3": "O triângulo do Colle, em vez de 4.dxc5."
+   }
+  },
+  {
+   "id": "c03-a",
+   "nota": "a",
+   "rotulo": "(a)",
+   "coluna": 3,
+   "linhaBase": "c03",
+   "desvioNoLance": 8,
+   "lances": "1. d4 d5 2. Nf3 Nf6 3. e3 Bg4 4. c4 dxc4",
+   "avaliacao": null,
+   "comentario": "4...dxc4 é a Variante Alekhine do Gambito da Dama Aceito, uma linha bem complicada.",
+   "dicas": {
+    "4... dxc4": "A Variante Alekhine do Gambito da Dama Aceito."
+   }
+  },
+  {
+   "id": "c03-b",
+   "nota": "b",
+   "rotulo": "(b)",
+   "coluna": 3,
+   "linhaBase": "c03",
+   "desvioNoLance": 10,
+   "lances": "1. d4 d5 2. Nf3 Nf6 3. e3 Bg4 4. c4 c6 5. cxd5 cxd5 6. Qb3",
+   "avaliacao": null,
+   "comentario": "Se 5...cxd5, 6.Qb3! ataca b7, como na Eslava lenta.",
+   "dicas": {
+    "5... cxd5": "O peão retoma, mas b7 fica fraco."
+   }
+  },
+  {
+   "id": "c03-c",
+   "nota": "c",
+   "rotulo": "(c)",
+   "coluna": 3,
+   "linhaBase": "c03",
+   "desvioNoLance": 9,
+   "lances": "1. d4 d5 2. Nf3 Nf6 3. e3 Bg4 4. c4 c6 5. h3",
+   "avaliacao": null,
+   "foraDoTreino": true,
+   "comentario": "A outra linha crítica: as brancas perguntam ao bispo de g4 o que ele vai fazer.",
+   "dicas": {
+    "5. h3": "A outra linha crítica."
+   }
+  }
+ ]
+}

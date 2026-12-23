@@ -17,3 +17,12 @@ o `f` deixa a nota fora do treino, e `a-5-1` é subnota de `a-5`.
 Partidas completas: `node scripts/livro/partidas.mjs` (precisa de `livro.txt`) → `data/estudos/livro-londres.json`.
 Exercícios (caps. 11 e 12): `node scripts/livro/exercicios.mjs` → `data/taticas/livro-londres-{taticas,estrategia}.json`; as posições
 foram lidas dos diagramas do PDF e conferidas entre enunciado e solução.
+
+# Livro Ten ways to play with the Colle System (David Regis)
+
+Fonte: `fotos/10colle.pdf` (fora do git). O texto sai com `pdftotext -raw`; os diagramas vêm numa fonte de xadrez
+(cada letra é uma peça) e foram decodificados e conferidos com os lances do livro.
+- Capítulos de Aberturas: escritos à mão em `scripts/curso/livro-colle-*.cjs` (+ `-dicas.cjs`), depois
+  `node scripts/curso/redigir.mjs <capitulo>` (dicas que faltam), `node scripts/curso/gerar.cjs <capitulo>` e `node scripts/motor.cjs …`.
+- Partidas completas e exercícios: `node scripts/livro/colle.mjs` → `data/estudos/livro-colle.json` e
+  `data/taticas/livro-colle-{1-quiz,2-golpes}.json`.

@@ -41,6 +41,17 @@ describe('problemas táticos', () => {
     }
   })
 
+  it('exercícios do livro do Colle: o quiz (7) e os golpes das partidas (10), com tarefa e explicação', () => {
+    const livro = todos.filter((c) => c.tema === 'livro-colle')
+    expect(livro.map((c) => c.problemas.length)).toEqual([7, 10])
+    expect(EXPLICACOES['livro-colle'] && AUTORES_DOS_LIVROS['livro-colle']).toBeTruthy()
+    for (const c of livro) for (const p of c.problemas) {
+      expect(p.tarefa && p.explicacao && p.partida).toBeTruthy()
+      for (const san of p.solucoes) expect(new Chess(p.fen).move(san).san).toBe(san)
+      expect(p.solucoes[0]).toBe(p.linha![0])
+    }
+  })
+
   it('aceita outro primeiro lance que o livro dá como bom, só no primeiro lance', () => {
     const p = { n: 1, fen: '', solucoes: ['Qe6', 'Rh7'], linha: ['Qe6', 'Rxc2+', 'Kxc2'] }
     expect(conferirLanceTatico(p, 0, 'Rh7', false)).toBe('fim')
@@ -58,7 +69,7 @@ describe('problemas táticos', () => {
     expect(new Set(temas.map((c) => c.tema))).toEqual(
       new Set(['siciliana-temas-dragao', 'siciliana-temas-aberta', 'siciliana-temas-fechada', 'siciliana-temas-quatro-cavalos', 'londres-temas',
         'italiana-temas', 'ruy-lopez-temas', 'petrov-temas', 'india-do-rei-temas',
-        'escocesa-temas', 'quatro-cavalos-temas']),
+        'escocesa-temas', 'quatro-cavalos-temas', 'colle-temas']),
     )
     for (const c of temas) {
       expect(c.explicacao).toBeTruthy()

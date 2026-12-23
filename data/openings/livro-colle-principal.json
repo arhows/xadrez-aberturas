@@ -1,0 +1,459 @@
+{
+ "id": "livro-colle-principal",
+ "nome": "Colle: a grande linha principal (…Nc6 e …Bd6)",
+ "curso": "Ten ways to play with the Colle System",
+ "livro": true,
+ "fonte": "David Regis, Ten ways to play with the Colle System (Dawlish), capítulo 5",
+ "base": "1. d4",
+ "corPadrao": "w",
+ "grupos": [
+  {
+   "id": "e5",
+   "nome": "Contra-ataque: 9…e5"
+  },
+  {
+   "id": "dxe4",
+   "nome": "Trocas: 9…dxe4"
+  },
+  {
+   "id": "qc7",
+   "nome": "Desenvolvimento: 9…Qc7"
+  }
+ ],
+ "ordem": 12,
+ "linhas": [
+  {
+   "id": "c01",
+   "coluna": 1,
+   "grupo": "e5",
+   "nome": "9…e5 10.exd5 Nxd5 11.Ne4 Be7 12.Qe2",
+   "lances": "1. d4 d5 2. Nf3 Nf6 3. e3 e6 4. Bd3 c5 5. c3 Nc6 6. Nbd2 Bd6 7. O-O O-O 8. dxc5 Bxc5 9. e4 e5 10. exd5 Nxd5 11. Ne4 Be7 12. Qe2 Qc7 13. Ng3",
+   "avaliacao": null,
+   "resumo": "Com …Nc6 e …Bd6 as pretas arrumam as peças do jeito mais natural e sólido, e ainda esperam jogar …e6-e5 antes que as brancas joguem e3-e4. Mas nem tudo está resolvido: as brancas têm um tempo a mais, a posição preta pode ficar um pouco solta e, quando o centro se abre, os defensores do rei preto costumam ser trocados e as brancas ganham ataque. Roque antes de e4, e depois de 8.dxc5 Bxc5 9.e4 as pretas escolhem. Com 9...e5 elas contra-atacam no centro; depois de 12.Qe2 há muitas maneiras de errar, e o melhor é 12...Qc7! 13.Ng3, com tudo ainda por jogar.",
+   "dicas": {
+    "3. e3": "As brancas trancam o bispo de c1, mas preparam Bd3 e a ruptura e3-e4.",
+    "4. Bd3": "O bispo mira h7 e cobre e4.",
+    "5. c3": "O triângulo do Colle: o peão c apoia d4, impede …Nb4 contra o bispo de d3 e mantém viva a ruptura e3-e4.",
+    "5... Nc6": "O cavalo pressiona d4.",
+    "6... Bd6": "Com …Nc6 e …Bd6 as pretas arrumam as peças do jeito mais natural e sólido. Elas também esperam jogar …e6-e5 antes que as brancas joguem e3-e4!",
+    "7. O-O": "O certo: roque antes de jogar e4. Com 7.e4? as brancas acabam sem ataque e com um peão fraco.",
+    "8. dxc5": "As brancas tomam em c5 antes de avançar o peão e. Depois de dxc5 e a retomada, a ruptura e3-e4 vem sem que as pretas possam criar um alvo no centro (não há mais peão isolado).",
+    "9. e4": "A ruptura do Colle. Agora as pretas têm uma grande escolha: 9...e5 (contra-ataque), 9...Qc7 (desenvolvimento) ou 9...dxe4 (trocas).",
+    "9... e5": "O contra-ataque: as pretas também lutam pelo centro.",
+    "10. exd5": "As brancas abrem o centro.",
+    "10... Nxd5": "Com 10...Qxd5, as brancas respondem 11.Qc2! e 12.Ne4!.",
+    "11. Ne4": "O cavalo ataca o bispo de c5 com ganho de tempo.",
+    "11... Be7": "12.Ng3 agora seria respondido por 12...f5!.",
+    "12. Qe2": "A dama ataca e5 e se liga à coluna e. Há muitas maneiras de as pretas errarem aqui.",
+    "12... Qc7": "12...Qc7! — O melhor: a dama defende e5 sem enfraquecer o rei.",
+    "13. Ng3": "Tudo ainda está por jogar.",
+    "1. d4": "Avança o peão para d4.",
+    "1... d5": "Avança o peão para d5.",
+    "2. Nf3": "O cavalo vai para f3.",
+    "2... Nf6": "O cavalo vai para f6.",
+    "3... e6": "Avança o peão para e6.",
+    "4... c5": "Avança o peão para c5.",
+    "6. Nbd2": "O cavalo vai para d2.",
+    "7... O-O": "Roque pequeno.",
+    "8... Bxc5": "Retoma em c5."
+   }
+  },
+  {
+   "id": "c02",
+   "coluna": 2,
+   "grupo": "dxe4",
+   "nome": "9…dxe4 10.Nxe4 Nxe4 11.Bxe4 Qxd1?! 12.Rxd1 f6 13.b4!",
+   "lances": "1. d4 d5 2. Nf3 Nf6 3. e3 e6 4. Bd3 c5 5. c3 Nc6 6. Nbd2 Bd6 7. O-O O-O 8. dxc5 Bxc5 9. e4 dxe4 10. Nxe4 Nxe4 11. Bxe4 Qxd1 12. Rxd1 f6 13. b4 Bb6 14. a4 e5 15. a5 Bc7 16. a6 Rd8 17. Rxd8+ Nxd8 18. Be3 Bb6 19. axb7 Bxb7 20. Bxb7",
+   "avaliacao": "±",
+   "resumo": "Com 9...dxe4 as pretas trocam peças, e podem parar de trocar a qualquer momento (10...Be7). Se trocam tudo, inclusive as damas com 11...Qxd1?!, a posição não é muito emocionante, mas todas as vantagens são das brancas: os dois bispos, a maioria na ala da dama e o avanço b4 e a4 que empurra o bispo preto. No exemplo do livro os peões da ala da dama avançam até a6 e as brancas ganham material (1–0).",
+   "dicas": {
+    "9... dxe4": "As pretas trocam peças. Elas podem parar de trocar a qualquer momento, por exemplo com 10...Be7.",
+    "10... Nxe4": "As pretas continuam trocando.",
+    "11... Qxd1": "11...Qxd1?! — Troca as damas, mas o final é das brancas.",
+    "12... f6": "O peão tira o bispo de e4 da diagonal longa e prepara …e5.",
+    "13. b4": "13.b4! — Com ganho de tempo sobre o bispo de c5, os peões da ala da dama avançam.",
+    "14. a4": "Não é uma posição muito emocionante, mas todas as vantagens são das brancas: os dois bispos e a maioria na ala da dama.",
+    "14... e5": "O exemplo do livro continua assim.",
+    "16. a6": "O peão chega a a6 e ameaça romper em b7.",
+    "19. axb7": "A maioria da ala da dama rompeu.",
+    "20. Bxb7": "As brancas ganham material (1–0).",
+    "10. Nxe4": "Retoma em e4, oferece a troca dos cavalos e ataca o bispo de c5.",
+    "11. Bxe4": "Retoma em e4.",
+    "12. Rxd1": "Retoma em d1.",
+    "13... Bb6": "O bispo vai para b6.",
+    "15. a5": "Avança o peão para a5 e ataca o bispo de b6.",
+    "15... Bc7": "O bispo vai para c7.",
+    "16... Rd8": "A torre vai para d8 e ataca a torre de d1.",
+    "17. Rxd8+": "Captura a torre de d8 e dá xeque.",
+    "17... Nxd8": "Retoma em d8.",
+    "18. Be3": "O bispo vai para e3.",
+    "18... Bb6": "O bispo vai para b6 e oferece a troca dos bispos.",
+    "19... Bxb7": "Retoma em b7 e ataca o bispo de e4."
+   }
+  },
+  {
+   "id": "c03",
+   "coluna": 3,
+   "grupo": "qc7",
+   "nome": "9…Qc7 10.Qe2 Bd6 11.Re1",
+   "lances": "1. d4 d5 2. Nf3 Nf6 3. e3 e6 4. Bd3 c5 5. c3 Nc6 6. Nbd2 Bd6 7. O-O O-O 8. dxc5 Bxc5 9. e4 Qc7 10. Qe2 Bd6 11. Re1 Ng4 12. h3 Nge5 13. Nxe5 Nxe5 14. exd5 exd5 15. Nf3 Nxf3+ 16. Qxf3 Be6 17. Be3",
+   "avaliacao": "⩲",
+   "resumo": "Com 9...Qc7 as pretas se desenvolvem e esperam. Já se tentou de tudo depois de 10.Qe2, mas os melhores lances são 10...h6 e 10...Bd6; o lance do bispo é o mais antigo e provavelmente não é tão bom. As brancas conseguem bom jogo contra o peão isolado das pretas com 11.Re1, e depois de 16...Be6 tanto 17.Qh5 quanto 17.Be3 são promissores. O plano é trocar os bispos de casas escuras e deixar as pretas com a peça menor pior.",
+   "dicas": {
+    "9... Qc7": "As pretas se desenvolvem e esperam.",
+    "10. Qe2": "10.exd5!? também pode ser jogado. Depois de 10.Qe2 já se tentou de tudo, mas os melhores lances são 10...h6 e 10...Bd6.",
+    "10... Bd6": "O lance mais antigo, provavelmente não tão bom quanto 10...h6.",
+    "11. Re1": "As brancas conseguem bom jogo contra o peão isolado das pretas.",
+    "15. Nf3": "15.Nf3! — O cavalo oferece a troca e mira d4 e e5.",
+    "16... Be6": "Agora 17.Qh5 e 17.Be3 são promissores para as brancas.",
+    "17. Be3": "As brancas devem trocar os bispos de casas escuras e deixar as pretas com a peça menor pior.",
+    "11... Ng4": "O cavalo vai para g4.",
+    "12. h3": "Avança o peão para h3 e ataca o cavalo de g4.",
+    "12... Nge5": "O cavalo vai para e5 e oferece a troca dos cavalos.",
+    "13. Nxe5": "Captura o cavalo de e5 e oferece a troca dos cavalos.",
+    "13... Nxe5": "Retoma em e5.",
+    "14. exd5": "Captura o peão de d5.",
+    "14... exd5": "Retoma em d5.",
+    "15... Nxf3+": "Captura o cavalo de f3, dá xeque e ataca a torre de e1.",
+    "16. Qxf3": "Retoma em f3 e ataca o peão de d5."
+   }
+  },
+  {
+   "id": "c04",
+   "coluna": 4,
+   "grupo": "qc7",
+   "nome": "9…Qc7 10.Qe2 h6 11.e5",
+   "lances": "1. d4 d5 2. Nf3 Nf6 3. e3 e6 4. Bd3 c5 5. c3 Nc6 6. Nbd2 Bd6 7. O-O O-O 8. dxc5 Bxc5 9. e4 Qc7 10. Qe2 h6 11. e5 Ng4 12. Nb3 Bb6 13. Nbd4 f6",
+   "avaliacao": null,
+   "resumo": "O lance 10...h6 é o recomendado pelos livros mais recentes como a melhor linha das pretas, e é popular entre os jogadores estudiosos. A teoria ainda está se assentando: se as brancas não conseguem mostrar vantagem com algo como 11.e5 Ng4 12.Nb3 Bb6 13.Nbd4 f6, devem montar a posição mais devagar com 11.Bc2 e …Rd8.",
+   "dicas": {
+    "10... h6": "O lance recomendado pelos livros mais recentes como a melhor linha das pretas, e popular entre os jogadores estudiosos.",
+    "11. e5": "A tentativa direta. A teoria ainda está se assentando: se as brancas não mostram vantagem com 11.e5, devem montar a posição mais devagar com 11.Bc2.",
+    "13... f6": "Aqui termina a linha do livro.",
+    "11... Ng4": "O cavalo vai para g4.",
+    "12. Nb3": "O cavalo vai para b3 e ataca o bispo de c5.",
+    "12... Bb6": "O bispo vai para b6.",
+    "13. Nbd4": "O cavalo vai para d4 e oferece a troca dos cavalos."
+   }
+  }
+ ],
+ "notas": [
+  {
+   "id": "c01-a",
+   "nota": "a",
+   "rotulo": "(a)",
+   "coluna": 1,
+   "linhaBase": "c01",
+   "desvioNoLance": 13,
+   "lances": "1. d4 d5 2. Nf3 Nf6 3. e3 e6 4. Bd3 c5 5. c3 Nc6 6. Nbd2 Bd6 7. e4 cxd4 8. cxd4 dxe4 9. Nxe4 Nxe4 10. Bxe4 Bb4+ 11. Bd2 Bxd2+ 12. Qxd2",
+   "avaliacao": null,
+   "foraDoTreino": true,
+   "comentario": "Por isso as brancas rocam antes de jogar e4: depois de 7.e4? cxd4 8.cxd4 dxe4 9.Nxe4 Nxe4 10.Bxe4 Bb4+ 11.Bd2 Bxd2+ 12.Qxd2, elas não têm ataque nenhum e ficam com um peão fraco. 7.O-O é o certo.",
+   "dicas": {
+    "7. e4": "7.e4? — Cedo demais: as brancas acabam sem ataque e com um peão fraco."
+   }
+  },
+  {
+   "id": "c01-b",
+   "nota": "b",
+   "rotulo": "(b)",
+   "coluna": 1,
+   "linhaBase": "c01",
+   "desvioNoLance": 14,
+   "lances": "1. d4 d5 2. Nf3 Nf6 3. e3 e6 4. Bd3 c5 5. c3 Nc6 6. Nbd2 Bd6 7. O-O e5 8. dxe5 Nxe5 9. Nxe5 Bxe5 10. e4",
+   "avaliacao": null,
+   "comentario": "Do mesmo modo, as pretas não conseguem jogar 7...e5 sem problemas: 8.dxe5 Nxe5 9.Nxe5 Bxe5 10.e4!, e agora as brancas ameaçam 11.f4 e 12.e5.",
+   "dicas": {
+    "7... e5": "O peão e avança antes da ruptura das brancas."
+   }
+  },
+  {
+   "id": "c01-b-1",
+   "nota": "b",
+   "rotulo": "(b) 1",
+   "coluna": 1,
+   "linhaBase": "c01-b",
+   "desvioNoLance": 20,
+   "lances": "1. d4 d5 2. Nf3 Nf6 3. e3 e6 4. Bd3 c5 5. c3 Nc6 6. Nbd2 Bd6 7. O-O e5 8. dxe5 Nxe5 9. Nxe5 Bxe5 10. e4 Bxh2+ 11. Kxh2 Ng4+ 12. Kg1 Qh4 13. Nf3",
+   "avaliacao": "+−",
+   "comentario": "10...Bxh2+? não funciona por causa de 11.Kxh2 Ng4+ 12.Kg1 Qh4 13.Nf3!: o cavalo defende h2 e as pretas ficam com uma peça a menos.",
+   "dicas": {
+    "10... Bxh2+": "10...Bxh2+? — Não funciona."
+   }
+  },
+  {
+   "id": "c01-b-2",
+   "nota": "b",
+   "rotulo": "(b) 2",
+   "coluna": 1,
+   "linhaBase": "c01-b",
+   "desvioNoLance": 20,
+   "lances": "1. d4 d5 2. Nf3 Nf6 3. e3 e6 4. Bd3 c5 5. c3 Nc6 6. Nbd2 Bd6 7. O-O e5 8. dxe5 Nxe5 9. Nxe5 Bxe5 10. e4 dxe4 11. Nxe4 Nxe4 12. Bxe4 Qxd1 13. Rxd1 O-O 14. Be3",
+   "avaliacao": "⩲",
+   "comentario": "Se 10...dxe4 11.Nxe4 Nxe4? 12.Bxe4 Qxd1?! 13.Rxd1 O-O 14.Be3, os bispos mandam no tabuleiro, e as pretas precisam entregar um peão para tirar o bispo de c8.",
+   "dicas": {
+    "10... dxe4": "O peão toma em e4."
+   }
+  },
+  {
+   "id": "c01-b-2-1",
+   "nota": "b",
+   "rotulo": "(b) 2.1",
+   "coluna": 1,
+   "linhaBase": "c01-b-2",
+   "desvioNoLance": 22,
+   "lances": "1. d4 d5 2. Nf3 Nf6 3. e3 e6 4. Bd3 c5 5. c3 Nc6 6. Nbd2 Bd6 7. O-O e5 8. dxe5 Nxe5 9. Nxe5 Bxe5 10. e4 dxe4 11. Nxe4 Bxh2+ 12. Kxh2 Ng4+ 13. Kg1 Qh4 14. Bf4",
+   "avaliacao": "+−",
+   "comentario": "11...Bxh2+? também falha: 12.Kxh2 Ng4+ 13.Kg1 Qh4 14.Bf4, e o bispo defende h2.",
+   "dicas": {
+    "11... Bxh2+": "11...Bxh2+? — Também não funciona."
+   }
+  },
+  {
+   "id": "c01-b-2-2",
+   "nota": "b",
+   "rotulo": "(b) 2.2",
+   "coluna": 1,
+   "linhaBase": "c01-b-2",
+   "desvioNoLance": 22,
+   "lances": "1. d4 d5 2. Nf3 Nf6 3. e3 e6 4. Bd3 c5 5. c3 Nc6 6. Nbd2 Bd6 7. O-O e5 8. dxe5 Nxe5 9. Nxe5 Bxe5 10. e4 dxe4 11. Nxe4 O-O",
+   "avaliacao": null,
+   "comentario": "11...O-O! era o certo para as pretas.",
+   "dicas": {
+    "11... O-O": "11...O-O! — O certo."
+   }
+  },
+  {
+   "id": "c01-b-2-3",
+   "nota": "b",
+   "rotulo": "(b) 2.3",
+   "coluna": 1,
+   "linhaBase": "c01-b-2",
+   "desvioNoLance": 24,
+   "lances": "1. d4 d5 2. Nf3 Nf6 3. e3 e6 4. Bd3 c5 5. c3 Nc6 6. Nbd2 Bd6 7. O-O e5 8. dxe5 Nxe5 9. Nxe5 Bxe5 10. e4 dxe4 11. Nxe4 Nxe4 12. Bxe4 O-O 13. Bxh7+",
+   "avaliacao": null,
+   "comentario": "12...O-O? perde um peão para 13.Bxh7+.",
+   "dicas": {
+    "12... O-O": "12...O-O? — Perde um peão."
+   }
+  },
+  {
+   "id": "c01-c",
+   "nota": "c",
+   "rotulo": "(c)",
+   "coluna": 1,
+   "linhaBase": "c01",
+   "desvioNoLance": 17,
+   "lances": "1. d4 d5 2. Nf3 Nf6 3. e3 e6 4. Bd3 c5 5. c3 Nc6 6. Nbd2 Bd6 7. O-O O-O 8. dxc5 Bxc5 9. b4",
+   "avaliacao": null,
+   "foraDoTreino": true,
+   "comentario": "David Rudel acha que, nesta posição, as brancas deveriam jogar 9.b4!?, uma ideia tirada direto da Semieslava, variante Meran. À medida que você aprende outras aberturas, vai reconhecer e aproveitar ideias que passam de uma para outra, como esta.",
+   "dicas": {
+    "9. b4": "9.b4!? — Uma ideia tirada direto da Semieslava, variante Meran."
+   }
+  },
+  {
+   "id": "c01-d",
+   "nota": "d",
+   "rotulo": "(d)",
+   "coluna": 1,
+   "linhaBase": "c01",
+   "desvioNoLance": 19,
+   "lances": "1. d4 d5 2. Nf3 Nf6 3. e3 e6 4. Bd3 c5 5. c3 Nc6 6. Nbd2 Bd6 7. O-O O-O 8. dxc5 Bxc5 9. e4 e5 10. Qe2 Qc7 11. exd5 Nxd5 12. Bxh7+ Kxh7 13. Qe4+ Kg8 14. Qxd5",
+   "avaliacao": null,
+   "referencia": "Vasseur–Moulain, França 1996",
+   "foraDoTreino": true,
+   "comentario": "10.Qe2 é outra ideia. Em Vasseur–Moulain (campeonato francês por equipes, 1996) as pretas responderam 10...Qc7, e 11.exd5! Nxd5 12.Bxh7+! Kxh7 13.Qe4+ Kg8 14.Qxd5 ganhou um peão. É um dos exercícios do livro.",
+   "dicas": {
+    "10. Qe2": "Outra ideia: a dama se liga à coluna e antes de abrir o centro."
+   }
+  },
+  {
+   "id": "c01-e",
+   "nota": "e",
+   "rotulo": "(e)",
+   "coluna": 1,
+   "linhaBase": "c01",
+   "desvioNoLance": 20,
+   "lances": "1. d4 d5 2. Nf3 Nf6 3. e3 e6 4. Bd3 c5 5. c3 Nc6 6. Nbd2 Bd6 7. O-O O-O 8. dxc5 Bxc5 9. e4 e5 10. exd5 Qxd5 11. Qc2 Bg4 12. Ne4 Bxf3 13. gxf3 Kh8",
+   "avaliacao": null,
+   "referencia": "Narciso Dublan–Barczay, Budapeste 2001",
+   "comentario": "Se 10...Qxd5, as brancas jogam 11.Qc2! e 12.Ne4!. Em Narciso Dublan–Barczay (Budapeste 2001) seguiu 11...Bg4 12.Ne4 Bxf3 13.gxf3 Kh8. As pretas defenderam o rei, mas o bispo de c5 ficou solto: o livro propõe c4!, que mina o apoio do bispo (exercício do livro).",
+   "dicas": {
+    "10... Qxd5": "A dama retoma em d5, mas fica exposta: as brancas respondem 11.Qc2! e 12.Ne4!."
+   }
+  },
+  {
+   "id": "c01-f",
+   "nota": "f",
+   "rotulo": "(f)",
+   "coluna": 1,
+   "linhaBase": "c01",
+   "desvioNoLance": 23,
+   "lances": "1. d4 d5 2. Nf3 Nf6 3. e3 e6 4. Bd3 c5 5. c3 Nc6 6. Nbd2 Bd6 7. O-O O-O 8. dxc5 Bxc5 9. e4 e5 10. exd5 Nxd5 11. Ne4 Be7 12. Ng3 f5",
+   "avaliacao": null,
+   "foraDoTreino": true,
+   "comentario": "12.Ng3 é respondido por 12...f5!, e os peões pretos tomam conta do centro.",
+   "dicas": {
+    "12. Ng3": "O cavalo recua para g3, mas permite 12...f5!."
+   }
+  },
+  {
+   "id": "c01-g",
+   "nota": "g",
+   "rotulo": "(g)",
+   "coluna": 1,
+   "linhaBase": "c01",
+   "desvioNoLance": 24,
+   "lances": "1. d4 d5 2. Nf3 Nf6 3. e3 e6 4. Bd3 c5 5. c3 Nc6 6. Nbd2 Bd6 7. O-O O-O 8. dxc5 Bxc5 9. e4 e5 10. exd5 Nxd5 11. Ne4 Be7 12. Qe2 f5 13. Rd1",
+   "avaliacao": null,
+   "comentario": "Há muitas maneiras de as pretas errarem aqui. 12...f5?! é respondido por 13.Rd1!, que crava o cavalo de d5 contra a dama.",
+   "dicas": {
+    "12... f5": "12...f5?! — Uma das maneiras de errar."
+   }
+  },
+  {
+   "id": "c01-g-1",
+   "nota": "g",
+   "rotulo": "(g) 1",
+   "coluna": 1,
+   "linhaBase": "c01-g",
+   "desvioNoLance": 26,
+   "lances": "1. d4 d5 2. Nf3 Nf6 3. e3 e6 4. Bd3 c5 5. c3 Nc6 6. Nbd2 Bd6 7. O-O O-O 8. dxc5 Bxc5 9. e4 e5 10. exd5 Nxd5 11. Ne4 Be7 12. Qe2 f5 13. Rd1 Be6 14. Neg5",
+   "avaliacao": null,
+   "comentario": "13...Be6 14.Neg5! ataca o bispo e mira e6 e h7.",
+   "dicas": {
+    "13... Be6": "O bispo defende e6, mas o cavalo pula para g5."
+   }
+  },
+  {
+   "id": "c01-g-2",
+   "nota": "g",
+   "rotulo": "(g) 2",
+   "coluna": 1,
+   "linhaBase": "c01-g",
+   "desvioNoLance": 26,
+   "lances": "1. d4 d5 2. Nf3 Nf6 3. e3 e6 4. Bd3 c5 5. c3 Nc6 6. Nbd2 Bd6 7. O-O O-O 8. dxc5 Bxc5 9. e4 e5 10. exd5 Nxd5 11. Ne4 Be7 12. Qe2 f5 13. Rd1 h6 14. Ng3 e4 15. Bxe4",
+   "avaliacao": null,
+   "comentario": "13...h6 14.Ng3! e4 15.Bxe4!: o cavalo de d5 continua cravado, e o bispo toma o peão.",
+   "dicas": {
+    "13... h6": "O peão expulsa o cavalo de g5, mas a crava continua."
+   }
+  },
+  {
+   "id": "c01-g-3",
+   "nota": "g",
+   "rotulo": "(g) 3",
+   "coluna": 1,
+   "linhaBase": "c01-g",
+   "desvioNoLance": 26,
+   "lances": "1. d4 d5 2. Nf3 Nf6 3. e3 e6 4. Bd3 c5 5. c3 Nc6 6. Nbd2 Bd6 7. O-O O-O 8. dxc5 Bxc5 9. e4 e5 10. exd5 Nxd5 11. Ne4 Be7 12. Qe2 f5 13. Rd1 Kh8 14. Neg5",
+   "avaliacao": null,
+   "comentario": "13...Kh8 14.Neg5!, de novo com o cavalo rumo a f7 e e6.",
+   "dicas": {
+    "13... Kh8": "O rei sai da diagonal, mas o cavalo pula para g5."
+   }
+  },
+  {
+   "id": "c02-a",
+   "nota": "a",
+   "rotulo": "(a)",
+   "coluna": 2,
+   "linhaBase": "c02",
+   "desvioNoLance": 20,
+   "lances": "1. d4 d5 2. Nf3 Nf6 3. e3 e6 4. Bd3 c5 5. c3 Nc6 6. Nbd2 Bd6 7. O-O O-O 8. dxc5 Bxc5 9. e4 dxe4 10. Nxe4 Be7 11. Qc2",
+   "avaliacao": null,
+   "comentario": "As pretas podem parar de trocar a qualquer momento, por exemplo 10...Be7 11.Qc2!?, e agora as brancas ficam um pouco melhor nas três respostas que o livro mostra.",
+   "dicas": {
+    "10... Be7": "As pretas param de trocar."
+   }
+  },
+  {
+   "id": "c02-a-1",
+   "nota": "a",
+   "rotulo": "(a) 1",
+   "coluna": 2,
+   "linhaBase": "c02-a",
+   "desvioNoLance": 22,
+   "lances": "1. d4 d5 2. Nf3 Nf6 3. e3 e6 4. Bd3 c5 5. c3 Nc6 6. Nbd2 Bd6 7. O-O O-O 8. dxc5 Bxc5 9. e4 dxe4 10. Nxe4 Be7 11. Qc2 h6 12. Nxf6+ Bxf6 13. Qe2",
+   "avaliacao": "⩲",
+   "comentario": "11...h6 12.Nxf6+ Bxf6 13.Qe2!, com vantagem pequena das brancas.",
+   "dicas": {
+    "11... h6": "O peão impede Ng5."
+   }
+  },
+  {
+   "id": "c02-a-2",
+   "nota": "a",
+   "rotulo": "(a) 2",
+   "coluna": 2,
+   "linhaBase": "c02-a",
+   "desvioNoLance": 22,
+   "lances": "1. d4 d5 2. Nf3 Nf6 3. e3 e6 4. Bd3 c5 5. c3 Nc6 6. Nbd2 Bd6 7. O-O O-O 8. dxc5 Bxc5 9. e4 dxe4 10. Nxe4 Be7 11. Qc2 Nxe4 12. Bxe4 f5 13. Bxc6 bxc6 14. Bf4",
+   "avaliacao": "⩲",
+   "comentario": "11...Nxe4 12.Bxe4 f5?! 13.Bxc6 bxc6 14.Bf4: os peões pretos da ala da dama ficam fracos.",
+   "dicas": {
+    "11... Nxe4": "O cavalo troca e o peão f avança."
+   }
+  },
+  {
+   "id": "c02-a-3",
+   "nota": "a",
+   "rotulo": "(a) 3",
+   "coluna": 2,
+   "linhaBase": "c02-a",
+   "desvioNoLance": 22,
+   "lances": "1. d4 d5 2. Nf3 Nf6 3. e3 e6 4. Bd3 c5 5. c3 Nc6 6. Nbd2 Bd6 7. O-O O-O 8. dxc5 Bxc5 9. e4 dxe4 10. Nxe4 Be7 11. Qc2 Nd5 12. Ng3",
+   "avaliacao": "⩲",
+   "comentario": "11...Nd5 12.Ng3!, e o cavalo evita a troca.",
+   "dicas": {
+    "11... Nd5": "O cavalo vai para d5."
+   }
+  },
+  {
+   "id": "c03-a",
+   "nota": "a",
+   "rotulo": "(a)",
+   "coluna": 3,
+   "linhaBase": "c03",
+   "desvioNoLance": 19,
+   "lances": "1. d4 d5 2. Nf3 Nf6 3. e3 e6 4. Bd3 c5 5. c3 Nc6 6. Nbd2 Bd6 7. O-O O-O 8. dxc5 Bxc5 9. e4 Qc7 10. exd5",
+   "avaliacao": null,
+   "foraDoTreino": true,
+   "comentario": "10.exd5!? também pode ser jogado, com ideias parecidas às da linha 9...e5.",
+   "dicas": {
+    "10. exd5": "10.exd5!? — Pode ser jogado, com ideias parecidas às da linha 9...e5."
+   }
+  },
+  {
+   "id": "c03-b",
+   "nota": "b",
+   "rotulo": "(b)",
+   "coluna": 3,
+   "linhaBase": "c03",
+   "desvioNoLance": 33,
+   "lances": "1. d4 d5 2. Nf3 Nf6 3. e3 e6 4. Bd3 c5 5. c3 Nc6 6. Nbd2 Bd6 7. O-O O-O 8. dxc5 Bxc5 9. e4 Qc7 10. Qe2 Bd6 11. Re1 Ng4 12. h3 Nge5 13. Nxe5 Nxe5 14. exd5 exd5 15. Nf3 Nxf3+ 16. Qxf3 Be6 17. Qh5",
+   "avaliacao": null,
+   "foraDoTreino": true,
+   "comentario": "Também promissor para as brancas, segundo o livro.",
+   "dicas": {
+    "17. Qh5": "Promissor também."
+   }
+  },
+  {
+   "id": "c04-a",
+   "nota": "a",
+   "rotulo": "(a)",
+   "coluna": 4,
+   "linhaBase": "c04",
+   "desvioNoLance": 21,
+   "lances": "1. d4 d5 2. Nf3 Nf6 3. e3 e6 4. Bd3 c5 5. c3 Nc6 6. Nbd2 Bd6 7. O-O O-O 8. dxc5 Bxc5 9. e4 Qc7 10. Qe2 h6 11. Bc2 Rd8",
+   "avaliacao": null,
+   "foraDoTreino": true,
+   "comentario": "Se as brancas não conseguirem mostrar vantagem com 11.e5, o livro sugere montar a posição mais devagar com 11.Bc2 Rd8…",
+   "dicas": {
+    "11. Bc2": "A maneira mais lenta de montar a posição."
+   }
+  }
+ ]
+}

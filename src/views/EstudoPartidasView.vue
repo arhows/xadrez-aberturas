@@ -7,6 +7,7 @@ import { progresso } from '../lib/progresso'
 import modelosSiciliana from '../../data/estudos/siciliana-pretas.json'
 import partidasDoCurso from '../../data/estudos/curso-dragao.json'
 import partidasDoLivro from '../../data/estudos/livro-londres.json'
+import partidasDoColle from '../../data/estudos/livro-colle.json'
 
 /** Estudo de partidas: a lista, a revisão dos lances errados e as formas de pôr uma partida nova. */
 
@@ -54,6 +55,12 @@ const colecoes = [
     titulo: 'Partidas do livro: The Agile London System',
     descricao: `As ${partidasDoLivro.length} partidas completas do livro, por capítulo. "Estudar" põe a partida na sua lista para adivinhar os lances de quem venceu; nos empates, os das brancas, que jogam o Londres.`,
     capitulos: porCapitulo(partidasDoLivro),
+  },
+  {
+    id: 'livro-colle',
+    titulo: 'Partidas do livro: Ten ways to play with the Colle System',
+    descricao: `As ${partidasDoColle.length} partidas que o livro dá inteiras, por capítulo, todas vencidas pelas brancas. "Estudar" põe a partida na sua lista para adivinhar os lances das brancas, que jogam o Colle.`,
+    capitulos: porCapitulo(partidasDoColle),
   },
 ]
 const faltamNoCapitulo = (partidas: PorCapitulo[]) => partidas.filter((p) => !estudoDoModelo(p))
