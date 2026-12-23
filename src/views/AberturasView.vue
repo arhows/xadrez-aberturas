@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { useVolta } from '../lib/volta'
-import { computed, ref, watch } from 'vue'
+import { computed, onBeforeUnmount, ref, watch } from 'vue'
 import MiniTabuleiro from '../components/MiniTabuleiro.vue'
 import EstadoVazio from '../components/EstadoVazio.vue'
 import { useRoute, useRouter } from 'vue-router'
@@ -43,10 +43,29 @@ watch(texto, (novo) => {
   window.history.replaceState(window.history.state, '', href)
 })
 
-const busca = computed(() => buscarAberturas(obterCapitulos(), texto.value))
+// A busca em si leva 1–2 ms, mas desenhar os resultados não: uma letra só ("d", "s") acha quase todos os
+// capítulos, cada um com miniatura e percentual. Por isso a busca espera uma pausa na digitação e a lista
+// mostra só os primeiros resultados; senão o campo trava a cada letra no celular.
+const ESPERA_MS = 250
+const LIMITE = 30
+const textoBuscado = ref(texto.value)
+let espera: ReturnType<typeof setTimeout> | undefined
+watch(texto, (novo) => {
+  clearTimeout(espera)
+  if (!novo.trim()) textoBuscado.value = novo
+  else espera = setTimeout(() => (textoBuscado.value = novo), ESPERA_MS)
+})
+onBeforeUnmount(() => clearTimeout(espera))
+const mostrarTodos = ref(false)
+watch(textoBuscado, () => (mostrarTodos.value = false))
+const limitar = <T,>(lista: T[]) => (mostrarTodos.value ? lista : lista.slice(0, LIMITE))
+
+const busca = computed(() => buscarAberturas(obterCapitulos(), textoBuscado.value))
+const resultadosNome = computed(() => (busca.value?.tipo === 'nome' ? busca.value.resultados : []))
 const resultadosLances = computed(() =>
   busca.value?.tipo === 'lances' ? (busca.value.resultados.length ? busca.value.resultados : busca.value.parcial?.resultados ?? []) : [],
 )
+const escondidos = computed(() => (mostrarTodos.value ? 0 : Math.max(0, resultadosNome.value.length + resultadosLances.value.length - LIMITE)))
 
 /** "1.e4 c5 2.Nf3", na notação escolhida. */
 const sequencia = (sans: string[]) => sans.map((san, i) => (i % 2 === 0 ? fmtLance(i + 1, san) : fmtSan(san))).join(' ')
@@ -79,7 +98,7 @@ const plural = (n: number, palavra: string) => `${n} ${palavra}${n === 1 ? '' : 
         {{ busca.resultados.length ? plural(busca.resultados.length, 'abertura') : 'Nenhuma abertura com esse nome.' }}
       </p>
       <ul class="cartoes">
-        <li v-for="r in busca.resultados" :key="r.capitulo.capitulo.id">
+        <li v-for="r in limitar(resultadosNome)" :key="r.capitulo.capitulo.id">
           <RouterLink class="cartao com-miniatura" :to="{ name: 'abertura', params: { cap: r.capitulo.capitulo.id } }">
             <MiniTabuleiro class="miniatura" :fen="fenDaAbertura(r.capitulo)" :orientacao="orientacaoDaAbertura(r.capitulo)" :rotulo="`Posição da ${r.capitulo.capitulo.nome}`" />
             <span class="textos-cartao">
@@ -104,7 +123,7 @@ const plural = (n: number, palavra: string) => `${n} ${palavra}${n === 1 ? '' : 
       <p v-else-if="!busca.resultados.length" class="aviso">Nenhuma abertura começa assim.</p>
 
       <ul class="cartoes">
-        <li v-for="r in resultadosLances" :key="r.capitulo.capitulo.id" class="cartao">
+        <li v-for="r in limitar(resultadosLances)" :key="r.capitulo.capitulo.id" class="cartao">
           <RouterLink class="titulo-item" :to="{ name: 'abertura', params: { cap: r.capitulo.capitulo.id } }">
             {{ fmtTexto(r.capitulo.capitulo.nome) }}
           </RouterLink>
@@ -133,7 +152,9 @@ const plural = (n: number, palavra: string) => `${n} ${palavra}${n === 1 ? '' : 
       </ul>
     </template>
 
-    <template v-else>
+    <button v-if="escondidos" type="button" class="botao mais" @click="mostrarTodos = true">Mostrar todas (mais {{ escondidos }})</button>
+
+    <template v-if="!busca">
       <div class="abas" role="tablist" aria-label="Quais aberturas mostrar">
         <button type="button" role="tab" class="aba" :aria-selected="aba === 'meu'" @click="aba = 'meu'">
           Meu repertório <span class="suave">{{ totalNoRepertorio }}</span>
@@ -185,6 +206,9 @@ const plural = (n: number, palavra: string) => `${n} ${palavra}${n === 1 ? '' : 
 </template>
 
 <style scoped>
+.mais {
+  margin-top: 1rem;
+}
 .trilha {
   display: inline-flex;
   align-items: center;
